@@ -1,0 +1,16 @@
+# Hanya Paket 3 yang dipublikasikan. File di bawah ini tetap ada di komputer, tapi tidak masuk repository.
+*.pdf
+website/soal.js
+website/soal2.js
+website/img/q*.png
+website/img/q42.svg
+website/img/p2/
+website/README.md
+tools/buat_paket2.py
+tools/paket2_teks.py
+tools/perbaiki_q42.py
+
+# Lokal
+.claude/
+__pycache__/
+.vercel/

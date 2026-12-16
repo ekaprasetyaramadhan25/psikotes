@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "website",
+  "rewrites": [
+    { "source": "/soal.js", "destination": "/kosong.js" },
+    { "source": "/soal2.js", "destination": "/kosong.js" }
+  ]
+}

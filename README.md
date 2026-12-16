@@ -1,0 +1,50 @@
+# Simulasi Psikotes (CBT)
+
+Website latihan psikotes berbasis browser, tanpa build step dan tanpa backend. Semua progres disimpan di
+`localStorage` browser. Ini latihan mandiri, bukan situs resmi penyelenggara seleksi.
+
+## Isi
+
+Empat subtes. Setiap kali tes dimulai, soalnya diambil acak dari bank soal dan urutannya juga acak.
+
+| Subtes | Bank soal | Diambil per tes | Waktu |
+|---|---|---|---|
+| 1. Rotasi Huruf F & R | 240 | 40 | 8 menit |
+| 2. Hitung Pecahan | 200 | 20 | 5 menit |
+| 3. Selisih Angka | 210 | 30 | 4 menit |
+| 4. Selisih Huruf | 210 | 30 | 4 menit |
+
+Fitur: tryout lengkap atau latihan per subtes, timer per subtes, tanda ragu-ragu, navigasi nomor soal,
+pintasan keyboard (A–D, ← →), hasil per subtes, pembahasan, dan riwayat skor.
+
+## Struktur
+
+| Path | Isi |
+|---|---|
+| `website/` | Situs statis yang di-deploy (`index.html`, `app.js`, `style.css`, `soal3.js`, `img/p3/`) |
+| `tools/buat_paket3.py` | Membuat `soal3.js` dan gambar rotasi huruf |
+| `tools/pecahan.py` | Generator soal hitung pecahan |
+| `tools/selisih.py` | Generator soal selisih angka dan huruf |
+| `vercel.json` | Konfigurasi Vercel: menyajikan folder `website/` tanpa build |
+
+## Menjalankan di komputer
+
+```
+python -m http.server 8765 --directory website
+```
+
+Lalu buka http://localhost:8765.
+
+## Membuat ulang bank soal
+
+```
+python tools/buat_paket3.py
+```
+
+Ukuran bank dan jumlah soal per tes diatur lewat argumen `n` dan `draw` di `main()` pada `tools/buat_paket3.py`.
+Skrip ini memastikan tidak ada soal kembar dan setiap kunci jawaban benar.
+
+## Deploy
+
+Repository ini siap di-deploy ke Vercel tanpa pengaturan tambahan, karena `vercel.json` sudah menentukan
+folder `website/` sebagai output.
