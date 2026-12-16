@@ -33969,5 +33969,11410 @@ window.BANK3 = [
     "kind": "logika"
    }
   ]
+ },
+ {
+  "no": 6,
+  "title": "Deret Angka",
+  "subtitle": "Tes Penalaran Numerik (Number Series)",
+  "minutes": 8,
+  "draw": 20,
+  "instruction": "Temukan pola pada deret angka, lalu tentukan angka yang menggantikan tanda titik-titik (…). Titik-titik bisa berada di akhir deret (angka berikutnya) atau di tengah (angka yang hilang). Pola bisa berupa penjumlahan, perkalian, selisih yang bertingkat, bilangan kuadrat, atau dua deret yang berselang-seling.",
+  "questions": [
+   {
+    "no": 1180,
+    "text": "1, 2, 4, 8, 10, 20, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "20"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "24"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: ×2, lalu +2, dan seterusnya. Jadi angka berikutnya adalah 22."
+   },
+   {
+    "no": 1181,
+    "text": "127, 124, 121, 118, 115, 112, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "112"
+     },
+     {
+      "key": "B",
+      "text": "104"
+     },
+     {
+      "key": "C",
+      "text": "109"
+     },
+     {
+      "key": "D",
+      "text": "107"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikurangi 3. Jadi angka berikutnya adalah 109."
+   },
+   {
+    "no": 1182,
+    "text": "4, 59, 9, 57, 14, …, 19, 53",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "17"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "55"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (4, 9, …) +5, suku genap (59, 57, …) −2. Jadi angka yang hilang adalah 55."
+   },
+   {
+    "no": 1183,
+    "text": "4, 6, 10, 18, 34, …, 130",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "63"
+     },
+     {
+      "key": "C",
+      "text": "66"
+     },
+     {
+      "key": "D",
+      "text": "57"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 66."
+   },
+   {
+    "no": 1184,
+    "text": "2, 6, 18, 54, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "138"
+     },
+     {
+      "key": "B",
+      "text": "243"
+     },
+     {
+      "key": "C",
+      "text": "489"
+     },
+     {
+      "key": "D",
+      "text": "162"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 162."
+   },
+   {
+    "no": 1185,
+    "text": "16, 25, 36, 49, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "89"
+     },
+     {
+      "key": "B",
+      "text": "98"
+     },
+     {
+      "key": "C",
+      "text": "81"
+     },
+     {
+      "key": "D",
+      "text": "99"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan: 4², 5², 6², … Jadi angka berikutnya adalah 81."
+   },
+   {
+    "no": 1186,
+    "text": "2, 4, …, 48, 240, 1440",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "27"
+     },
+     {
+      "key": "B",
+      "text": "10"
+     },
+     {
+      "key": "C",
+      "text": "12"
+     },
+     {
+      "key": "D",
+      "text": "11"
+     }
+    ],
+    "answer": "C",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 12."
+   },
+   {
+    "no": 1187,
+    "text": "2, 1, 3, 4, 7, 11, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "25"
+     },
+     {
+      "key": "B",
+      "text": "36"
+     },
+     {
+      "key": "C",
+      "text": "18"
+     },
+     {
+      "key": "D",
+      "text": "20"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 18."
+   },
+   {
+    "no": 1188,
+    "text": "15, 54, 17, 52, 19, …, 21, 48",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "46"
+     },
+     {
+      "key": "B",
+      "text": "50"
+     },
+     {
+      "key": "C",
+      "text": "56"
+     },
+     {
+      "key": "D",
+      "text": "21"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 17, …) +2, suku genap (54, 52, …) −2. Jadi angka yang hilang adalah 50."
+   },
+   {
+    "no": 1189,
+    "text": "3, 8, …, 27, 41, 58, 78",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "15"
+     },
+     {
+      "key": "B",
+      "text": "16"
+     },
+     {
+      "key": "C",
+      "text": "14"
+     },
+     {
+      "key": "D",
+      "text": "18"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka yang hilang adalah 16."
+   },
+   {
+    "no": 1190,
+    "text": "4, 8, 24, 96, 480, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "2880"
+     },
+     {
+      "key": "B",
+      "text": "3024"
+     },
+     {
+      "key": "C",
+      "text": "17281"
+     },
+     {
+      "key": "D",
+      "text": "14400"
+     }
+    ],
+    "answer": "A",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 2880."
+   },
+   {
+    "no": 1191,
+    "text": "4, 10, 19, 31, 46, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "112"
+     },
+     {
+      "key": "B",
+      "text": "85"
+     },
+     {
+      "key": "C",
+      "text": "77"
+     },
+     {
+      "key": "D",
+      "text": "103"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 3: +6, +9, +12, +15, +18, +21. Jadi angka berikutnya adalah 85."
+   },
+   {
+    "no": 1192,
+    "text": "25, 19, 30, 21, 35, 23, …, 25",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "46"
+     },
+     {
+      "key": "B",
+      "text": "36"
+     },
+     {
+      "key": "C",
+      "text": "25"
+     },
+     {
+      "key": "D",
+      "text": "40"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (25, 30, …) +5, suku genap (19, 21, …) +2. Jadi angka yang hilang adalah 40."
+   },
+   {
+    "no": 1193,
+    "text": "6, 12, …, 36, 54, 76, 102",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "25"
+     },
+     {
+      "key": "C",
+      "text": "24"
+     },
+     {
+      "key": "D",
+      "text": "23"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 4: +6, +10, +14, +18, +22, +26. Jadi angka yang hilang adalah 22."
+   },
+   {
+    "no": 1194,
+    "text": "18, 19, 24, 33, 46, 63, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "113"
+     },
+     {
+      "key": "B",
+      "text": "88"
+     },
+     {
+      "key": "C",
+      "text": "84"
+     },
+     {
+      "key": "D",
+      "text": "101"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 4: +1, +5, +9, +13, +17, +21. Jadi angka berikutnya adalah 84."
+   },
+   {
+    "no": 1195,
+    "text": "3, 6, 18, 72, 360, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "10800"
+     },
+     {
+      "key": "B",
+      "text": "12961"
+     },
+     {
+      "key": "C",
+      "text": "1944"
+     },
+     {
+      "key": "D",
+      "text": "2160"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 2160."
+   },
+   {
+    "no": 1196,
+    "text": "3, 6, 11, 18, 27, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "35"
+     },
+     {
+      "key": "D",
+      "text": "50"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bilangan kuadrat berurutan ditambah 2: 1², 2², 3², … Jadi angka berikutnya adalah 38."
+   },
+   {
+    "no": 1197,
+    "text": "6, 2, 8, 10, 18, 28, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "64"
+     },
+     {
+      "key": "B",
+      "text": "92"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "42"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 46."
+   },
+   {
+    "no": 1198,
+    "text": "4, 4, 8, 12, 20, 32, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "72"
+     },
+     {
+      "key": "B",
+      "text": "48"
+     },
+     {
+      "key": "C",
+      "text": "104"
+     },
+     {
+      "key": "D",
+      "text": "52"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 52."
+   },
+   {
+    "no": 1199,
+    "text": "6, 18, …, 57, 58, 174, 175",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "19"
+     },
+     {
+      "key": "B",
+      "text": "18"
+     },
+     {
+      "key": "C",
+      "text": "38"
+     },
+     {
+      "key": "D",
+      "text": "16"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: ×3, lalu +1, dan seterusnya. Jadi angka yang hilang adalah 19."
+   },
+   {
+    "no": 1200,
+    "text": "5, 26, 9, 33, 13, 40, 17, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "47"
+     },
+     {
+      "key": "B",
+      "text": "41"
+     },
+     {
+      "key": "C",
+      "text": "24"
+     },
+     {
+      "key": "D",
+      "text": "51"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 9, …) +4, suku genap (26, 33, …) +7. Jadi angka berikutnya adalah 47."
+   },
+   {
+    "no": 1201,
+    "text": "18, 24, 32, 42, 54, 68, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "98"
+     },
+     {
+      "key": "B",
+      "text": "104"
+     },
+     {
+      "key": "C",
+      "text": "88"
+     },
+     {
+      "key": "D",
+      "text": "84"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka berikutnya adalah 84."
+   },
+   {
+    "no": 1202,
+    "text": "24, 32, 40, 48, 56, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "72"
+     },
+     {
+      "key": "B",
+      "text": "63"
+     },
+     {
+      "key": "C",
+      "text": "81"
+     },
+     {
+      "key": "D",
+      "text": "64"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 72."
+   },
+   {
+    "no": 1203,
+    "text": "50, 59, 68, 77, 86, 95, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "114"
+     },
+     {
+      "key": "B",
+      "text": "109"
+     },
+     {
+      "key": "C",
+      "text": "104"
+     },
+     {
+      "key": "D",
+      "text": "95"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku ditambah 9. Jadi angka berikutnya adalah 104."
+   },
+   {
+    "no": 1204,
+    "text": "9, 16, 25, 36, 49, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "67"
+     },
+     {
+      "key": "B",
+      "text": "79"
+     },
+     {
+      "key": "C",
+      "text": "64"
+     },
+     {
+      "key": "D",
+      "text": "80"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan: 3², 4², 5², … Jadi angka berikutnya adalah 64."
+   },
+   {
+    "no": 1205,
+    "text": "39, 45, 41, 47, 43, 49, 45, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "51"
+     },
+     {
+      "key": "B",
+      "text": "47"
+     },
+     {
+      "key": "C",
+      "text": "53"
+     },
+     {
+      "key": "D",
+      "text": "49"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: +6, lalu −4. Jadi angka berikutnya adalah 51."
+   },
+   {
+    "no": 1206,
+    "text": "36, 45, 41, 50, 46, 55, …, 60",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "58"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "57"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +9, lalu −4. Jadi angka yang hilang adalah 51."
+   },
+   {
+    "no": 1207,
+    "text": "29, 9, 35, 11, 41, …, 47, 15",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "14"
+     },
+     {
+      "key": "B",
+      "text": "13"
+     },
+     {
+      "key": "C",
+      "text": "45"
+     },
+     {
+      "key": "D",
+      "text": "10"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 35, …) +6, suku genap (9, 11, …) +2. Jadi angka yang hilang adalah 13."
+   },
+   {
+    "no": 1208,
+    "text": "33, 38, 34, 39, 35, 40, 36, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "42"
+     },
+     {
+      "key": "B",
+      "text": "37"
+     },
+     {
+      "key": "C",
+      "text": "43"
+     },
+     {
+      "key": "D",
+      "text": "41"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: +5, lalu −4. Jadi angka berikutnya adalah 41."
+   },
+   {
+    "no": 1209,
+    "text": "5, 15, 20, 60, 65, 195, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "200"
+     },
+     {
+      "key": "B",
+      "text": "170"
+     },
+     {
+      "key": "C",
+      "text": "605"
+     },
+     {
+      "key": "D",
+      "text": "205"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: ×3, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 200."
+   },
+   {
+    "no": 1210,
+    "text": "17, 27, 22, 32, 27, 37, 32, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "44"
+     },
+     {
+      "key": "B",
+      "text": "37"
+     },
+     {
+      "key": "C",
+      "text": "42"
+     },
+     {
+      "key": "D",
+      "text": "47"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +10, lalu −5. Jadi angka berikutnya adalah 42."
+   },
+   {
+    "no": 1211,
+    "text": "4, 6, 10, 18, 34, 66, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "130"
+     },
+     {
+      "key": "B",
+      "text": "194"
+     },
+     {
+      "key": "C",
+      "text": "322"
+     },
+     {
+      "key": "D",
+      "text": "124"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 130."
+   },
+   {
+    "no": 1212,
+    "text": "6, 12, 16, 32, 36, 72, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "76"
+     },
+     {
+      "key": "B",
+      "text": "156"
+     },
+     {
+      "key": "C",
+      "text": "80"
+     },
+     {
+      "key": "D",
+      "text": "82"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: ×2, lalu +4, dan seterusnya. Jadi angka berikutnya adalah 76."
+   },
+   {
+    "no": 1213,
+    "text": "3, 6, 12, 24, 48, 96, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "480"
+     },
+     {
+      "key": "B",
+      "text": "192"
+     },
+     {
+      "key": "C",
+      "text": "288"
+     },
+     {
+      "key": "D",
+      "text": "219"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 192."
+   },
+   {
+    "no": 1214,
+    "text": "25, 37, 35, 47, 45, 57, 55, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "77"
+     },
+     {
+      "key": "B",
+      "text": "65"
+     },
+     {
+      "key": "C",
+      "text": "67"
+     },
+     {
+      "key": "D",
+      "text": "76"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +12, lalu −2. Jadi angka berikutnya adalah 67."
+   },
+   {
+    "no": 1215,
+    "text": "36, 49, 64, 81, 100, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "142"
+     },
+     {
+      "key": "B",
+      "text": "143"
+     },
+     {
+      "key": "C",
+      "text": "121"
+     },
+     {
+      "key": "D",
+      "text": "139"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan: 6², 7², 8², … Jadi angka berikutnya adalah 121."
+   },
+   {
+    "no": 1216,
+    "text": "14, 16, 20, 26, 34, 44, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "54"
+     },
+     {
+      "key": "B",
+      "text": "66"
+     },
+     {
+      "key": "C",
+      "text": "72"
+     },
+     {
+      "key": "D",
+      "text": "56"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 56."
+   },
+   {
+    "no": 1217,
+    "text": "25, 37, 31, 43, 37, 49, 43, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "51"
+     },
+     {
+      "key": "B",
+      "text": "49"
+     },
+     {
+      "key": "C",
+      "text": "55"
+     },
+     {
+      "key": "D",
+      "text": "61"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +12, lalu −6. Jadi angka berikutnya adalah 55."
+   },
+   {
+    "no": 1218,
+    "text": "15, 18, 24, 36, 60, 108, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "300"
+     },
+     {
+      "key": "B",
+      "text": "214"
+     },
+     {
+      "key": "C",
+      "text": "204"
+     },
+     {
+      "key": "D",
+      "text": "492"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 204."
+   },
+   {
+    "no": 1219,
+    "text": "16, 21, 29, 40, 54, 71, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "108"
+     },
+     {
+      "key": "B",
+      "text": "99"
+     },
+     {
+      "key": "C",
+      "text": "91"
+     },
+     {
+      "key": "D",
+      "text": "117"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka berikutnya adalah 91."
+   },
+   {
+    "no": 1220,
+    "text": "24, 35, 48, 63, 80, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "118"
+     },
+     {
+      "key": "B",
+      "text": "119"
+     },
+     {
+      "key": "C",
+      "text": "103"
+     },
+     {
+      "key": "D",
+      "text": "99"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bilangan kuadrat berurutan dikurangi 1: 5², 6², 7², … Jadi angka berikutnya adalah 99."
+   },
+   {
+    "no": 1221,
+    "text": "16, 19, 23, …, 34, 41, 49",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "31"
+     },
+     {
+      "key": "B",
+      "text": "29"
+     },
+     {
+      "key": "C",
+      "text": "28"
+     },
+     {
+      "key": "D",
+      "text": "27"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 1: +3, +4, +5, +6, +7, +8. Jadi angka yang hilang adalah 28."
+   },
+   {
+    "no": 1222,
+    "text": "124, 117, 110, 103, 96, 89, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "89"
+     },
+     {
+      "key": "B",
+      "text": "76"
+     },
+     {
+      "key": "C",
+      "text": "82"
+     },
+     {
+      "key": "D",
+      "text": "70"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikurangi 7. Jadi angka berikutnya adalah 82."
+   },
+   {
+    "no": 1223,
+    "text": "7, 11, 9, 18, 11, 25, 13, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "35"
+     },
+     {
+      "key": "B",
+      "text": "34"
+     },
+     {
+      "key": "C",
+      "text": "20"
+     },
+     {
+      "key": "D",
+      "text": "32"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (7, 9, …) +2, suku genap (11, 18, …) +7. Jadi angka berikutnya adalah 32."
+   },
+   {
+    "no": 1224,
+    "text": "5, 3, …, 8, 13, 13, 17, 18",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "6"
+     },
+     {
+      "key": "B",
+      "text": "8"
+     },
+     {
+      "key": "C",
+      "text": "9"
+     },
+     {
+      "key": "D",
+      "text": "12"
+     }
+    ],
+    "answer": "C",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 9, …) +4, suku genap (3, 8, …) +5. Jadi angka yang hilang adalah 9."
+   },
+   {
+    "no": 1225,
+    "text": "113, 104, 95, 86, …, 68, 59",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "86"
+     },
+     {
+      "key": "B",
+      "text": "77"
+     },
+     {
+      "key": "C",
+      "text": "78"
+     },
+     {
+      "key": "D",
+      "text": "80"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku dikurangi 9. Jadi angka yang hilang adalah 77."
+   },
+   {
+    "no": 1226,
+    "text": "49, 53, 57, 61, 65, 69, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "78"
+     },
+     {
+      "key": "B",
+      "text": "73"
+     },
+     {
+      "key": "C",
+      "text": "82"
+     },
+     {
+      "key": "D",
+      "text": "69"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 4. Jadi angka berikutnya adalah 73."
+   },
+   {
+    "no": 1227,
+    "text": "9, 11, 15, 23, 39, 71, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "327"
+     },
+     {
+      "key": "B",
+      "text": "199"
+     },
+     {
+      "key": "C",
+      "text": "147"
+     },
+     {
+      "key": "D",
+      "text": "135"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 135."
+   },
+   {
+    "no": 1228,
+    "text": "15, 27, 39, 51, 63, 75, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "87"
+     },
+     {
+      "key": "C",
+      "text": "75"
+     },
+     {
+      "key": "D",
+      "text": "100"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 12. Jadi angka berikutnya adalah 87."
+   },
+   {
+    "no": 1229,
+    "text": "5, 15, 17, 51, …, 159, 161",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "53"
+     },
+     {
+      "key": "C",
+      "text": "47"
+     },
+     {
+      "key": "D",
+      "text": "106"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: ×3, lalu +2, dan seterusnya. Jadi angka yang hilang adalah 53."
+   },
+   {
+    "no": 1230,
+    "text": "13, 17, 24, 34, 47, 63, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "98"
+     },
+     {
+      "key": "B",
+      "text": "82"
+     },
+     {
+      "key": "C",
+      "text": "107"
+     },
+     {
+      "key": "D",
+      "text": "74"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 82."
+   },
+   {
+    "no": 1231,
+    "text": "2, 4, 12, 48, 240, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "7200"
+     },
+     {
+      "key": "B",
+      "text": "1224"
+     },
+     {
+      "key": "C",
+      "text": "8641"
+     },
+     {
+      "key": "D",
+      "text": "1440"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 1440."
+   },
+   {
+    "no": 1232,
+    "text": "7, 4, 11, 15, 26, 41, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "76"
+     },
+     {
+      "key": "B",
+      "text": "93"
+     },
+     {
+      "key": "C",
+      "text": "134"
+     },
+     {
+      "key": "D",
+      "text": "67"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 67."
+   },
+   {
+    "no": 1233,
+    "text": "4, 9, 16, 25, 36, …, 64",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "43"
+     },
+     {
+      "key": "B",
+      "text": "53"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "49"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 49."
+   },
+   {
+    "no": 1234,
+    "text": "6, 9, 15, 27, 51, 99, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "204"
+     },
+     {
+      "key": "B",
+      "text": "195"
+     },
+     {
+      "key": "C",
+      "text": "291"
+     },
+     {
+      "key": "D",
+      "text": "483"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 195."
+   },
+   {
+    "no": 1235,
+    "text": "3, 6, 12, 24, 48, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "96"
+     },
+     {
+      "key": "B",
+      "text": "144"
+     },
+     {
+      "key": "C",
+      "text": "194"
+     },
+     {
+      "key": "D",
+      "text": "104"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 96."
+   },
+   {
+    "no": 1236,
+    "text": "6, 12, 15, 30, 33, 66, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "72"
+     },
+     {
+      "key": "B",
+      "text": "141"
+     },
+     {
+      "key": "C",
+      "text": "69"
+     },
+     {
+      "key": "D",
+      "text": "75"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: ×2, lalu +3, dan seterusnya. Jadi angka berikutnya adalah 69."
+   },
+   {
+    "no": 1237,
+    "text": "25, 36, …, 64, 81, 100",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "49"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "53"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bilangan kuadrat berurutan: 5², 6², 7², … Jadi angka yang hilang adalah 49."
+   },
+   {
+    "no": 1238,
+    "text": "12, 14, 18, 24, 32, 42, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "70"
+     },
+     {
+      "key": "B",
+      "text": "50"
+     },
+     {
+      "key": "C",
+      "text": "54"
+     },
+     {
+      "key": "D",
+      "text": "64"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 54."
+   },
+   {
+    "no": 1239,
+    "text": "32, 47, 62, 77, 92, 107, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "122"
+     },
+     {
+      "key": "B",
+      "text": "116"
+     },
+     {
+      "key": "C",
+      "text": "138"
+     },
+     {
+      "key": "D",
+      "text": "107"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku ditambah 15. Jadi angka berikutnya adalah 122."
+   },
+   {
+    "no": 1240,
+    "text": "10, 12, 16, 24, 40, 72, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "328"
+     },
+     {
+      "key": "B",
+      "text": "118"
+     },
+     {
+      "key": "C",
+      "text": "200"
+     },
+     {
+      "key": "D",
+      "text": "136"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 136."
+   },
+   {
+    "no": 1241,
+    "text": "4, 5, 7, 11, 19, 35, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "163"
+     },
+     {
+      "key": "B",
+      "text": "67"
+     },
+     {
+      "key": "C",
+      "text": "76"
+     },
+     {
+      "key": "D",
+      "text": "99"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 67."
+   },
+   {
+    "no": 1242,
+    "text": "23, 14, 29, 16, 35, 18, 41, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "20"
+     },
+     {
+      "key": "B",
+      "text": "23"
+     },
+     {
+      "key": "C",
+      "text": "26"
+     },
+     {
+      "key": "D",
+      "text": "43"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (23, 29, …) +6, suku genap (14, 16, …) +2. Jadi angka berikutnya adalah 20."
+   },
+   {
+    "no": 1243,
+    "text": "8, 14, 22, 32, …, 58, 74",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "46"
+     },
+     {
+      "key": "B",
+      "text": "48"
+     },
+     {
+      "key": "C",
+      "text": "38"
+     },
+     {
+      "key": "D",
+      "text": "44"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka yang hilang adalah 44."
+   },
+   {
+    "no": 1244,
+    "text": "35, 43, 51, 59, 67, 75, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "91"
+     },
+     {
+      "key": "C",
+      "text": "92"
+     },
+     {
+      "key": "D",
+      "text": "75"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 83."
+   },
+   {
+    "no": 1245,
+    "text": "13, 16, 22, 34, 58, 106, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "192"
+     },
+     {
+      "key": "B",
+      "text": "202"
+     },
+     {
+      "key": "C",
+      "text": "490"
+     },
+     {
+      "key": "D",
+      "text": "298"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 202."
+   },
+   {
+    "no": 1246,
+    "text": "3, 6, 7, 14, 15, 30, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "32"
+     },
+     {
+      "key": "B",
+      "text": "31"
+     },
+     {
+      "key": "C",
+      "text": "33"
+     },
+     {
+      "key": "D",
+      "text": "63"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: ×2, lalu +1, dan seterusnya. Jadi angka berikutnya adalah 31."
+   },
+   {
+    "no": 1247,
+    "text": "32, 39, 46, 53, 60, 67, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "82"
+     },
+     {
+      "key": "B",
+      "text": "74"
+     },
+     {
+      "key": "C",
+      "text": "65"
+     },
+     {
+      "key": "D",
+      "text": "67"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 7. Jadi angka berikutnya adalah 74."
+   },
+   {
+    "no": 1248,
+    "text": "4, 8, 16, 32, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "140"
+     },
+     {
+      "key": "B",
+      "text": "258"
+     },
+     {
+      "key": "C",
+      "text": "128"
+     },
+     {
+      "key": "D",
+      "text": "192"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 128."
+   },
+   {
+    "no": 1249,
+    "text": "1, 2, 4, 8, 16, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "31"
+     },
+     {
+      "key": "B",
+      "text": "66"
+     },
+     {
+      "key": "C",
+      "text": "48"
+     },
+     {
+      "key": "D",
+      "text": "32"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 32."
+   },
+   {
+    "no": 1250,
+    "text": "3, 8, 11, 19, 30, …, 79",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "45"
+     },
+     {
+      "key": "B",
+      "text": "55"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "49"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 49."
+   },
+   {
+    "no": 1251,
+    "text": "8, 4, 12, 16, 28, 44, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "72"
+     },
+     {
+      "key": "B",
+      "text": "144"
+     },
+     {
+      "key": "C",
+      "text": "81"
+     },
+     {
+      "key": "D",
+      "text": "100"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 72."
+   },
+   {
+    "no": 1252,
+    "text": "14, 16, 20, 28, 44, 76, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "147"
+     },
+     {
+      "key": "B",
+      "text": "140"
+     },
+     {
+      "key": "C",
+      "text": "332"
+     },
+     {
+      "key": "D",
+      "text": "204"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 140."
+   },
+   {
+    "no": 1253,
+    "text": "9, 7, 16, 23, 39, 62, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "140"
+     },
+     {
+      "key": "B",
+      "text": "101"
+     },
+     {
+      "key": "C",
+      "text": "202"
+     },
+     {
+      "key": "D",
+      "text": "116"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 101."
+   },
+   {
+    "no": 1254,
+    "text": "22, 34, …, 43, 40, 52, 49, 61",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "39"
+     },
+     {
+      "key": "B",
+      "text": "29"
+     },
+     {
+      "key": "C",
+      "text": "31"
+     },
+     {
+      "key": "D",
+      "text": "34"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +12, lalu −3. Jadi angka yang hilang adalah 31."
+   },
+   {
+    "no": 1255,
+    "text": "105, 96, 87, 78, 69, 60, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "57"
+     },
+     {
+      "key": "B",
+      "text": "43"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "60"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikurangi 9. Jadi angka berikutnya adalah 51."
+   },
+   {
+    "no": 1256,
+    "text": "15, 15, 21, 17, 27, 19, 33, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "21"
+     },
+     {
+      "key": "C",
+      "text": "27"
+     },
+     {
+      "key": "D",
+      "text": "35"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 21, …) +6, suku genap (15, 17, …) +2. Jadi angka berikutnya adalah 21."
+   },
+   {
+    "no": 1257,
+    "text": "12, 19, …, 39, 52, 67",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "28"
+     },
+     {
+      "key": "B",
+      "text": "31"
+     },
+     {
+      "key": "C",
+      "text": "29"
+     },
+     {
+      "key": "D",
+      "text": "30"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bilangan kuadrat berurutan ditambah 3: 3², 4², 5², … Jadi angka yang hilang adalah 28."
+   },
+   {
+    "no": 1258,
+    "text": "28, 41, 54, 67, 80, 93, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "120"
+     },
+     {
+      "key": "B",
+      "text": "106"
+     },
+     {
+      "key": "C",
+      "text": "116"
+     },
+     {
+      "key": "D",
+      "text": "93"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 13. Jadi angka berikutnya adalah 106."
+   },
+   {
+    "no": 1259,
+    "text": "3, 1, 4, 5, 9, 14, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "32"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "23"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 23."
+   },
+   {
+    "no": 1260,
+    "text": "103, 96, 89, 82, 75, 68, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "61"
+     },
+     {
+      "key": "B",
+      "text": "68"
+     },
+     {
+      "key": "C",
+      "text": "70"
+     },
+     {
+      "key": "D",
+      "text": "55"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku dikurangi 7. Jadi angka berikutnya adalah 61."
+   },
+   {
+    "no": 1261,
+    "text": "8, 27, 64, 125, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "226"
+     },
+     {
+      "key": "B",
+      "text": "307"
+     },
+     {
+      "key": "C",
+      "text": "49"
+     },
+     {
+      "key": "D",
+      "text": "216"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bilangan pangkat tiga berurutan: 2³, 3³, 4³, … Jadi angka berikutnya adalah 216."
+   },
+   {
+    "no": 1262,
+    "text": "15, 69, 18, 67, 21, 65, 24, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "63"
+     },
+     {
+      "key": "B",
+      "text": "54"
+     },
+     {
+      "key": "C",
+      "text": "22"
+     },
+     {
+      "key": "D",
+      "text": "66"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 18, …) +3, suku genap (69, 67, …) −2. Jadi angka berikutnya adalah 63."
+   },
+   {
+    "no": 1263,
+    "text": "8, 11, 17, 26, 38, 53, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "95"
+     },
+     {
+      "key": "B",
+      "text": "68"
+     },
+     {
+      "key": "C",
+      "text": "86"
+     },
+     {
+      "key": "D",
+      "text": "71"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 3: +3, +6, +9, +12, +15, +18. Jadi angka berikutnya adalah 71."
+   },
+   {
+    "no": 1264,
+    "text": "6, 18, 21, 63, 66, 198, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "204"
+     },
+     {
+      "key": "B",
+      "text": "171"
+     },
+     {
+      "key": "C",
+      "text": "606"
+     },
+     {
+      "key": "D",
+      "text": "201"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: ×3, lalu +3, dan seterusnya. Jadi angka berikutnya adalah 201."
+   },
+   {
+    "no": 1265,
+    "text": "44, 56, …, 80, 92, 104, 116",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "74"
+     },
+     {
+      "key": "B",
+      "text": "69"
+     },
+     {
+      "key": "C",
+      "text": "77"
+     },
+     {
+      "key": "D",
+      "text": "68"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku ditambah 12. Jadi angka yang hilang adalah 68."
+   },
+   {
+    "no": 1266,
+    "text": "20, 26, 24, 30, 28, 34, 32, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "35"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "36"
+     },
+     {
+      "key": "D",
+      "text": "42"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: +6, lalu −2. Jadi angka berikutnya adalah 38."
+   },
+   {
+    "no": 1267,
+    "text": "7, 12, 19, 28, 39, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "46"
+     },
+     {
+      "key": "B",
+      "text": "52"
+     },
+     {
+      "key": "C",
+      "text": "66"
+     },
+     {
+      "key": "D",
+      "text": "65"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bilangan kuadrat berurutan ditambah 3: 2², 3², 4², … Jadi angka berikutnya adalah 52."
+   },
+   {
+    "no": 1268,
+    "text": "11, 12, 14, 18, 26, 42, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "170"
+     },
+     {
+      "key": "C",
+      "text": "74"
+     },
+     {
+      "key": "D",
+      "text": "106"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 74."
+   },
+   {
+    "no": 1269,
+    "text": "8, 9, 11, 15, 23, 39, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "62"
+     },
+     {
+      "key": "B",
+      "text": "103"
+     },
+     {
+      "key": "C",
+      "text": "167"
+     },
+     {
+      "key": "D",
+      "text": "71"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 71."
+   },
+   {
+    "no": 1270,
+    "text": "123, 119, 115, 111, 107, 103, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "95"
+     },
+     {
+      "key": "B",
+      "text": "96"
+     },
+     {
+      "key": "C",
+      "text": "99"
+     },
+     {
+      "key": "D",
+      "text": "103"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikurangi 4. Jadi angka berikutnya adalah 99."
+   },
+   {
+    "no": 1271,
+    "text": "7, 12, …, 28, 39, 52",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "19"
+     },
+     {
+      "key": "B",
+      "text": "16"
+     },
+     {
+      "key": "C",
+      "text": "17"
+     },
+     {
+      "key": "D",
+      "text": "21"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bilangan kuadrat berurutan ditambah 3: 2², 3², 4², … Jadi angka yang hilang adalah 19."
+   },
+   {
+    "no": 1272,
+    "text": "13, 19, 17, 23, 21, 27, 25, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "31"
+     },
+     {
+      "key": "B",
+      "text": "29"
+     },
+     {
+      "key": "C",
+      "text": "34"
+     },
+     {
+      "key": "D",
+      "text": "35"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: +6, lalu −2. Jadi angka berikutnya adalah 31."
+   },
+   {
+    "no": 1273,
+    "text": "14, 19, 20, 26, 26, 33, 32, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "36"
+     },
+     {
+      "key": "B",
+      "text": "40"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "39"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (14, 20, …) +6, suku genap (19, 26, …) +7. Jadi angka berikutnya adalah 40."
+   },
+   {
+    "no": 1274,
+    "text": "4, 12, 36, 108, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "975"
+     },
+     {
+      "key": "B",
+      "text": "486"
+     },
+     {
+      "key": "C",
+      "text": "324"
+     },
+     {
+      "key": "D",
+      "text": "292"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 324."
+   },
+   {
+    "no": 1275,
+    "text": "6, 9, 15, 24, 39, 63, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "141"
+     },
+     {
+      "key": "B",
+      "text": "204"
+     },
+     {
+      "key": "C",
+      "text": "102"
+     },
+     {
+      "key": "D",
+      "text": "107"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 102."
+   },
+   {
+    "no": 1276,
+    "text": "5, 7, 10, 14, 19, 25, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "32"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "41"
+     },
+     {
+      "key": "D",
+      "text": "31"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 1: +2, +3, +4, +5, +6, +7. Jadi angka berikutnya adalah 32."
+   },
+   {
+    "no": 1277,
+    "text": "7, 8, 12, 19, 29, 42, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "71"
+     },
+     {
+      "key": "B",
+      "text": "80"
+     },
+     {
+      "key": "C",
+      "text": "58"
+     },
+     {
+      "key": "D",
+      "text": "64"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 3: +1, +4, +7, +10, +13, +16. Jadi angka berikutnya adalah 58."
+   },
+   {
+    "no": 1278,
+    "text": "7, 9, 16, 25, 41, 66, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "148"
+     },
+     {
+      "key": "B",
+      "text": "107"
+     },
+     {
+      "key": "C",
+      "text": "214"
+     },
+     {
+      "key": "D",
+      "text": "102"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 107."
+   },
+   {
+    "no": 1279,
+    "text": "6, 12, 24, 48, 96, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "192"
+     },
+     {
+      "key": "B",
+      "text": "386"
+     },
+     {
+      "key": "C",
+      "text": "288"
+     },
+     {
+      "key": "D",
+      "text": "201"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 192."
+   },
+   {
+    "no": 1280,
+    "text": "14, 15, 17, 20, 24, 29, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "43"
+     },
+     {
+      "key": "B",
+      "text": "40"
+     },
+     {
+      "key": "C",
+      "text": "35"
+     },
+     {
+      "key": "D",
+      "text": "34"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 1: +1, +2, +3, +4, +5, +6. Jadi angka berikutnya adalah 35."
+   },
+   {
+    "no": 1281,
+    "text": "5, 4, 9, 13, …, 35, 57",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "25"
+     },
+     {
+      "key": "C",
+      "text": "21"
+     },
+     {
+      "key": "D",
+      "text": "23"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 22."
+   },
+   {
+    "no": 1282,
+    "text": "13, 15, 19, …, 43, 75, 139",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "30"
+     },
+     {
+      "key": "B",
+      "text": "24"
+     },
+     {
+      "key": "C",
+      "text": "27"
+     },
+     {
+      "key": "D",
+      "text": "32"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 27."
+   },
+   {
+    "no": 1283,
+    "text": "1, 3, 9, 27, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "121"
+     },
+     {
+      "key": "B",
+      "text": "69"
+     },
+     {
+      "key": "C",
+      "text": "81"
+     },
+     {
+      "key": "D",
+      "text": "246"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 81."
+   },
+   {
+    "no": 1284,
+    "text": "111, 108, 105, 102, 99, 96, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "96"
+     },
+     {
+      "key": "B",
+      "text": "97"
+     },
+     {
+      "key": "C",
+      "text": "91"
+     },
+     {
+      "key": "D",
+      "text": "93"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 3. Jadi angka berikutnya adalah 93."
+   },
+   {
+    "no": 1285,
+    "text": "37, 50, 65, …, 101, 122",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "70"
+     },
+     {
+      "key": "B",
+      "text": "84"
+     },
+     {
+      "key": "C",
+      "text": "82"
+     },
+     {
+      "key": "D",
+      "text": "78"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan ditambah 1: 6², 7², 8², … Jadi angka yang hilang adalah 82."
+   },
+   {
+    "no": 1286,
+    "text": "19, 23, 30, 40, 53, 69, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "104"
+     },
+     {
+      "key": "B",
+      "text": "113"
+     },
+     {
+      "key": "C",
+      "text": "88"
+     },
+     {
+      "key": "D",
+      "text": "92"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 88."
+   },
+   {
+    "no": 1287,
+    "text": "2, 7, 7, 12, 12, 17, 17, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "22"
+     },
+     {
+      "key": "B",
+      "text": "27"
+     },
+     {
+      "key": "C",
+      "text": "23"
+     },
+     {
+      "key": "D",
+      "text": "21"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 7, …) +5, suku genap (7, 12, …) +5. Jadi angka berikutnya adalah 22."
+   },
+   {
+    "no": 1288,
+    "text": "15, 27, 17, 29, 19, 31, 21, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "23"
+     },
+     {
+      "key": "B",
+      "text": "33"
+     },
+     {
+      "key": "C",
+      "text": "32"
+     },
+     {
+      "key": "D",
+      "text": "35"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 17, …) +2, suku genap (27, 29, …) +2. Jadi angka berikutnya adalah 33."
+   },
+   {
+    "no": 1289,
+    "text": "47, 55, 63, 71, 79, 87, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "95"
+     },
+     {
+      "key": "B",
+      "text": "99"
+     },
+     {
+      "key": "C",
+      "text": "104"
+     },
+     {
+      "key": "D",
+      "text": "87"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 95."
+   },
+   {
+    "no": 1290,
+    "text": "6, 12, 17, 34, 39, 78, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "88"
+     },
+     {
+      "key": "B",
+      "text": "83"
+     },
+     {
+      "key": "C",
+      "text": "71"
+     },
+     {
+      "key": "D",
+      "text": "171"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: ×2, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 83."
+   },
+   {
+    "no": 1291,
+    "text": "28, 39, 52, 67, 84, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "103"
+     },
+     {
+      "key": "B",
+      "text": "122"
+     },
+     {
+      "key": "C",
+      "text": "123"
+     },
+     {
+      "key": "D",
+      "text": "98"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bilangan kuadrat berurutan ditambah 3: 5², 6², 7², … Jadi angka berikutnya adalah 103."
+   },
+   {
+    "no": 1292,
+    "text": "31, 40, 37, 46, …, 52, 49, 58",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "39"
+     },
+     {
+      "key": "B",
+      "text": "50"
+     },
+     {
+      "key": "C",
+      "text": "49"
+     },
+     {
+      "key": "D",
+      "text": "43"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: +9, lalu −3. Jadi angka yang hilang adalah 43."
+   },
+   {
+    "no": 1293,
+    "text": "2, 5, 10, 17, 26, 37, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "50"
+     },
+     {
+      "key": "B",
+      "text": "61"
+     },
+     {
+      "key": "C",
+      "text": "54"
+     },
+     {
+      "key": "D",
+      "text": "67"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 2: +3, +5, +7, +9, +11, +13. Jadi angka berikutnya adalah 50."
+   },
+   {
+    "no": 1294,
+    "text": "12, 53, 17, 50, 22, 47, 27, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "44"
+     },
+     {
+      "key": "C",
+      "text": "50"
+     },
+     {
+      "key": "D",
+      "text": "24"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (12, 17, …) +5, suku genap (53, 50, …) −3. Jadi angka berikutnya adalah 44."
+   },
+   {
+    "no": 1295,
+    "text": "11, 13, 16, 20, 25, 31, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "36"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "47"
+     },
+     {
+      "key": "D",
+      "text": "44"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 1: +2, +3, +4, +5, +6, +7. Jadi angka berikutnya adalah 38."
+   },
+   {
+    "no": 1296,
+    "text": "103, 97, 91, 85, 79, 73, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "62"
+     },
+     {
+      "key": "B",
+      "text": "76"
+     },
+     {
+      "key": "C",
+      "text": "73"
+     },
+     {
+      "key": "D",
+      "text": "67"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 67."
+   },
+   {
+    "no": 1297,
+    "text": "39, 51, 49, 61, 59, 71, 69, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "79"
+     },
+     {
+      "key": "B",
+      "text": "89"
+     },
+     {
+      "key": "C",
+      "text": "91"
+     },
+     {
+      "key": "D",
+      "text": "81"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: +12, lalu −2. Jadi angka berikutnya adalah 81."
+   },
+   {
+    "no": 1298,
+    "text": "53, 66, 79, 92, 105, …, 131",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "113"
+     },
+     {
+      "key": "B",
+      "text": "118"
+     },
+     {
+      "key": "C",
+      "text": "103"
+     },
+     {
+      "key": "D",
+      "text": "119"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 13. Jadi angka yang hilang adalah 118."
+   },
+   {
+    "no": 1299,
+    "text": "5, 3, 8, 11, 19, 30, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "49"
+     },
+     {
+      "key": "C",
+      "text": "98"
+     },
+     {
+      "key": "D",
+      "text": "68"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 49."
+   },
+   {
+    "no": 1300,
+    "text": "3, 5, …, 17, 33, 65, 129",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "7"
+     },
+     {
+      "key": "B",
+      "text": "11"
+     },
+     {
+      "key": "C",
+      "text": "12"
+     },
+     {
+      "key": "D",
+      "text": "9"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 9."
+   },
+   {
+    "no": 1301,
+    "text": "13, 14, 16, 20, 28, 44, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "79"
+     },
+     {
+      "key": "B",
+      "text": "76"
+     },
+     {
+      "key": "C",
+      "text": "108"
+     },
+     {
+      "key": "D",
+      "text": "172"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 76."
+   },
+   {
+    "no": 1302,
+    "text": "2, 7, 4, 9, 6, …, 8, 13",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "8"
+     },
+     {
+      "key": "B",
+      "text": "10"
+     },
+     {
+      "key": "C",
+      "text": "11"
+     },
+     {
+      "key": "D",
+      "text": "9"
+     }
+    ],
+    "answer": "C",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 4, …) +2, suku genap (7, 9, …) +2. Jadi angka yang hilang adalah 11."
+   },
+   {
+    "no": 1303,
+    "text": "114, 111, 108, 105, 102, …, 96",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "100"
+     },
+     {
+      "key": "B",
+      "text": "111"
+     },
+     {
+      "key": "C",
+      "text": "103"
+     },
+     {
+      "key": "D",
+      "text": "99"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 3. Jadi angka yang hilang adalah 99."
+   },
+   {
+    "no": 1304,
+    "text": "18, 19, …, 27, 34, 43, 54",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "24"
+     },
+     {
+      "key": "B",
+      "text": "20"
+     },
+     {
+      "key": "C",
+      "text": "22"
+     },
+     {
+      "key": "D",
+      "text": "21"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka yang hilang adalah 22."
+   },
+   {
+    "no": 1305,
+    "text": "32, 40, 37, 45, 42, 50, 47, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "60"
+     },
+     {
+      "key": "C",
+      "text": "52"
+     },
+     {
+      "key": "D",
+      "text": "59"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: +8, lalu −3. Jadi angka berikutnya adalah 55."
+   },
+   {
+    "no": 1306,
+    "text": "18, 23, 30, …, 50, 63, 78",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "36"
+     },
+     {
+      "key": "B",
+      "text": "39"
+     },
+     {
+      "key": "C",
+      "text": "41"
+     },
+     {
+      "key": "D",
+      "text": "38"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 39."
+   },
+   {
+    "no": 1307,
+    "text": "19, 13, 24, 20, 29, 27, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "39"
+     },
+     {
+      "key": "B",
+      "text": "41"
+     },
+     {
+      "key": "C",
+      "text": "37"
+     },
+     {
+      "key": "D",
+      "text": "34"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (19, 24, …) +5, suku genap (13, 20, …) +7. Jadi angka berikutnya adalah 34."
+   },
+   {
+    "no": 1308,
+    "text": "1, 4, 5, 9, 14, …, 37",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "26"
+     },
+     {
+      "key": "B",
+      "text": "22"
+     },
+     {
+      "key": "C",
+      "text": "24"
+     },
+     {
+      "key": "D",
+      "text": "23"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 23."
+   },
+   {
+    "no": 1309,
+    "text": "3, 4, 6, 10, 18, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "162"
+     },
+     {
+      "key": "B",
+      "text": "98"
+     },
+     {
+      "key": "C",
+      "text": "69"
+     },
+     {
+      "key": "D",
+      "text": "66"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 66."
+   },
+   {
+    "no": 1310,
+    "text": "6, 8, …, 24, 38, 56, 78",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "14"
+     },
+     {
+      "key": "B",
+      "text": "11"
+     },
+     {
+      "key": "C",
+      "text": "15"
+     },
+     {
+      "key": "D",
+      "text": "17"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka yang hilang adalah 14."
+   },
+   {
+    "no": 1311,
+    "text": "25, 32, 26, 33, 27, 34, …, 35",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "28"
+     },
+     {
+      "key": "B",
+      "text": "26"
+     },
+     {
+      "key": "C",
+      "text": "25"
+     },
+     {
+      "key": "D",
+      "text": "35"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: +7, lalu −6. Jadi angka yang hilang adalah 28."
+   },
+   {
+    "no": 1312,
+    "text": "5, 2, 7, …, 16, 25, 41",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "12"
+     },
+     {
+      "key": "B",
+      "text": "9"
+     },
+     {
+      "key": "C",
+      "text": "8"
+     },
+     {
+      "key": "D",
+      "text": "6"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 9."
+   },
+   {
+    "no": 1313,
+    "text": "15, 17, 21, 27, 35, 45, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "57"
+     },
+     {
+      "key": "B",
+      "text": "73"
+     },
+     {
+      "key": "C",
+      "text": "61"
+     },
+     {
+      "key": "D",
+      "text": "67"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 57."
+   },
+   {
+    "no": 1314,
+    "text": "10, 15, 24, 37, 54, 75, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "121"
+     },
+     {
+      "key": "B",
+      "text": "133"
+     },
+     {
+      "key": "C",
+      "text": "110"
+     },
+     {
+      "key": "D",
+      "text": "100"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka berikutnya adalah 100."
+   },
+   {
+    "no": 1315,
+    "text": "5, 3, 8, 11, 19, …, 49",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "28"
+     },
+     {
+      "key": "B",
+      "text": "30"
+     },
+     {
+      "key": "C",
+      "text": "35"
+     },
+     {
+      "key": "D",
+      "text": "31"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 30."
+   },
+   {
+    "no": 1316,
+    "text": "64, 125, 216, 343, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "537"
+     },
+     {
+      "key": "B",
+      "text": "681"
+     },
+     {
+      "key": "C",
+      "text": "81"
+     },
+     {
+      "key": "D",
+      "text": "512"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bilangan pangkat tiga berurutan: 4³, 5³, 6³, … Jadi angka berikutnya adalah 512."
+   },
+   {
+    "no": 1317,
+    "text": "4, 7, 13, 25, 49, …, 193",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "97"
+     },
+     {
+      "key": "B",
+      "text": "93"
+     },
+     {
+      "key": "C",
+      "text": "122"
+     },
+     {
+      "key": "D",
+      "text": "101"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 97."
+   },
+   {
+    "no": 1318,
+    "text": "29, 40, 35, 46, 41, 52, …, 58",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "45"
+     },
+     {
+      "key": "C",
+      "text": "56"
+     },
+     {
+      "key": "D",
+      "text": "47"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: +11, lalu −5. Jadi angka yang hilang adalah 47."
+   },
+   {
+    "no": 1319,
+    "text": "12, 13, 17, 24, …, 47, 63",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "36"
+     },
+     {
+      "key": "B",
+      "text": "35"
+     },
+     {
+      "key": "C",
+      "text": "34"
+     },
+     {
+      "key": "D",
+      "text": "37"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 3: +1, +4, +7, +10, +13, +16. Jadi angka yang hilang adalah 34."
+   },
+   {
+    "no": 1320,
+    "text": "2, 6, 11, …, 38, 114, 119",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "25"
+     },
+     {
+      "key": "B",
+      "text": "36"
+     },
+     {
+      "key": "C",
+      "text": "31"
+     },
+     {
+      "key": "D",
+      "text": "33"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: ×3, lalu +5, dan seterusnya. Jadi angka yang hilang adalah 33."
+   },
+   {
+    "no": 1321,
+    "text": "15, 18, …, 36, 60, 108, 204",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "25"
+     },
+     {
+      "key": "B",
+      "text": "28"
+     },
+     {
+      "key": "C",
+      "text": "24"
+     },
+     {
+      "key": "D",
+      "text": "27"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 24."
+   },
+   {
+    "no": 1322,
+    "text": "2, 3, 5, 8, 12, 17, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "23"
+     },
+     {
+      "key": "B",
+      "text": "21"
+     },
+     {
+      "key": "C",
+      "text": "31"
+     },
+     {
+      "key": "D",
+      "text": "28"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 1: +1, +2, +3, +4, +5, +6. Jadi angka berikutnya adalah 23."
+   },
+   {
+    "no": 1323,
+    "text": "10, 11, 13, 17, 25, 41, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "105"
+     },
+     {
+      "key": "B",
+      "text": "82"
+     },
+     {
+      "key": "C",
+      "text": "73"
+     },
+     {
+      "key": "D",
+      "text": "169"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 73."
+   },
+   {
+    "no": 1324,
+    "text": "17, 21, 28, 38, 51, 67, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "86"
+     },
+     {
+      "key": "B",
+      "text": "98"
+     },
+     {
+      "key": "C",
+      "text": "111"
+     },
+     {
+      "key": "D",
+      "text": "102"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 86."
+   },
+   {
+    "no": 1325,
+    "text": "18, 46, 21, 44, 24, 42, …, 40",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "26"
+     },
+     {
+      "key": "B",
+      "text": "27"
+     },
+     {
+      "key": "C",
+      "text": "42"
+     },
+     {
+      "key": "D",
+      "text": "24"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (18, 21, …) +3, suku genap (46, 44, …) −2. Jadi angka yang hilang adalah 27."
+   },
+   {
+    "no": 1326,
+    "text": "5, 10, 20, 40, 80, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "152"
+     },
+     {
+      "key": "B",
+      "text": "240"
+     },
+     {
+      "key": "C",
+      "text": "160"
+     },
+     {
+      "key": "D",
+      "text": "322"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 160."
+   },
+   {
+    "no": 1327,
+    "text": "94, 90, 86, 82, 78, 74, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "67"
+     },
+     {
+      "key": "B",
+      "text": "61"
+     },
+     {
+      "key": "C",
+      "text": "74"
+     },
+     {
+      "key": "D",
+      "text": "70"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 4. Jadi angka berikutnya adalah 70."
+   },
+   {
+    "no": 1328,
+    "text": "10, 17, 26, 37, 50, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "81"
+     },
+     {
+      "key": "B",
+      "text": "62"
+     },
+     {
+      "key": "C",
+      "text": "80"
+     },
+     {
+      "key": "D",
+      "text": "65"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bilangan kuadrat berurutan ditambah 1: 3², 4², 5², … Jadi angka berikutnya adalah 65."
+   },
+   {
+    "no": 1329,
+    "text": "4, 8, 13, 26, 31, 62, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "72"
+     },
+     {
+      "key": "B",
+      "text": "67"
+     },
+     {
+      "key": "C",
+      "text": "76"
+     },
+     {
+      "key": "D",
+      "text": "139"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: ×2, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 67."
+   },
+   {
+    "no": 1330,
+    "text": "27, 64, 125, 216, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "343"
+     },
+     {
+      "key": "B",
+      "text": "64"
+     },
+     {
+      "key": "C",
+      "text": "292"
+     },
+     {
+      "key": "D",
+      "text": "470"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bilangan pangkat tiga berurutan: 3³, 4³, 5³, … Jadi angka berikutnya adalah 343."
+   },
+   {
+    "no": 1331,
+    "text": "11, 13, 19, 29, 43, 61, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "101"
+     },
+     {
+      "key": "B",
+      "text": "113"
+     },
+     {
+      "key": "C",
+      "text": "91"
+     },
+     {
+      "key": "D",
+      "text": "83"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka berikutnya adalah 83."
+   },
+   {
+    "no": 1332,
+    "text": "9, 5, 14, 19, 33, 52, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "118"
+     },
+     {
+      "key": "B",
+      "text": "170"
+     },
+     {
+      "key": "C",
+      "text": "85"
+     },
+     {
+      "key": "D",
+      "text": "81"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 85."
+   },
+   {
+    "no": 1333,
+    "text": "4, 8, 16, 32, …, 128",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "58"
+     },
+     {
+      "key": "B",
+      "text": "81"
+     },
+     {
+      "key": "C",
+      "text": "64"
+     },
+     {
+      "key": "D",
+      "text": "73"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 64."
+   },
+   {
+    "no": 1334,
+    "text": "18, 23, 32, 45, 62, …, 108",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "86"
+     },
+     {
+      "key": "B",
+      "text": "79"
+     },
+     {
+      "key": "C",
+      "text": "95"
+     },
+     {
+      "key": "D",
+      "text": "83"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka yang hilang adalah 83."
+   },
+   {
+    "no": 1335,
+    "text": "1, 2, 6, 24, 120, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "4321"
+     },
+     {
+      "key": "B",
+      "text": "720"
+     },
+     {
+      "key": "C",
+      "text": "756"
+     },
+     {
+      "key": "D",
+      "text": "3600"
+     }
+    ],
+    "answer": "B",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 720."
+   },
+   {
+    "no": 1336,
+    "text": "20, 22, 27, 35, 46, 60, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "80"
+     },
+     {
+      "key": "B",
+      "text": "77"
+     },
+     {
+      "key": "C",
+      "text": "100"
+     },
+     {
+      "key": "D",
+      "text": "91"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 3: +2, +5, +8, +11, +14, +17. Jadi angka berikutnya adalah 77."
+   },
+   {
+    "no": 1337,
+    "text": "29, 37, 35, 43, 41, 49, 47, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "53"
+     },
+     {
+      "key": "C",
+      "text": "61"
+     },
+     {
+      "key": "D",
+      "text": "51"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: +8, lalu −2. Jadi angka berikutnya adalah 55."
+   },
+   {
+    "no": 1338,
+    "text": "5, 10, 11, 22, 23, 46, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "48"
+     },
+     {
+      "key": "B",
+      "text": "95"
+     },
+     {
+      "key": "C",
+      "text": "47"
+     },
+     {
+      "key": "D",
+      "text": "53"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: ×2, lalu +1, dan seterusnya. Jadi angka berikutnya adalah 47."
+   },
+   {
+    "no": 1339,
+    "text": "17, 22, 31, 44, 61, 82, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "140"
+     },
+     {
+      "key": "B",
+      "text": "117"
+     },
+     {
+      "key": "C",
+      "text": "107"
+     },
+     {
+      "key": "D",
+      "text": "128"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka berikutnya adalah 107."
+   },
+   {
+    "no": 1340,
+    "text": "16, 16, 22, 20, 28, 24, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "28"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "34"
+     },
+     {
+      "key": "D",
+      "text": "27"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (16, 22, …) +6, suku genap (16, 20, …) +4. Jadi angka berikutnya adalah 28."
+   },
+   {
+    "no": 1341,
+    "text": "7, 9, 13, 21, 37, 69, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "197"
+     },
+     {
+      "key": "B",
+      "text": "325"
+     },
+     {
+      "key": "C",
+      "text": "133"
+     },
+     {
+      "key": "D",
+      "text": "127"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 133."
+   },
+   {
+    "no": 1342,
+    "text": "3, 6, 18, …, 360, 2160",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "75"
+     },
+     {
+      "key": "B",
+      "text": "81"
+     },
+     {
+      "key": "C",
+      "text": "190"
+     },
+     {
+      "key": "D",
+      "text": "72"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 72."
+   },
+   {
+    "no": 1343,
+    "text": "3, 10, 17, 24, 31, 38, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "43"
+     },
+     {
+      "key": "B",
+      "text": "45"
+     },
+     {
+      "key": "C",
+      "text": "38"
+     },
+     {
+      "key": "D",
+      "text": "53"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 7. Jadi angka berikutnya adalah 45."
+   },
+   {
+    "no": 1344,
+    "text": "31, 38, 36, 43, 41, 48, …, 53",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "44"
+     },
+     {
+      "key": "B",
+      "text": "51"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "48"
+     }
+    ],
+    "answer": "C",
+    "explain": "Operasi bergantian: +7, lalu −2. Jadi angka yang hilang adalah 46."
+   },
+   {
+    "no": 1345,
+    "text": "8, 3, 11, 14, …, 39, 64",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "27"
+     },
+     {
+      "key": "B",
+      "text": "25"
+     },
+     {
+      "key": "C",
+      "text": "22"
+     },
+     {
+      "key": "D",
+      "text": "28"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 25."
+   },
+   {
+    "no": 1346,
+    "text": "126, 120, 114, 108, 102, 96, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "85"
+     },
+     {
+      "key": "B",
+      "text": "96"
+     },
+     {
+      "key": "C",
+      "text": "102"
+     },
+     {
+      "key": "D",
+      "text": "90"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 90."
+   },
+   {
+    "no": 1347,
+    "text": "13, 24, 20, 31, 27, 38, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "41"
+     },
+     {
+      "key": "B",
+      "text": "52"
+     },
+     {
+      "key": "C",
+      "text": "49"
+     },
+     {
+      "key": "D",
+      "text": "45"
+     }
+    ],
+    "answer": "D",
+    "explain": "Operasi bergantian: +11, lalu −4. Jadi angka berikutnya adalah 45."
+   },
+   {
+    "no": 1348,
+    "text": "88, 82, 76, 70, 64, 58, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "48"
+     },
+     {
+      "key": "B",
+      "text": "47"
+     },
+     {
+      "key": "C",
+      "text": "58"
+     },
+     {
+      "key": "D",
+      "text": "52"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 52."
+   },
+   {
+    "no": 1349,
+    "text": "6, 20, 9, 24, 12, 28, 15, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "19"
+     },
+     {
+      "key": "B",
+      "text": "35"
+     },
+     {
+      "key": "C",
+      "text": "33"
+     },
+     {
+      "key": "D",
+      "text": "32"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (6, 9, …) +3, suku genap (20, 24, …) +4. Jadi angka berikutnya adalah 32."
+   },
+   {
+    "no": 1350,
+    "text": "29, 8, 33, 12, 37, 16, 41, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "20"
+     },
+     {
+      "key": "B",
+      "text": "24"
+     },
+     {
+      "key": "C",
+      "text": "45"
+     },
+     {
+      "key": "D",
+      "text": "19"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 33, …) +4, suku genap (8, 12, …) +4. Jadi angka berikutnya adalah 20."
+   },
+   {
+    "no": 1351,
+    "text": "6, 12, 24, …, 96, 192",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "42"
+     },
+     {
+      "key": "B",
+      "text": "52"
+     },
+     {
+      "key": "C",
+      "text": "61"
+     },
+     {
+      "key": "D",
+      "text": "48"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 48."
+   },
+   {
+    "no": 1352,
+    "text": "15, 16, 18, 22, 30, 46, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "78"
+     },
+     {
+      "key": "B",
+      "text": "174"
+     },
+     {
+      "key": "C",
+      "text": "110"
+     },
+     {
+      "key": "D",
+      "text": "72"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 78."
+   },
+   {
+    "no": 1353,
+    "text": "2, 6, 8, 9, 14, 12, 20, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "15"
+     },
+     {
+      "key": "B",
+      "text": "16"
+     },
+     {
+      "key": "C",
+      "text": "23"
+     },
+     {
+      "key": "D",
+      "text": "21"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 8, …) +6, suku genap (6, 9, …) +3. Jadi angka berikutnya adalah 15."
+   },
+   {
+    "no": 1354,
+    "text": "4, 9, 16, 25, 36, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "63"
+     },
+     {
+      "key": "B",
+      "text": "51"
+     },
+     {
+      "key": "C",
+      "text": "49"
+     },
+     {
+      "key": "D",
+      "text": "62"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan: 2², 3², 4², … Jadi angka berikutnya adalah 49."
+   },
+   {
+    "no": 1355,
+    "text": "5, 8, 15, 26, 41, 60, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "114"
+     },
+     {
+      "key": "C",
+      "text": "102"
+     },
+     {
+      "key": "D",
+      "text": "91"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 4: +3, +7, +11, +15, +19, +23. Jadi angka berikutnya adalah 83."
+   },
+   {
+    "no": 1356,
+    "text": "12, 43, 17, 41, 22, 39, …, 37",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "27"
+     },
+     {
+      "key": "B",
+      "text": "39"
+     },
+     {
+      "key": "C",
+      "text": "24"
+     },
+     {
+      "key": "D",
+      "text": "30"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (12, 17, …) +5, suku genap (43, 41, …) −2. Jadi angka yang hilang adalah 27."
+   },
+   {
+    "no": 1357,
+    "text": "8, 9, 12, 17, 24, 33, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "44"
+     },
+     {
+      "key": "B",
+      "text": "38"
+     },
+     {
+      "key": "C",
+      "text": "53"
+     },
+     {
+      "key": "D",
+      "text": "59"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka berikutnya adalah 44."
+   },
+   {
+    "no": 1358,
+    "text": "9, 14, 22, 33, 47, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "76"
+     },
+     {
+      "key": "B",
+      "text": "84"
+     },
+     {
+      "key": "C",
+      "text": "101"
+     },
+     {
+      "key": "D",
+      "text": "110"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka berikutnya adalah 84."
+   },
+   {
+    "no": 1359,
+    "text": "4, 12, 14, 42, 44, …, 134",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "132"
+     },
+     {
+      "key": "B",
+      "text": "150"
+     },
+     {
+      "key": "C",
+      "text": "90"
+     },
+     {
+      "key": "D",
+      "text": "144"
+     }
+    ],
+    "answer": "A",
+    "explain": "Operasi bergantian: ×3, lalu +2, dan seterusnya. Jadi angka yang hilang adalah 132."
+   },
+   {
+    "no": 1360,
+    "text": "19, 25, 33, 43, 55, 69, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "85"
+     },
+     {
+      "key": "B",
+      "text": "97"
+     },
+     {
+      "key": "C",
+      "text": "99"
+     },
+     {
+      "key": "D",
+      "text": "105"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka berikutnya adalah 85."
+   },
+   {
+    "no": 1361,
+    "text": "7, 23, 9, 25, 11, 27, 13, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "29"
+     },
+     {
+      "key": "B",
+      "text": "31"
+     },
+     {
+      "key": "C",
+      "text": "26"
+     },
+     {
+      "key": "D",
+      "text": "15"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (7, 9, …) +2, suku genap (23, 25, …) +2. Jadi angka berikutnya adalah 29."
+   },
+   {
+    "no": 1362,
+    "text": "4, 9, 13, 22, 35, 57, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "92"
+     },
+     {
+      "key": "B",
+      "text": "127"
+     },
+     {
+      "key": "C",
+      "text": "96"
+     },
+     {
+      "key": "D",
+      "text": "184"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 92."
+   },
+   {
+    "no": 1363,
+    "text": "4, 8, 16, …, 64, 128",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "31"
+     },
+     {
+      "key": "B",
+      "text": "41"
+     },
+     {
+      "key": "C",
+      "text": "32"
+     },
+     {
+      "key": "D",
+      "text": "34"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 32."
+   },
+   {
+    "no": 1364,
+    "text": "6, 11, 18, …, 38, 51, 66",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "26"
+     },
+     {
+      "key": "B",
+      "text": "27"
+     },
+     {
+      "key": "C",
+      "text": "29"
+     },
+     {
+      "key": "D",
+      "text": "25"
+     }
+    ],
+    "answer": "B",
+    "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 27."
+   },
+   {
+    "no": 1365,
+    "text": "12, 25, 38, 51, 64, 77, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "82"
+     },
+     {
+      "key": "B",
+      "text": "77"
+     },
+     {
+      "key": "C",
+      "text": "104"
+     },
+     {
+      "key": "D",
+      "text": "90"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku ditambah 13. Jadi angka berikutnya adalah 90."
+   },
+   {
+    "no": 1366,
+    "text": "4, 4, 9, 8, 14, 12, …, 16",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "20"
+     },
+     {
+      "key": "B",
+      "text": "18"
+     },
+     {
+      "key": "C",
+      "text": "15"
+     },
+     {
+      "key": "D",
+      "text": "19"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (4, 9, …) +5, suku genap (4, 8, …) +4. Jadi angka yang hilang adalah 19."
+   },
+   {
+    "no": 1367,
+    "text": "14, 17, 23, 35, 59, …, 203",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "107"
+     },
+     {
+      "key": "B",
+      "text": "102"
+     },
+     {
+      "key": "C",
+      "text": "132"
+     },
+     {
+      "key": "D",
+      "text": "122"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 107."
+   },
+   {
+    "no": 1368,
+    "text": "5, 27, 7, 29, 9, 31, 11, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "13"
+     },
+     {
+      "key": "B",
+      "text": "35"
+     },
+     {
+      "key": "C",
+      "text": "33"
+     },
+     {
+      "key": "D",
+      "text": "31"
+     }
+    ],
+    "answer": "C",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 7, …) +2, suku genap (27, 29, …) +2. Jadi angka berikutnya adalah 33."
+   },
+   {
+    "no": 1369,
+    "text": "4, 16, 28, 40, 52, 64, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "64"
+     },
+     {
+      "key": "B",
+      "text": "76"
+     },
+     {
+      "key": "C",
+      "text": "70"
+     },
+     {
+      "key": "D",
+      "text": "89"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 12. Jadi angka berikutnya adalah 76."
+   },
+   {
+    "no": 1370,
+    "text": "14, 19, 26, 35, 46, 59, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "74"
+     },
+     {
+      "key": "B",
+      "text": "87"
+     },
+     {
+      "key": "C",
+      "text": "68"
+     },
+     {
+      "key": "D",
+      "text": "93"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka berikutnya adalah 74."
+   },
+   {
+    "no": 1371,
+    "text": "6, 10, 15, 21, 28, 36, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "41"
+     },
+     {
+      "key": "B",
+      "text": "56"
+     },
+     {
+      "key": "C",
+      "text": "45"
+     },
+     {
+      "key": "D",
+      "text": "53"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 1: +4, +5, +6, +7, +8, +9. Jadi angka berikutnya adalah 45."
+   },
+   {
+    "no": 1372,
+    "text": "6, 7, 13, 20, 33, …, 86",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "55"
+     },
+     {
+      "key": "B",
+      "text": "53"
+     },
+     {
+      "key": "C",
+      "text": "49"
+     },
+     {
+      "key": "D",
+      "text": "60"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 53."
+   },
+   {
+    "no": 1373,
+    "text": "29, 9, 33, 14, 37, 19, …, 24",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "35"
+     },
+     {
+      "key": "B",
+      "text": "22"
+     },
+     {
+      "key": "C",
+      "text": "41"
+     },
+     {
+      "key": "D",
+      "text": "45"
+     }
+    ],
+    "answer": "C",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 33, …) +4, suku genap (9, 14, …) +5. Jadi angka yang hilang adalah 41."
+   },
+   {
+    "no": 1374,
+    "text": "10, 22, 18, 30, 26, 38, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "54"
+     },
+     {
+      "key": "B",
+      "text": "46"
+     },
+     {
+      "key": "C",
+      "text": "44"
+     },
+     {
+      "key": "D",
+      "text": "42"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: +12, lalu −4. Jadi angka berikutnya adalah 46."
+   },
+   {
+    "no": 1375,
+    "text": "2, 4, 6, 10, 16, 26, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "58"
+     },
+     {
+      "key": "B",
+      "text": "42"
+     },
+     {
+      "key": "C",
+      "text": "48"
+     },
+     {
+      "key": "D",
+      "text": "84"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 42."
+   },
+   {
+    "no": 1376,
+    "text": "9, 10, 13, 18, 25, 34, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "49"
+     },
+     {
+      "key": "B",
+      "text": "60"
+     },
+     {
+      "key": "C",
+      "text": "54"
+     },
+     {
+      "key": "D",
+      "text": "45"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka berikutnya adalah 45."
+   },
+   {
+    "no": 1377,
+    "text": "119, 113, …, 101, 95, 89, 83",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "92"
+     },
+     {
+      "key": "B",
+      "text": "107"
+     },
+     {
+      "key": "C",
+      "text": "108"
+     },
+     {
+      "key": "D",
+      "text": "112"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku dikurangi 6. Jadi angka yang hilang adalah 107."
+   },
+   {
+    "no": 1378,
+    "text": "30, 38, 46, 54, 62, 70, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "81"
+     },
+     {
+      "key": "B",
+      "text": "78"
+     },
+     {
+      "key": "C",
+      "text": "70"
+     },
+     {
+      "key": "D",
+      "text": "87"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 78."
+   },
+   {
+    "no": 1379,
+    "text": "3, 41, 6, 38, 9, 35, 12, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "32"
+     },
+     {
+      "key": "B",
+      "text": "9"
+     },
+     {
+      "key": "C",
+      "text": "30"
+     },
+     {
+      "key": "D",
+      "text": "35"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (3, 6, …) +3, suku genap (41, 38, …) −3. Jadi angka berikutnya adalah 32."
+   },
+   {
+    "no": 1380,
+    "text": "3, 8, 11, 19, 30, 49, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "79"
+     },
+     {
+      "key": "B",
+      "text": "109"
+     },
+     {
+      "key": "C",
+      "text": "70"
+     },
+     {
+      "key": "D",
+      "text": "158"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 79."
+   },
+   {
+    "no": 1381,
+    "text": "2, 8, 10, 18, 28, …, 74",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "48"
+     },
+     {
+      "key": "B",
+      "text": "52"
+     },
+     {
+      "key": "C",
+      "text": "42"
+     },
+     {
+      "key": "D",
+      "text": "46"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 46."
+   },
+   {
+    "no": 1382,
+    "text": "1, 4, 9, 16, 25, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "48"
+     },
+     {
+      "key": "B",
+      "text": "36"
+     },
+     {
+      "key": "C",
+      "text": "47"
+     },
+     {
+      "key": "D",
+      "text": "34"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bilangan kuadrat berurutan: 1², 2², 3², … Jadi angka berikutnya adalah 36."
+   },
+   {
+    "no": 1383,
+    "text": "5, 15, 45, 135, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "607"
+     },
+     {
+      "key": "B",
+      "text": "405"
+     },
+     {
+      "key": "C",
+      "text": "1218"
+     },
+     {
+      "key": "D",
+      "text": "345"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 405."
+   },
+   {
+    "no": 1384,
+    "text": "113, 104, …, 86, 77, 68, 59",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "96"
+     },
+     {
+      "key": "B",
+      "text": "83"
+     },
+     {
+      "key": "C",
+      "text": "103"
+     },
+     {
+      "key": "D",
+      "text": "95"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap suku dikurangi 9. Jadi angka yang hilang adalah 95."
+   },
+   {
+    "no": 1385,
+    "text": "10, 12, 18, 28, 42, 60, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "100"
+     },
+     {
+      "key": "B",
+      "text": "112"
+     },
+     {
+      "key": "C",
+      "text": "82"
+     },
+     {
+      "key": "D",
+      "text": "78"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka berikutnya adalah 82."
+   },
+   {
+    "no": 1386,
+    "text": "47, 53, 59, 65, 71, 77, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "83"
+     },
+     {
+      "key": "B",
+      "text": "90"
+     },
+     {
+      "key": "C",
+      "text": "77"
+     },
+     {
+      "key": "D",
+      "text": "79"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap suku ditambah 6. Jadi angka berikutnya adalah 83."
+   },
+   {
+    "no": 1387,
+    "text": "27, 28, 31, 32, 35, 36, 39, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "43"
+     },
+     {
+      "key": "B",
+      "text": "40"
+     },
+     {
+      "key": "C",
+      "text": "38"
+     },
+     {
+      "key": "D",
+      "text": "44"
+     }
+    ],
+    "answer": "B",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (27, 31, …) +4, suku genap (28, 32, …) +4. Jadi angka berikutnya adalah 40."
+   },
+   {
+    "no": 1388,
+    "text": "3, 3, …, 9, 15, 24, 39",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "9"
+     },
+     {
+      "key": "B",
+      "text": "6"
+     },
+     {
+      "key": "C",
+      "text": "7"
+     },
+     {
+      "key": "D",
+      "text": "5"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 6."
+   },
+   {
+    "no": 1389,
+    "text": "14, 19, 25, 32, …, 49, 59",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "36"
+     },
+     {
+      "key": "B",
+      "text": "44"
+     },
+     {
+      "key": "C",
+      "text": "40"
+     },
+     {
+      "key": "D",
+      "text": "41"
+     }
+    ],
+    "answer": "C",
+    "explain": "Selisihnya bertambah 1: +5, +6, +7, +8, +9, +10. Jadi angka yang hilang adalah 40."
+   },
+   {
+    "no": 1390,
+    "text": "29, 22, 31, 29, 33, 36, 35, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "42"
+     },
+     {
+      "key": "B",
+      "text": "49"
+     },
+     {
+      "key": "C",
+      "text": "45"
+     },
+     {
+      "key": "D",
+      "text": "43"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 31, …) +2, suku genap (22, 29, …) +7. Jadi angka berikutnya adalah 43."
+   },
+   {
+    "no": 1391,
+    "text": "18, 30, 24, 37, 30, 44, 36, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "51"
+     },
+     {
+      "key": "B",
+      "text": "43"
+     },
+     {
+      "key": "C",
+      "text": "55"
+     },
+     {
+      "key": "D",
+      "text": "57"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (18, 24, …) +6, suku genap (30, 37, …) +7. Jadi angka berikutnya adalah 51."
+   },
+   {
+    "no": 1392,
+    "text": "9, 23, 13, 28, 17, 33, 21, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "38"
+     },
+     {
+      "key": "B",
+      "text": "37"
+     },
+     {
+      "key": "C",
+      "text": "42"
+     },
+     {
+      "key": "D",
+      "text": "26"
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada dua deret yang berselang-seling: suku ganjil (9, 13, …) +4, suku genap (23, 28, …) +5. Jadi angka berikutnya adalah 38."
+   },
+   {
+    "no": 1393,
+    "text": "10, 13, 19, 31, 55, 103, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "172"
+     },
+     {
+      "key": "B",
+      "text": "487"
+     },
+     {
+      "key": "C",
+      "text": "295"
+     },
+     {
+      "key": "D",
+      "text": "199"
+     }
+    ],
+    "answer": "D",
+    "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 199."
+   },
+   {
+    "no": 1394,
+    "text": "2, 5, …, 17, 26, 37",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "11"
+     },
+     {
+      "key": "B",
+      "text": "9"
+     },
+     {
+      "key": "C",
+      "text": "10"
+     },
+     {
+      "key": "D",
+      "text": "12"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bilangan kuadrat berurutan ditambah 1: 1², 2², 3², … Jadi angka yang hilang adalah 10."
+   },
+   {
+    "no": 1395,
+    "text": "3, 6, …, 72, 360, 2160",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "20"
+     },
+     {
+      "key": "B",
+      "text": "21"
+     },
+     {
+      "key": "C",
+      "text": "18"
+     },
+     {
+      "key": "D",
+      "text": "40"
+     }
+    ],
+    "answer": "C",
+    "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 18."
+   },
+   {
+    "no": 1396,
+    "text": "35, 41, 39, 45, 43, …, 47, 53",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "46"
+     },
+     {
+      "key": "B",
+      "text": "49"
+     },
+     {
+      "key": "C",
+      "text": "51"
+     },
+     {
+      "key": "D",
+      "text": "55"
+     }
+    ],
+    "answer": "B",
+    "explain": "Operasi bergantian: +6, lalu −2. Jadi angka yang hilang adalah 49."
+   },
+   {
+    "no": 1397,
+    "text": "7, 10, 14, 19, 25, 32, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "40"
+     },
+     {
+      "key": "B",
+      "text": "50"
+     },
+     {
+      "key": "C",
+      "text": "46"
+     },
+     {
+      "key": "D",
+      "text": "47"
+     }
+    ],
+    "answer": "A",
+    "explain": "Selisihnya bertambah 1: +3, +4, +5, +6, +7, +8. Jadi angka berikutnya adalah 40."
+   },
+   {
+    "no": 1398,
+    "text": "38, 51, 66, 83, 102, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "145"
+     },
+     {
+      "key": "B",
+      "text": "144"
+     },
+     {
+      "key": "C",
+      "text": "105"
+     },
+     {
+      "key": "D",
+      "text": "123"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bilangan kuadrat berurutan ditambah 2: 6², 7², 8², … Jadi angka berikutnya adalah 123."
+   },
+   {
+    "no": 1399,
+    "text": "132, 128, 124, …, 116, 112, 108",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "121"
+     },
+     {
+      "key": "B",
+      "text": "120"
+     },
+     {
+      "key": "C",
+      "text": "114"
+     },
+     {
+      "key": "D",
+      "text": "102"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap suku dikurangi 4. Jadi angka yang hilang adalah 120."
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "title": "Bangun Ruang",
+  "subtitle": "Tes Kemampuan Spasial 3D",
+  "minutes": 10,
+  "draw": 20,
+  "mix": {
+   "hitung": 8,
+   "lengkapi": 6,
+   "jaring": 6
+  },
+  "instruction": "Soal terdiri atas tiga jenis: menghitung jumlah kubus pada susunan, menghitung kubus yang kurang agar susunan menjadi balok utuh, dan memilih jaring-jaring kubus. Pada gambar susunan, setiap kubus selalu ditopang kubus di bawahnya (tidak ada kubus melayang), jadi kubus yang tidak terlihat di bawah tumpukan tetap dihitung.",
+  "questions": [
+   {
+    "no": 1400,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b001.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 2 + 2 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1401,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b002.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 3 + 1 + 1 = 13 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1402,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b003.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 2 + 1 + 1 + 1 + 1 = 13 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1403,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b004.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "5 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 2 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1404,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b005.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 + 3 + 3 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1405,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b006.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "16 kubus"
+     },
+     {
+      "key": "C",
+      "text": "17 kubus"
+     },
+     {
+      "key": "D",
+      "text": "15 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 2 + 2 + 2 = 15 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1406,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b007.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "20 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 2 + 3 + 3 + 2 = 17 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1407,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b008.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "26 kubus"
+     },
+     {
+      "key": "B",
+      "text": "25 kubus"
+     },
+     {
+      "key": "C",
+      "text": "24 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 3 + 2 + 2 + 1 + 1 + 2 + 1 + 1 + 1 = 24 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1408,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b009.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 1 + 1 + 3 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1409,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b010.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "5 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 + 3 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1410,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b011.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1411,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b012.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1412,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b013.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1413,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b014.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "15 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 3 + 1 + 1 + 3 = 15 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1414,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b015.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 2 + 2 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1415,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b016.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "15 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 2 + 1 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1416,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b017.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1417,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b018.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 4 + 4 + 1 = 13 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1418,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b019.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 3 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1419,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b020.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1420,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b021.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 2 = 5 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1421,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b022.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "19 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 1 + 4 + 3 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1422,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b023.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 1 + 3 + 2 + 1 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1423,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b024.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 4 + 1 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1424,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b025.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "3 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1425,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b026.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 3 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1426,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b027.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 4 + 2 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1427,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b028.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "16 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 3 + 1 + 1 + 2 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1428,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b029.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 2 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1429,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b030.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1430,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b031.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "5 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1431,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b032.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 3 + 2 + 3 + 1 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1432,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b033.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1433,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b034.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 3 + 3 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1434,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b035.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1435,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b036.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "2 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "5 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1436,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b037.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 1 + 1 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1437,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b038.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 2 + 1 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1438,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b039.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1439,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b040.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1440,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b041.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 + 1 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1441,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b042.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 4 + 1 + 1 + 3 + 1 + 3 = 17 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1442,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b043.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1443,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b044.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 3 + 2 + 1 + 2 + 1 + 1 = 17 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1444,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b045.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 1 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1445,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b046.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 1 + 1 + 1 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1446,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b047.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1447,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b048.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 4 + 2 + 2 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1448,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b049.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "3 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1449,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b050.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "3 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1450,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b051.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1451,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b052.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1452,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b053.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 3 + 2 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1453,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b054.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 3 + 1 + 1 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1454,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b055.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "20 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 3 + 3 + 1 = 17 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1455,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b056.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 1 + 2 + 2 + 1 + 1 + 1 = 15 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1456,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b057.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 1 + 2 + 1 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1457,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b058.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 3 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1458,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b059.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "5 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1459,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b060.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 1 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1460,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b061.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 2 + 1 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1461,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b062.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 2 + 1 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1462,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b063.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 2 + 2 + 2 + 1 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1463,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b064.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 2 + 2 + 2 + 1 + 1 = 15 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1464,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b065.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 2 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1465,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b066.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 2 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1466,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b067.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 1 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1467,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b068.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "5 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 + 2 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1468,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b069.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 1 + 2 + 2 = 13 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1469,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b070.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1470,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b071.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 1 + 1 + 1 + 1 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1471,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b072.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 2 + 2 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1472,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b073.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 1 + 1 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1473,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b074.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 1 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1474,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b075.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 2 + 2 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1475,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b076.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1476,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b077.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "3 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1477,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b078.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 2 + 1 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1478,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b079.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "21 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "20 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 2 + 4 + 4 = 20 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1479,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b080.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1480,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b081.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "5 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 1 = 9 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1481,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b082.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 3 + 1 + 1 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1482,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b083.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 3 = 10 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1483,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b084.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 1 + 2 + 1 + 1 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1484,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b085.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "15 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 3 + 1 + 1 + 3 + 1 + 1 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1485,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b086.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "3 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1486,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b087.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "3 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1487,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b088.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 3 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1488,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b089.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 3 + 3 + 3 = 15 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1489,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b090.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 1 + 3 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1490,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b091.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 2 + 1 + 1 + 2 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1491,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b092.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "19 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 3 + 1 + 1 + 2 + 2 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1492,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b093.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "5 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 = 8 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1493,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b094.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1494,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b095.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 1 + 2 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1495,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b096.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 1 + 1 + 2 = 11 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1496,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b097.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1497,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b098.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 1 + 1 + 1 + 1 + 1 + 1 = 14 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1498,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b099.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 12 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1499,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b100.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "19 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 + 3 + 2 + 1 + 1 + 1 = 16 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1500,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b101.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "27 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 27 − 10 = 17 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1501,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 2?",
+    "image": "img/p3/b102.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "24 kubus"
+     },
+     {
+      "key": "B",
+      "text": "16 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 4 × 2 = 24 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 24 − 10 = 14 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1502,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b103.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 27 − 17 = 10 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1503,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
+    "image": "img/p3/b104.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1504,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 4?",
+    "image": "img/p3/b105.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "30 kubus"
+     },
+     {
+      "key": "C",
+      "text": "31 kubus"
+     },
+     {
+      "key": "D",
+      "text": "48 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 4 × 3 × 4 = 48 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 48 − 17 = 31 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1505,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
+    "image": "img/p3/b106.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "25 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "23 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 36 − 13 = 23 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1506,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 3?",
+    "image": "img/p3/b107.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 2 × 2 × 3 = 12 kubus. Susunan sekarang berisi 7 kubus. Kekurangannya 12 − 7 = 5 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1507,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b108.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "22 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "20 kubus"
+     },
+     {
+      "key": "D",
+      "text": "32 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 32 − 10 = 22 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1508,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b109.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "27 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1509,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b110.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "18 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "32 kubus"
+     },
+     {
+      "key": "D",
+      "text": "20 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 32 − 14 = 18 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1510,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b111.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 27 − 13 = 14 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1511,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 2?",
+    "image": "img/p3/b112.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "2 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "1 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 2 × 2 = 12 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 12 − 10 = 2 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1512,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b113.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 32 − 14 = 18 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1513,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b114.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 27 − 10 = 17 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1514,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b115.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "48 kubus"
+     },
+     {
+      "key": "C",
+      "text": "34 kubus"
+     },
+     {
+      "key": "D",
+      "text": "33 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 48 − 14 = 34 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1515,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b116.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "28 kubus"
+     },
+     {
+      "key": "B",
+      "text": "48 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "30 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 18 kubus. Kekurangannya 48 − 18 = 30 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1516,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
+    "image": "img/p3/b117.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1517,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "image": "img/p3/b118.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "21 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "19 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1518,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
+    "image": "img/p3/b119.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1519,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 3?",
+    "image": "img/p3/b120.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 4 × 2 × 3 = 24 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 24 − 9 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1520,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
+    "image": "img/p3/b121.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "36 kubus"
+     },
+     {
+      "key": "B",
+      "text": "25 kubus"
+     },
+     {
+      "key": "C",
+      "text": "24 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 36 − 12 = 24 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1521,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 4?",
+    "image": "img/p3/b122.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 2 × 4 = 24 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 24 − 9 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1522,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "image": "img/p3/b123.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "19 kubus"
+     },
+     {
+      "key": "B",
+      "text": "22 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1523,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 2?",
+    "image": "img/p3/b124.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 2 × 2 = 16 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 16 − 6 = 10 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1524,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b125.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "27 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 27 − 11 = 16 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1525,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
+    "image": "img/p3/b126.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "22 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "14 kubus"
+     },
+     {
+      "key": "D",
+      "text": "25 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1526,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b127.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
+      "text": "27 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1527,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b128.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "23 kubus"
+     },
+     {
+      "key": "C",
+      "text": "32 kubus"
+     },
+     {
+      "key": "D",
+      "text": "22 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 32 − 9 = 23 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1528,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 2?",
+    "image": "img/p3/b129.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "3 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 2 × 2 = 12 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 12 − 6 = 6 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1529,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
+    "image": "img/p3/b130.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "9 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 16 − 9 = 7 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1530,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
+    "image": "img/p3/b131.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 24 − 10 = 14 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1531,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
+    "image": "img/p3/b132.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "19 kubus"
+     },
+     {
+      "key": "D",
+      "text": "21 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1532,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b133.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1533,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
+    "image": "img/p3/b134.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "23 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "22 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1534,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 3?",
+    "image": "img/p3/b135.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "2 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 2 × 3 = 12 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 12 − 10 = 2 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1535,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 2?",
+    "image": "img/p3/b136.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 3 × 2 = 18 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 18 − 10 = 8 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1536,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b137.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "32 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 32 − 17 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1537,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b138.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "48 kubus"
+     },
+     {
+      "key": "C",
+      "text": "28 kubus"
+     },
+     {
+      "key": "D",
+      "text": "31 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 48 − 17 = 31 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1538,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b139.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "27 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1539,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b140.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "48 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "35 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 48 − 16 = 32 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1540,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
+    "image": "img/p3/b141.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 16 − 11 = 5 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1541,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 2?",
+    "image": "img/p3/b142.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "2 kubus"
+     },
+     {
+      "key": "D",
+      "text": "3 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 3 × 2 = 12 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 12 − 10 = 2 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1542,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "image": "img/p3/b143.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 kubus"
+     },
+     {
+      "key": "B",
+      "text": "22 kubus"
+     },
+     {
+      "key": "C",
+      "text": "21 kubus"
+     },
+     {
+      "key": "D",
+      "text": "36 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1543,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
+    "image": "img/p3/b144.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "19 kubus"
+     },
+     {
+      "key": "C",
+      "text": "18 kubus"
+     },
+     {
+      "key": "D",
+      "text": "36 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1544,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
+    "image": "img/p3/b145.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "24 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "11 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 24 − 11 = 13 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1545,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b146.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "27 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "13 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 27 − 14 = 13 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1546,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
+    "image": "img/p3/b147.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "2 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 16 − 12 = 4 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1547,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b148.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
+     },
+     {
+      "key": "C",
+      "text": "32 kubus"
+     },
+     {
+      "key": "D",
+      "text": "22 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 8 kubus. Kekurangannya 32 − 8 = 24 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1548,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
+    "image": "img/p3/b149.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 8 kubus. Kekurangannya 18 − 8 = 10 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1549,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
+    "image": "img/p3/b150.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "23 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "21 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 36 − 13 = 23 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1550,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "image": "img/p3/b151.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "2 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "3 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 5 kubus. Kekurangannya 8 − 5 = 3 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1551,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b152.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "48 kubus"
+     },
+     {
+      "key": "B",
+      "text": "33 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "31 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 15 kubus. Kekurangannya 48 − 15 = 33 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1552,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
+    "image": "img/p3/b153.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "16 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
+     },
+     {
+      "key": "C",
+      "text": "11 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 24 − 16 = 8 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1553,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b154.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "21 kubus"
+     },
+     {
+      "key": "B",
+      "text": "27 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 27 − 9 = 18 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1554,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
+    "image": "img/p3/b155.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "14 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "18 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 18 − 14 = 4 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1555,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "image": "img/p3/b156.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "36 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
+     },
+     {
+      "key": "C",
+      "text": "21 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 36 − 12 = 24 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1556,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 2?",
+    "image": "img/p3/b157.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "16 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 4 × 2 × 2 = 16 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 16 − 9 = 7 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1557,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b158.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "13 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 18 kubus. Kekurangannya 32 − 18 = 14 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1558,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "image": "img/p3/b159.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "1 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 4 kubus. Kekurangannya 8 − 4 = 4 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1559,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
+    "image": "img/p3/b160.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "18 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 18 − 10 = 8 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1560,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b161.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1561,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b162.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1562,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b163.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1563,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b164.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1564,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b165.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1565,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b166.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1566,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b167.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1567,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b168.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1568,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b169.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1569,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b170.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1570,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b171.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1571,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b172.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1572,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b173.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1573,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b174.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1574,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b175.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1575,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b176.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1576,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b177.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1577,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b178.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1578,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b179.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1579,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b180.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1580,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b181.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1581,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b182.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1582,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b183.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1583,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b184.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1584,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b185.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1585,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b186.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1586,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b187.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1587,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b188.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1588,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b189.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1589,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b190.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1590,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b191.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1591,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b192.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1592,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b193.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1593,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b194.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1594,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b195.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1595,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b196.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1596,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b197.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1597,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b198.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1598,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b199.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1599,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b200.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1600,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b201.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1601,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b202.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1602,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b203.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1603,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b204.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1604,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b205.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1605,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b206.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1606,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b207.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1607,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b208.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1608,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b209.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1609,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b210.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1610,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b211.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1611,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b212.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1612,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b213.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1613,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b214.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1614,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b215.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1615,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b216.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1616,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b217.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1617,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b218.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1618,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b219.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1619,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b220.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   }
+  ]
  }
 ];
