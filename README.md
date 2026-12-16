@@ -5,7 +5,7 @@ Website latihan psikotes berbasis browser, tanpa build step dan tanpa backend. S
 
 ## Isi
 
-Empat subtes. Setiap kali tes dimulai, soalnya diambil acak dari bank soal dan urutannya juga acak.
+Lima subtes. Setiap kali tes dimulai, soalnya diambil acak dari bank soal dan urutannya juga acak.
 
 | Subtes | Bank soal | Diambil per tes | Waktu |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Empat subtes. Setiap kali tes dimulai, soalnya diambil acak dari bank soal dan u
 | 2. Hitung Pecahan | 200 | 20 | 5 menit |
 | 3. Selisih Angka | 210 | 30 | 4 menit |
 | 4. Selisih Huruf | 210 | 30 | 4 menit |
+| 5. Penalaran Verbal | 319 | 30 (8 sinonim, 8 antonim, 7 analogi, 7 kesimpulan) | 10 menit |
 
 Fitur: tryout lengkap atau latihan per subtes, timer per subtes, tanda ragu-ragu, navigasi nomor soal,
 pintasan keyboard (A–D, ← →), hasil per subtes, pembahasan, dan riwayat skor.
@@ -25,6 +26,7 @@ pintasan keyboard (A–D, ← →), hasil per subtes, pembahasan, dan riwayat sk
 | `tools/buat_paket3.py` | Membuat `soal3.js` dan gambar rotasi huruf |
 | `tools/pecahan.py` | Generator soal hitung pecahan |
 | `tools/selisih.py` | Generator soal selisih angka dan huruf |
+| `tools/verbal.py` | Daftar kata dan template soal penalaran verbal |
 | `vercel.json` | Konfigurasi Vercel: menyajikan folder `website/` tanpa build |
 
 ## Menjalankan di komputer

@@ -25769,5 +25769,7996 @@ window.BANK3 = [
     "explain": "Huruf tengahnya Q. Dari J ke Q berjarak 7 (di antaranya: K, L, M, N, O, P); dari Q ke Y berjarak 8 (di antaranya: R, S, T, U, V, W, X). Jadi yang paling dekat adalah J."
    }
   ]
+ },
+ {
+  "no": 5,
+  "title": "Penalaran Verbal",
+  "subtitle": "Sinonim, Antonim, Analogi & Penarikan Kesimpulan",
+  "minutes": 10,
+  "draw": 30,
+  "mix": {
+   "sinonim": 8,
+   "antonim": 8,
+   "analogi": 7,
+   "logika": 7
+  },
+  "instruction": "Soal terdiri atas sinonim (persamaan kata), antonim (lawan kata), analogi (hubungan kata), dan penarikan kesimpulan. Untuk soal kesimpulan, anggap semua pernyataan benar dan jawab hanya berdasarkan pernyataan tersebut, bukan berdasarkan pengetahuan umum.",
+  "questions": [
+   {
+    "no": 861,
+    "text": "Sinonim (persamaan kata) dari ABSOLUT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "ranah"
+     },
+     {
+      "key": "B",
+      "text": "mutlak"
+     },
+     {
+      "key": "C",
+      "text": "titik puncak"
+     },
+     {
+      "key": "D",
+      "text": "sah"
+     }
+    ],
+    "answer": "B",
+    "explain": "Absolut berarti mutlak.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 862,
+    "text": "Sinonim (persamaan kata) dari ADAPTASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mutlak"
+     },
+     {
+      "key": "B",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "C",
+      "text": "cakap"
+     },
+     {
+      "key": "D",
+      "text": "perahu"
+     }
+    ],
+    "answer": "B",
+    "explain": "Adaptasi berarti penyesuaian.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 863,
+    "text": "Sinonim (persamaan kata) dari AKURAT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sangat penting"
+     },
+     {
+      "key": "B",
+      "text": "tepat"
+     },
+     {
+      "key": "C",
+      "text": "hambatan"
+     },
+     {
+      "key": "D",
+      "text": "kerangka berpikir"
+     }
+    ],
+    "answer": "B",
+    "explain": "Akurat berarti tepat.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 864,
+    "text": "Sinonim (persamaan kata) dari AMBIGU adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "B",
+      "text": "berhasil guna"
+     },
+     {
+      "key": "C",
+      "text": "bermakna ganda"
+     },
+     {
+      "key": "D",
+      "text": "kaki langit"
+     }
+    ],
+    "answer": "C",
+    "explain": "Ambigu berarti bermakna ganda.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 865,
+    "text": "Sinonim (persamaan kata) dari ANOMALI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "keganjilan"
+     },
+     {
+      "key": "B",
+      "text": "berkaitan"
+     },
+     {
+      "key": "C",
+      "text": "perahu"
+     },
+     {
+      "key": "D",
+      "text": "terbaru"
+     }
+    ],
+    "answer": "A",
+    "explain": "Anomali berarti keganjilan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 866,
+    "text": "Sinonim (persamaan kata) dari BAHTERA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penilaian"
+     },
+     {
+      "key": "B",
+      "text": "bosan"
+     },
+     {
+      "key": "C",
+      "text": "perahu"
+     },
+     {
+      "key": "D",
+      "text": "pelopor"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bahtera berarti perahu.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 867,
+    "text": "Sinonim (persamaan kata) dari BIAS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "terus terang"
+     },
+     {
+      "key": "B",
+      "text": "tafsiran"
+     },
+     {
+      "key": "C",
+      "text": "berat sebelah"
+     },
+     {
+      "key": "D",
+      "text": "pengungsian"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bias berarti berat sebelah.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 868,
+    "text": "Sinonim (persamaan kata) dari CAKRAWALA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tersurat"
+     },
+     {
+      "key": "B",
+      "text": "kaki langit"
+     },
+     {
+      "key": "C",
+      "text": "penyimpangan"
+     },
+     {
+      "key": "D",
+      "text": "ranah"
+     }
+    ],
+    "answer": "B",
+    "explain": "Cakrawala berarti kaki langit.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 869,
+    "text": "Sinonim (persamaan kata) dari DEDIKASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mandek"
+     },
+     {
+      "key": "B",
+      "text": "kekurangan"
+     },
+     {
+      "key": "C",
+      "text": "tafsiran"
+     },
+     {
+      "key": "D",
+      "text": "pengabdian"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dedikasi berarti pengabdian.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 870,
+    "text": "Sinonim (persamaan kata) dari DEFISIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kekurangan"
+     },
+     {
+      "key": "B",
+      "text": "tafsiran"
+     },
+     {
+      "key": "C",
+      "text": "kesimpulan"
+     },
+     {
+      "key": "D",
+      "text": "peluang"
+     }
+    ],
+    "answer": "A",
+    "explain": "Defisit berarti kekurangan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 871,
+    "text": "Sinonim (persamaan kata) dari DEVIASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "B",
+      "text": "pemugaran"
+     },
+     {
+      "key": "C",
+      "text": "terbaru"
+     },
+     {
+      "key": "D",
+      "text": "penyimpangan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Deviasi berarti penyimpangan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 872,
+    "text": "Sinonim (persamaan kata) dari DOMAIN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "ranah"
+     },
+     {
+      "key": "B",
+      "text": "kosong"
+     },
+     {
+      "key": "C",
+      "text": "berkaitan"
+     },
+     {
+      "key": "D",
+      "text": "sesekali"
+     }
+    ],
+    "answer": "A",
+    "explain": "Domain berarti ranah.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 873,
+    "text": "Sinonim (persamaan kata) dari EFEKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kecenderungan"
+     },
+     {
+      "key": "B",
+      "text": "berhasil guna"
+     },
+     {
+      "key": "C",
+      "text": "nyata"
+     },
+     {
+      "key": "D",
+      "text": "hambatan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Efektif berarti berhasil guna.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 874,
+    "text": "Sinonim (persamaan kata) dari EFISIEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "naik turun"
+     },
+     {
+      "key": "B",
+      "text": "pemugaran"
+     },
+     {
+      "key": "C",
+      "text": "berdaya guna"
+     },
+     {
+      "key": "D",
+      "text": "perkiraan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Efisien berarti berdaya guna.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 875,
+    "text": "Sinonim (persamaan kata) dari EKSPLISIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tembus pandang"
+     },
+     {
+      "key": "B",
+      "text": "tersirat"
+     },
+     {
+      "key": "C",
+      "text": "hukuman"
+     },
+     {
+      "key": "D",
+      "text": "tersurat"
+     }
+    ],
+    "answer": "D",
+    "explain": "Eksplisit berarti tersurat.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 876,
+    "text": "Sinonim (persamaan kata) dari IMPLISIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tersirat"
+     },
+     {
+      "key": "B",
+      "text": "gengsi"
+     },
+     {
+      "key": "C",
+      "text": "pengabdian"
+     },
+     {
+      "key": "D",
+      "text": "mandek"
+     }
+    ],
+    "answer": "A",
+    "explain": "Implisit berarti tersirat.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 877,
+    "text": "Sinonim (persamaan kata) dari EKSPANSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gabungan kata"
+     },
+     {
+      "key": "B",
+      "text": "perdebatan"
+     },
+     {
+      "key": "C",
+      "text": "tembus pandang"
+     },
+     {
+      "key": "D",
+      "text": "perluasan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Ekspansi berarti perluasan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 878,
+    "text": "Sinonim (persamaan kata) dari ESKALASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tepat"
+     },
+     {
+      "key": "B",
+      "text": "peningkatan"
+     },
+     {
+      "key": "C",
+      "text": "pengabdian"
+     },
+     {
+      "key": "D",
+      "text": "ragu-ragu"
+     }
+    ],
+    "answer": "B",
+    "explain": "Eskalasi berarti peningkatan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 879,
+    "text": "Sinonim (persamaan kata) dari ESTIMASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pantas"
+     },
+     {
+      "key": "B",
+      "text": "bosan"
+     },
+     {
+      "key": "C",
+      "text": "perkiraan"
+     },
+     {
+      "key": "D",
+      "text": "tiruan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Estimasi berarti perkiraan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 880,
+    "text": "Sinonim (persamaan kata) dari EVAKUASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengungsian"
+     },
+     {
+      "key": "B",
+      "text": "pancaran"
+     },
+     {
+      "key": "C",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "belum waktunya"
+     }
+    ],
+    "answer": "A",
+    "explain": "Evakuasi berarti pengungsian.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 881,
+    "text": "Sinonim (persamaan kata) dari FIKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "perluasan"
+     },
+     {
+      "key": "B",
+      "text": "rekaan"
+     },
+     {
+      "key": "C",
+      "text": "kaki langit"
+     },
+     {
+      "key": "D",
+      "text": "kesimpulan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Fiktif berarti rekaan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 882,
+    "text": "Sinonim (persamaan kata) dari FLUKTUASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bosan"
+     },
+     {
+      "key": "B",
+      "text": "beragam"
+     },
+     {
+      "key": "C",
+      "text": "naik turun"
+     },
+     {
+      "key": "D",
+      "text": "serta-merta"
+     }
+    ],
+    "answer": "C",
+    "explain": "Fluktuasi berarti naik turun.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 883,
+    "text": "Sinonim (persamaan kata) dari GRADUAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bertahap"
+     },
+     {
+      "key": "B",
+      "text": "tafsiran"
+     },
+     {
+      "key": "C",
+      "text": "sesekali"
+     },
+     {
+      "key": "D",
+      "text": "cakap"
+     }
+    ],
+    "answer": "A",
+    "explain": "Gradual berarti bertahap.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 884,
+    "text": "Sinonim (persamaan kata) dari IMITASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "perubahan"
+     },
+     {
+      "key": "B",
+      "text": "gengsi"
+     },
+     {
+      "key": "C",
+      "text": "tiruan"
+     },
+     {
+      "key": "D",
+      "text": "sindiran"
+     }
+    ],
+    "answer": "C",
+    "explain": "Imitasi berarti tiruan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 885,
+    "text": "Sinonim (persamaan kata) dari INSINUASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "dapat dipercaya"
+     },
+     {
+      "key": "B",
+      "text": "sindiran"
+     },
+     {
+      "key": "C",
+      "text": "ranah"
+     },
+     {
+      "key": "D",
+      "text": "peningkatan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Insinuasi berarti sindiran.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 886,
+    "text": "Sinonim (persamaan kata) dari INTERPRETASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pantas"
+     },
+     {
+      "key": "B",
+      "text": "pengabdian"
+     },
+     {
+      "key": "C",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "tafsiran"
+     }
+    ],
+    "answer": "D",
+    "explain": "Interpretasi berarti tafsiran.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 887,
+    "text": "Sinonim (persamaan kata) dari JEMU adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "berdaya guna"
+     },
+     {
+      "key": "B",
+      "text": "bosan"
+     },
+     {
+      "key": "C",
+      "text": "sarana"
+     },
+     {
+      "key": "D",
+      "text": "perluasan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Jemu berarti bosan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 888,
+    "text": "Sinonim (persamaan kata) dari KENDALA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "hambatan"
+     },
+     {
+      "key": "B",
+      "text": "yang didahulukan"
+     },
+     {
+      "key": "C",
+      "text": "inti"
+     },
+     {
+      "key": "D",
+      "text": "mendesak"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kendala berarti hambatan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 889,
+    "text": "Sinonim (persamaan kata) dari KOLABORASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kerja sama"
+     },
+     {
+      "key": "B",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "C",
+      "text": "berdaya guna"
+     },
+     {
+      "key": "D",
+      "text": "masuk akal"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kolaborasi berarti kerja sama.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 890,
+    "text": "Sinonim (persamaan kata) dari KOMPETEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bosan"
+     },
+     {
+      "key": "B",
+      "text": "perubahan"
+     },
+     {
+      "key": "C",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "D",
+      "text": "cakap"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kompeten berarti cakap.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 891,
+    "text": "Sinonim (persamaan kata) dari KONKLUSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengabdian"
+     },
+     {
+      "key": "B",
+      "text": "gengsi"
+     },
+     {
+      "key": "C",
+      "text": "mandek"
+     },
+     {
+      "key": "D",
+      "text": "kesimpulan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Konklusi berarti kesimpulan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 892,
+    "text": "Sinonim (persamaan kata) dari KONKRET adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penilaian"
+     },
+     {
+      "key": "B",
+      "text": "nyata"
+     },
+     {
+      "key": "C",
+      "text": "mendesak"
+     },
+     {
+      "key": "D",
+      "text": "kerja sama"
+     }
+    ],
+    "answer": "B",
+    "explain": "Konkret berarti nyata.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 893,
+    "text": "Sinonim (persamaan kata) dari KONTRADIKSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peluang"
+     },
+     {
+      "key": "B",
+      "text": "pertentangan"
+     },
+     {
+      "key": "C",
+      "text": "rekaan"
+     },
+     {
+      "key": "D",
+      "text": "paduan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kontradiksi berarti pertentangan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 894,
+    "text": "Sinonim (persamaan kata) dari KREDIBEL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "dapat dipercaya"
+     },
+     {
+      "key": "B",
+      "text": "terus terang"
+     },
+     {
+      "key": "C",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "titik puncak"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kredibel berarti dapat dipercaya.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 895,
+    "text": "Sinonim (persamaan kata) dari LAIK adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "paham"
+     },
+     {
+      "key": "B",
+      "text": "tafsiran"
+     },
+     {
+      "key": "C",
+      "text": "pantas"
+     },
+     {
+      "key": "D",
+      "text": "pengurangan risiko"
+     }
+    ],
+    "answer": "C",
+    "explain": "Laik berarti pantas.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 896,
+    "text": "Sinonim (persamaan kata) dari LUGAS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "cocok"
+     },
+     {
+      "key": "B",
+      "text": "hambatan"
+     },
+     {
+      "key": "C",
+      "text": "terus terang"
+     },
+     {
+      "key": "D",
+      "text": "serta-merta"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lugas berarti terus terang.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 897,
+    "text": "Sinonim (persamaan kata) dari MAFHUM adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bermakna ganda"
+     },
+     {
+      "key": "B",
+      "text": "perkiraan"
+     },
+     {
+      "key": "C",
+      "text": "berhasil guna"
+     },
+     {
+      "key": "D",
+      "text": "paham"
+     }
+    ],
+    "answer": "D",
+    "explain": "Mafhum berarti paham.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 898,
+    "text": "Sinonim (persamaan kata) dari MITIGASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengurangan risiko"
+     },
+     {
+      "key": "B",
+      "text": "beragam"
+     },
+     {
+      "key": "C",
+      "text": "paduan"
+     },
+     {
+      "key": "D",
+      "text": "penyimpangan"
+     }
+    ],
+    "answer": "A",
+    "explain": "Mitigasi berarti pengurangan risiko.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 899,
+    "text": "Sinonim (persamaan kata) dari NISBI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kesimpulan"
+     },
+     {
+      "key": "B",
+      "text": "tiruan"
+     },
+     {
+      "key": "C",
+      "text": "pelopor"
+     },
+     {
+      "key": "D",
+      "text": "relatif"
+     }
+    ],
+    "answer": "D",
+    "explain": "Nisbi berarti relatif.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 900,
+    "text": "Sinonim (persamaan kata) dari OTENTIK adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "perubahan"
+     },
+     {
+      "key": "B",
+      "text": "perahu"
+     },
+     {
+      "key": "C",
+      "text": "pengabdian"
+     },
+     {
+      "key": "D",
+      "text": "asli"
+     }
+    ],
+    "answer": "D",
+    "explain": "Otentik berarti asli.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 901,
+    "text": "Sinonim (persamaan kata) dari PARADIGMA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengurangan risiko"
+     },
+     {
+      "key": "B",
+      "text": "pantas"
+     },
+     {
+      "key": "C",
+      "text": "kerangka berpikir"
+     },
+     {
+      "key": "D",
+      "text": "keganjilan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Paradigma berarti kerangka berpikir.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 902,
+    "text": "Sinonim (persamaan kata) dari PIONIR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pelopor"
+     },
+     {
+      "key": "B",
+      "text": "pengurangan risiko"
+     },
+     {
+      "key": "C",
+      "text": "pembaruan"
+     },
+     {
+      "key": "D",
+      "text": "bertahap"
+     }
+    ],
+    "answer": "A",
+    "explain": "Pionir berarti pelopor.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 903,
+    "text": "Sinonim (persamaan kata) dari PREMATUR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "keutuhan"
+     },
+     {
+      "key": "B",
+      "text": "belum waktunya"
+     },
+     {
+      "key": "C",
+      "text": "terus terang"
+     },
+     {
+      "key": "D",
+      "text": "penyimpangan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Prematur berarti belum waktunya.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 904,
+    "text": "Sinonim (persamaan kata) dari PRESTISE adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "beragam"
+     },
+     {
+      "key": "B",
+      "text": "belum waktunya"
+     },
+     {
+      "key": "C",
+      "text": "pengungsian"
+     },
+     {
+      "key": "D",
+      "text": "gengsi"
+     }
+    ],
+    "answer": "D",
+    "explain": "Prestise berarti gengsi.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 905,
+    "text": "Sinonim (persamaan kata) dari PRIORITAS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "wilayah hukum"
+     },
+     {
+      "key": "B",
+      "text": "paham"
+     },
+     {
+      "key": "C",
+      "text": "bosan"
+     },
+     {
+      "key": "D",
+      "text": "yang didahulukan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Prioritas berarti yang didahulukan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 906,
+    "text": "Sinonim (persamaan kata) dari PROSPEK adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mutlak"
+     },
+     {
+      "key": "B",
+      "text": "sesekali"
+     },
+     {
+      "key": "C",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "D",
+      "text": "peluang"
+     }
+    ],
+    "answer": "D",
+    "explain": "Prospek berarti peluang.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 907,
+    "text": "Sinonim (persamaan kata) dari RASIONAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "paham"
+     },
+     {
+      "key": "B",
+      "text": "masuk akal"
+     },
+     {
+      "key": "C",
+      "text": "terbaru"
+     },
+     {
+      "key": "D",
+      "text": "belum waktunya"
+     }
+    ],
+    "answer": "B",
+    "explain": "Rasional berarti masuk akal.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 908,
+    "text": "Sinonim (persamaan kata) dari RELEVAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "berkaitan"
+     },
+     {
+      "key": "B",
+      "text": "relatif"
+     },
+     {
+      "key": "C",
+      "text": "kosong"
+     },
+     {
+      "key": "D",
+      "text": "gabungan kata"
+     }
+    ],
+    "answer": "A",
+    "explain": "Relevan berarti berkaitan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 909,
+    "text": "Sinonim (persamaan kata) dari RENOVASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mendesak"
+     },
+     {
+      "key": "B",
+      "text": "kekurangan"
+     },
+     {
+      "key": "C",
+      "text": "titik puncak"
+     },
+     {
+      "key": "D",
+      "text": "pemugaran"
+     }
+    ],
+    "answer": "D",
+    "explain": "Renovasi berarti pemugaran.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 910,
+    "text": "Sinonim (persamaan kata) dari SANKSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "beragam"
+     },
+     {
+      "key": "B",
+      "text": "hambatan"
+     },
+     {
+      "key": "C",
+      "text": "perkiraan"
+     },
+     {
+      "key": "D",
+      "text": "hukuman"
+     }
+    ],
+    "answer": "D",
+    "explain": "Sanksi berarti hukuman.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 911,
+    "text": "Sinonim (persamaan kata) dari SENJANG adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sah"
+     },
+     {
+      "key": "B",
+      "text": "timpang"
+     },
+     {
+      "key": "C",
+      "text": "sesekali"
+     },
+     {
+      "key": "D",
+      "text": "pembaruan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Senjang berarti timpang.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 912,
+    "text": "Sinonim (persamaan kata) dari SINTESIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "serta-merta"
+     },
+     {
+      "key": "B",
+      "text": "paduan"
+     },
+     {
+      "key": "C",
+      "text": "peningkatan"
+     },
+     {
+      "key": "D",
+      "text": "belum waktunya"
+     }
+    ],
+    "answer": "B",
+    "explain": "Sintesis berarti paduan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 913,
+    "text": "Sinonim (persamaan kata) dari SKEPTIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pelopor"
+     },
+     {
+      "key": "B",
+      "text": "pembaruan"
+     },
+     {
+      "key": "C",
+      "text": "keganjilan"
+     },
+     {
+      "key": "D",
+      "text": "ragu-ragu"
+     }
+    ],
+    "answer": "D",
+    "explain": "Skeptis berarti ragu-ragu.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 914,
+    "text": "Sinonim (persamaan kata) dari SPONTAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengecualian"
+     },
+     {
+      "key": "B",
+      "text": "serta-merta"
+     },
+     {
+      "key": "C",
+      "text": "paduan"
+     },
+     {
+      "key": "D",
+      "text": "sarana"
+     }
+    ],
+    "answer": "B",
+    "explain": "Spontan berarti serta-merta.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 915,
+    "text": "Sinonim (persamaan kata) dari STAGNAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "B",
+      "text": "pantas"
+     },
+     {
+      "key": "C",
+      "text": "mandek"
+     },
+     {
+      "key": "D",
+      "text": "kerja sama"
+     }
+    ],
+    "answer": "C",
+    "explain": "Stagnan berarti mandek.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 916,
+    "text": "Sinonim (persamaan kata) dari SUBSTANSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "inti"
+     },
+     {
+      "key": "B",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "C",
+      "text": "sesekali"
+     },
+     {
+      "key": "D",
+      "text": "ragu-ragu"
+     }
+    ],
+    "answer": "A",
+    "explain": "Substansi berarti inti.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 917,
+    "text": "Sinonim (persamaan kata) dari TENGGAT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "cocok"
+     },
+     {
+      "key": "B",
+      "text": "sindiran"
+     },
+     {
+      "key": "C",
+      "text": "batas waktu"
+     },
+     {
+      "key": "D",
+      "text": "pembaruan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Tenggat berarti batas waktu.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 918,
+    "text": "Sinonim (persamaan kata) dari TRANSPARAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tembus pandang"
+     },
+     {
+      "key": "B",
+      "text": "perahu"
+     },
+     {
+      "key": "C",
+      "text": "asli"
+     },
+     {
+      "key": "D",
+      "text": "titik puncak"
+     }
+    ],
+    "answer": "A",
+    "explain": "Transparan berarti tembus pandang.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 919,
+    "text": "Sinonim (persamaan kata) dari URGEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mendesak"
+     },
+     {
+      "key": "B",
+      "text": "berhasil guna"
+     },
+     {
+      "key": "C",
+      "text": "bertahap"
+     },
+     {
+      "key": "D",
+      "text": "bosan"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urgen berarti mendesak.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 920,
+    "text": "Sinonim (persamaan kata) dari VAKUM adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "paham"
+     },
+     {
+      "key": "B",
+      "text": "berkaitan"
+     },
+     {
+      "key": "C",
+      "text": "serta-merta"
+     },
+     {
+      "key": "D",
+      "text": "kosong"
+     }
+    ],
+    "answer": "D",
+    "explain": "Vakum berarti kosong.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 921,
+    "text": "Sinonim (persamaan kata) dari VERBAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "titik puncak"
+     },
+     {
+      "key": "B",
+      "text": "cakap"
+     },
+     {
+      "key": "C",
+      "text": "lisan"
+     },
+     {
+      "key": "D",
+      "text": "relatif"
+     }
+    ],
+    "answer": "C",
+    "explain": "Verbal berarti lisan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 922,
+    "text": "Sinonim (persamaan kata) dari WAHANA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "paham"
+     },
+     {
+      "key": "B",
+      "text": "sarana"
+     },
+     {
+      "key": "C",
+      "text": "tepat"
+     },
+     {
+      "key": "D",
+      "text": "kerja sama"
+     }
+    ],
+    "answer": "B",
+    "explain": "Wahana berarti sarana.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 923,
+    "text": "Sinonim (persamaan kata) dari ZENIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "titik puncak"
+     },
+     {
+      "key": "B",
+      "text": "mutlak"
+     },
+     {
+      "key": "C",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "kecenderungan"
+     }
+    ],
+    "answer": "A",
+    "explain": "Zenit berarti titik puncak.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 924,
+    "text": "Sinonim (persamaan kata) dari NIRLABA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sangat penting"
+     },
+     {
+      "key": "B",
+      "text": "tembus pandang"
+     },
+     {
+      "key": "C",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "D",
+      "text": "wilayah hukum"
+     }
+    ],
+    "answer": "C",
+    "explain": "Nirlaba berarti tidak mencari untung.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 925,
+    "text": "Sinonim (persamaan kata) dari INTEGRITAS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bermakna ganda"
+     },
+     {
+      "key": "B",
+      "text": "keutuhan"
+     },
+     {
+      "key": "C",
+      "text": "paduan"
+     },
+     {
+      "key": "D",
+      "text": "timpang"
+     }
+    ],
+    "answer": "B",
+    "explain": "Integritas berarti keutuhan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 926,
+    "text": "Sinonim (persamaan kata) dari AMANDEMEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "B",
+      "text": "perubahan"
+     },
+     {
+      "key": "C",
+      "text": "kerja sama"
+     },
+     {
+      "key": "D",
+      "text": "sangat penting"
+     }
+    ],
+    "answer": "B",
+    "explain": "Amandemen berarti perubahan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 927,
+    "text": "Sinonim (persamaan kata) dari DISPENSASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengabdian"
+     },
+     {
+      "key": "B",
+      "text": "asli"
+     },
+     {
+      "key": "C",
+      "text": "bermakna ganda"
+     },
+     {
+      "key": "D",
+      "text": "pengecualian"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dispensasi berarti pengecualian.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 928,
+    "text": "Sinonim (persamaan kata) dari EMISI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "paham"
+     },
+     {
+      "key": "B",
+      "text": "pengurangan risiko"
+     },
+     {
+      "key": "C",
+      "text": "pancaran"
+     },
+     {
+      "key": "D",
+      "text": "pembaruan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Emisi berarti pancaran.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 929,
+    "text": "Sinonim (persamaan kata) dari EVALUASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penilaian"
+     },
+     {
+      "key": "B",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "C",
+      "text": "kesimpulan"
+     },
+     {
+      "key": "D",
+      "text": "tepat"
+     }
+    ],
+    "answer": "A",
+    "explain": "Evaluasi berarti penilaian.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 930,
+    "text": "Sinonim (persamaan kata) dari FRASA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tersurat"
+     },
+     {
+      "key": "B",
+      "text": "asli"
+     },
+     {
+      "key": "C",
+      "text": "keganjilan"
+     },
+     {
+      "key": "D",
+      "text": "gabungan kata"
+     }
+    ],
+    "answer": "D",
+    "explain": "Frasa berarti gabungan kata.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 931,
+    "text": "Sinonim (persamaan kata) dari HETEROGEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gengsi"
+     },
+     {
+      "key": "B",
+      "text": "tidak mencari untung"
+     },
+     {
+      "key": "C",
+      "text": "beragam"
+     },
+     {
+      "key": "D",
+      "text": "terbaru"
+     }
+    ],
+    "answer": "C",
+    "explain": "Heterogen berarti beragam.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 932,
+    "text": "Sinonim (persamaan kata) dari HOMOGEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sejenis"
+     },
+     {
+      "key": "B",
+      "text": "asli"
+     },
+     {
+      "key": "C",
+      "text": "pantas"
+     },
+     {
+      "key": "D",
+      "text": "tafsiran"
+     }
+    ],
+    "answer": "A",
+    "explain": "Homogen berarti sejenis.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 933,
+    "text": "Sinonim (persamaan kata) dari INOVASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sesekali"
+     },
+     {
+      "key": "B",
+      "text": "pembaruan"
+     },
+     {
+      "key": "C",
+      "text": "serta-merta"
+     },
+     {
+      "key": "D",
+      "text": "sejenis"
+     }
+    ],
+    "answer": "B",
+    "explain": "Inovasi berarti pembaruan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 934,
+    "text": "Sinonim (persamaan kata) dari KOMPATIBEL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "cocok"
+     },
+     {
+      "key": "B",
+      "text": "perdebatan"
+     },
+     {
+      "key": "C",
+      "text": "kesimpulan"
+     },
+     {
+      "key": "D",
+      "text": "tepat"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kompatibel berarti cocok.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 935,
+    "text": "Sinonim (persamaan kata) dari LEGAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sah"
+     },
+     {
+      "key": "B",
+      "text": "pantas"
+     },
+     {
+      "key": "C",
+      "text": "sindiran"
+     },
+     {
+      "key": "D",
+      "text": "pihak lawan"
+     }
+    ],
+    "answer": "A",
+    "explain": "Legal berarti sah.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 936,
+    "text": "Sinonim (persamaan kata) dari MUTAKHIR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengungsian"
+     },
+     {
+      "key": "B",
+      "text": "terbaru"
+     },
+     {
+      "key": "C",
+      "text": "tiruan"
+     },
+     {
+      "key": "D",
+      "text": "timpang"
+     }
+    ],
+    "answer": "B",
+    "explain": "Mutakhir berarti terbaru.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 937,
+    "text": "Sinonim (persamaan kata) dari OPOSISI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pihak lawan"
+     },
+     {
+      "key": "B",
+      "text": "sangat penting"
+     },
+     {
+      "key": "C",
+      "text": "paduan"
+     },
+     {
+      "key": "D",
+      "text": "mutlak"
+     }
+    ],
+    "answer": "A",
+    "explain": "Oposisi berarti pihak lawan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 938,
+    "text": "Sinonim (persamaan kata) dari POLEMIK adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "hukuman"
+     },
+     {
+      "key": "B",
+      "text": "keganjilan"
+     },
+     {
+      "key": "C",
+      "text": "kosong"
+     },
+     {
+      "key": "D",
+      "text": "perdebatan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Polemik berarti perdebatan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 939,
+    "text": "Sinonim (persamaan kata) dari REHABILITASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "perkiraan"
+     },
+     {
+      "key": "B",
+      "text": "ragu-ragu"
+     },
+     {
+      "key": "C",
+      "text": "pemulihan"
+     },
+     {
+      "key": "D",
+      "text": "kecenderungan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Rehabilitasi berarti pemulihan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 940,
+    "text": "Sinonim (persamaan kata) dari SPORADIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pertentangan"
+     },
+     {
+      "key": "B",
+      "text": "sesekali"
+     },
+     {
+      "key": "C",
+      "text": "pengurangan risiko"
+     },
+     {
+      "key": "D",
+      "text": "tembus pandang"
+     }
+    ],
+    "answer": "B",
+    "explain": "Sporadis berarti sesekali.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 941,
+    "text": "Sinonim (persamaan kata) dari TENDENSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "berkaitan"
+     },
+     {
+      "key": "B",
+      "text": "kecenderungan"
+     },
+     {
+      "key": "C",
+      "text": "sindiran"
+     },
+     {
+      "key": "D",
+      "text": "paduan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Tendensi berarti kecenderungan.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 942,
+    "text": "Sinonim (persamaan kata) dari VITAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peningkatan"
+     },
+     {
+      "key": "B",
+      "text": "sangat penting"
+     },
+     {
+      "key": "C",
+      "text": "perkiraan"
+     },
+     {
+      "key": "D",
+      "text": "penyesuaian"
+     }
+    ],
+    "answer": "B",
+    "explain": "Vital berarti sangat penting.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 943,
+    "text": "Sinonim (persamaan kata) dari YURISDIKSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "wilayah hukum"
+     },
+     {
+      "key": "B",
+      "text": "peningkatan"
+     },
+     {
+      "key": "C",
+      "text": "lisan"
+     },
+     {
+      "key": "D",
+      "text": "nyata"
+     }
+    ],
+    "answer": "A",
+    "explain": "Yurisdiksi berarti wilayah hukum.",
+    "kind": "sinonim"
+   },
+   {
+    "no": 944,
+    "text": "Antonim (lawan kata) dari ABADI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kekal"
+     },
+     {
+      "key": "B",
+      "text": "fana"
+     },
+     {
+      "key": "C",
+      "text": "reaktif"
+     },
+     {
+      "key": "D",
+      "text": "masuk akal"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata abadi adalah fana. Hati-hati: kekal justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 945,
+    "text": "Antonim (lawan kata) dari ABSURD adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "reaktif"
+     },
+     {
+      "key": "B",
+      "text": "subjektif"
+     },
+     {
+      "key": "C",
+      "text": "kaku"
+     },
+     {
+      "key": "D",
+      "text": "masuk akal"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata absurd adalah masuk akal.",
+    "kind": "antonim"
+   },
+   {
+    "no": 946,
+    "text": "Antonim (lawan kata) dari AGRESIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "menyerang"
+     },
+     {
+      "key": "B",
+      "text": "pasif"
+     },
+     {
+      "key": "C",
+      "text": "inklusif"
+     },
+     {
+      "key": "D",
+      "text": "rendah hati"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata agresif adalah pasif. Hati-hati: menyerang justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 947,
+    "text": "Antonim (lawan kata) dari AKRAB adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bergantung"
+     },
+     {
+      "key": "B",
+      "text": "penyusutan"
+     },
+     {
+      "key": "C",
+      "text": "renggang"
+     },
+     {
+      "key": "D",
+      "text": "karib"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata akrab adalah renggang. Hati-hati: karib justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 948,
+    "text": "Antonim (lawan kata) dari AMATIR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "profesional"
+     },
+     {
+      "key": "B",
+      "text": "relatif"
+     },
+     {
+      "key": "C",
+      "text": "pro"
+     },
+     {
+      "key": "D",
+      "text": "variatif"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata amatir adalah profesional.",
+    "kind": "antonim"
+   },
+   {
+    "no": 949,
+    "text": "Antonim (lawan kata) dari APATIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "acuh tak acuh"
+     },
+     {
+      "key": "B",
+      "text": "peduli"
+     },
+     {
+      "key": "C",
+      "text": "mikro"
+     },
+     {
+      "key": "D",
+      "text": "masuk akal"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata apatis adalah peduli. Hati-hati: acuh tak acuh justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 950,
+    "text": "Antonim (lawan kata) dari AROGAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "rendah hati"
+     },
+     {
+      "key": "B",
+      "text": "superior"
+     },
+     {
+      "key": "C",
+      "text": "impor"
+     },
+     {
+      "key": "D",
+      "text": "sombong"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata arogan adalah rendah hati. Hati-hati: sombong justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 951,
+    "text": "Antonim (lawan kata) dari ARTIFISIAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "konservatif"
+     },
+     {
+      "key": "B",
+      "text": "alami"
+     },
+     {
+      "key": "C",
+      "text": "profesional"
+     },
+     {
+      "key": "D",
+      "text": "mikro"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata artifisial adalah alami.",
+    "kind": "antonim"
+   },
+   {
+    "no": 952,
+    "text": "Antonim (lawan kata) dari DEFENSIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "epilog"
+     },
+     {
+      "key": "B",
+      "text": "konservatif"
+     },
+     {
+      "key": "C",
+      "text": "pasif"
+     },
+     {
+      "key": "D",
+      "text": "ofensif"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata defensif adalah ofensif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 953,
+    "text": "Antonim (lawan kata) dari DESTRUKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "konstruktif"
+     },
+     {
+      "key": "B",
+      "text": "surut"
+     },
+     {
+      "key": "C",
+      "text": "minimum"
+     },
+     {
+      "key": "D",
+      "text": "gesit"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata destruktif adalah konstruktif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 954,
+    "text": "Antonim (lawan kata) dari DINAMIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "minor"
+     },
+     {
+      "key": "B",
+      "text": "deduktif"
+     },
+     {
+      "key": "C",
+      "text": "bergerak"
+     },
+     {
+      "key": "D",
+      "text": "statis"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata dinamis adalah statis. Hati-hati: bergerak justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 955,
+    "text": "Antonim (lawan kata) dari EKSKLUSIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "inklusif"
+     },
+     {
+      "key": "B",
+      "text": "gesit"
+     },
+     {
+      "key": "C",
+      "text": "pro"
+     },
+     {
+      "key": "D",
+      "text": "konservatif"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata eksklusif adalah inklusif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 956,
+    "text": "Antonim (lawan kata) dari EKSPOR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "nyata"
+     },
+     {
+      "key": "B",
+      "text": "impor"
+     },
+     {
+      "key": "C",
+      "text": "konservatif"
+     },
+     {
+      "key": "D",
+      "text": "sederhana"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata ekspor adalah impor.",
+    "kind": "antonim"
+   },
+   {
+    "no": 957,
+    "text": "Antonim (lawan kata) dari EKSTERNAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "demosi"
+     },
+     {
+      "key": "B",
+      "text": "epilog"
+     },
+     {
+      "key": "C",
+      "text": "inklusif"
+     },
+     {
+      "key": "D",
+      "text": "internal"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata eksternal adalah internal.",
+    "kind": "antonim"
+   },
+   {
+    "no": 958,
+    "text": "Antonim (lawan kata) dari EKSTROVERT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "fleksibel"
+     },
+     {
+      "key": "B",
+      "text": "kuno"
+     },
+     {
+      "key": "C",
+      "text": "introvert"
+     },
+     {
+      "key": "D",
+      "text": "perlambatan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata ekstrovert adalah introvert.",
+    "kind": "antonim"
+   },
+   {
+    "no": 959,
+    "text": "Antonim (lawan kata) dari ELASTIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "deduktif"
+     },
+     {
+      "key": "B",
+      "text": "kaku"
+     },
+     {
+      "key": "C",
+      "text": "terus-menerus"
+     },
+     {
+      "key": "D",
+      "text": "lentur"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata elastis adalah kaku. Hati-hati: lentur justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 960,
+    "text": "Antonim (lawan kata) dari FORMAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "fakta"
+     },
+     {
+      "key": "B",
+      "text": "defisit"
+     },
+     {
+      "key": "C",
+      "text": "horizontal"
+     },
+     {
+      "key": "D",
+      "text": "informal"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata formal adalah informal.",
+    "kind": "antonim"
+   },
+   {
+    "no": 961,
+    "text": "Antonim (lawan kata) dari FIKSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "introvert"
+     },
+     {
+      "key": "B",
+      "text": "antonim"
+     },
+     {
+      "key": "C",
+      "text": "fakta"
+     },
+     {
+      "key": "D",
+      "text": "rekaan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata fiksi adalah fakta. Hati-hati: rekaan justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 962,
+    "text": "Antonim (lawan kata) dari HETEROGEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "antonim"
+     },
+     {
+      "key": "B",
+      "text": "homogen"
+     },
+     {
+      "key": "C",
+      "text": "nadir"
+     },
+     {
+      "key": "D",
+      "text": "beragam"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata heterogen adalah homogen. Hati-hati: beragam justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 963,
+    "text": "Antonim (lawan kata) dari HULU adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "debitur"
+     },
+     {
+      "key": "B",
+      "text": "sementara"
+     },
+     {
+      "key": "C",
+      "text": "hilir"
+     },
+     {
+      "key": "D",
+      "text": "idealis"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata hulu adalah hilir.",
+    "kind": "antonim"
+   },
+   {
+    "no": 964,
+    "text": "Antonim (lawan kata) dari IMIGRASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "surut"
+     },
+     {
+      "key": "B",
+      "text": "internal"
+     },
+     {
+      "key": "C",
+      "text": "konstruktif"
+     },
+     {
+      "key": "D",
+      "text": "emigrasi"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata imigrasi adalah emigrasi.",
+    "kind": "antonim"
+   },
+   {
+    "no": 965,
+    "text": "Antonim (lawan kata) dari INDUKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "janggal"
+     },
+     {
+      "key": "B",
+      "text": "ofensif"
+     },
+     {
+      "key": "C",
+      "text": "deduktif"
+     },
+     {
+      "key": "D",
+      "text": "debitur"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata induktif adalah deduktif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 966,
+    "text": "Antonim (lawan kata) dari INFERIOR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "internal"
+     },
+     {
+      "key": "B",
+      "text": "subjektif"
+     },
+     {
+      "key": "C",
+      "text": "superior"
+     },
+     {
+      "key": "D",
+      "text": "yakin"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata inferior adalah superior.",
+    "kind": "antonim"
+   },
+   {
+    "no": 967,
+    "text": "Antonim (lawan kata) dari KLIMAKS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "debitur"
+     },
+     {
+      "key": "B",
+      "text": "antiklimaks"
+     },
+     {
+      "key": "C",
+      "text": "demosi"
+     },
+     {
+      "key": "D",
+      "text": "ada"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata klimaks adalah antiklimaks.",
+    "kind": "antonim"
+   },
+   {
+    "no": 968,
+    "text": "Antonim (lawan kata) dari KONTRA adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "janggal"
+     },
+     {
+      "key": "B",
+      "text": "pro"
+     },
+     {
+      "key": "C",
+      "text": "negatif"
+     },
+     {
+      "key": "D",
+      "text": "desentralisasi"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata kontra adalah pro.",
+    "kind": "antonim"
+   },
+   {
+    "no": 969,
+    "text": "Antonim (lawan kata) dari KONVERGEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "internal"
+     },
+     {
+      "key": "B",
+      "text": "divergen"
+     },
+     {
+      "key": "C",
+      "text": "statis"
+     },
+     {
+      "key": "D",
+      "text": "relatif"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata konvergen adalah divergen.",
+    "kind": "antonim"
+   },
+   {
+    "no": 970,
+    "text": "Antonim (lawan kata) dari KREDITUR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "debitur"
+     },
+     {
+      "key": "B",
+      "text": "kuno"
+     },
+     {
+      "key": "C",
+      "text": "teliti"
+     },
+     {
+      "key": "D",
+      "text": "subjektif"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata kreditur adalah debitur.",
+    "kind": "antonim"
+   },
+   {
+    "no": 971,
+    "text": "Antonim (lawan kata) dari LEGAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sah"
+     },
+     {
+      "key": "B",
+      "text": "ilegal"
+     },
+     {
+      "key": "C",
+      "text": "relatif"
+     },
+     {
+      "key": "D",
+      "text": "minimum"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata legal adalah ilegal. Hati-hati: sah justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 972,
+    "text": "Antonim (lawan kata) dari LAZIM adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "profesional"
+     },
+     {
+      "key": "B",
+      "text": "biasa"
+     },
+     {
+      "key": "C",
+      "text": "superior"
+     },
+     {
+      "key": "D",
+      "text": "janggal"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata lazim adalah janggal. Hati-hati: biasa justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 973,
+    "text": "Antonim (lawan kata) dari MAKRO adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mikro"
+     },
+     {
+      "key": "B",
+      "text": "bergantung"
+     },
+     {
+      "key": "C",
+      "text": "yakin"
+     },
+     {
+      "key": "D",
+      "text": "perlambatan"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata makro adalah mikro.",
+    "kind": "antonim"
+   },
+   {
+    "no": 974,
+    "text": "Antonim (lawan kata) dari MAYOR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peduli"
+     },
+     {
+      "key": "B",
+      "text": "masuk akal"
+     },
+     {
+      "key": "C",
+      "text": "minor"
+     },
+     {
+      "key": "D",
+      "text": "defisit"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata mayor adalah minor.",
+    "kind": "antonim"
+   },
+   {
+    "no": 975,
+    "text": "Antonim (lawan kata) dari MODERN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "parsial"
+     },
+     {
+      "key": "B",
+      "text": "nadir"
+     },
+     {
+      "key": "C",
+      "text": "mutakhir"
+     },
+     {
+      "key": "D",
+      "text": "kuno"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata modern adalah kuno. Hati-hati: mutakhir justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 976,
+    "text": "Antonim (lawan kata) dari MONOTON adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "variatif"
+     },
+     {
+      "key": "B",
+      "text": "membosankan"
+     },
+     {
+      "key": "C",
+      "text": "penyusutan"
+     },
+     {
+      "key": "D",
+      "text": "sederhana"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata monoton adalah variatif. Hati-hati: membosankan justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 977,
+    "text": "Antonim (lawan kata) dari NIHIL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kosong"
+     },
+     {
+      "key": "B",
+      "text": "defisit"
+     },
+     {
+      "key": "C",
+      "text": "ada"
+     },
+     {
+      "key": "D",
+      "text": "tertutup"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata nihil adalah ada. Hati-hati: kosong justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 978,
+    "text": "Antonim (lawan kata) dari OBJEKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "introvert"
+     },
+     {
+      "key": "B",
+      "text": "subjektif"
+     },
+     {
+      "key": "C",
+      "text": "konservatif"
+     },
+     {
+      "key": "D",
+      "text": "sementara"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata objektif adalah subjektif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 979,
+    "text": "Antonim (lawan kata) dari OPTIMIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "inklusif"
+     },
+     {
+      "key": "B",
+      "text": "pesimis"
+     },
+     {
+      "key": "C",
+      "text": "terus-menerus"
+     },
+     {
+      "key": "D",
+      "text": "yakin berhasil"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata optimis adalah pesimis. Hati-hati: yakin berhasil justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 980,
+    "text": "Antonim (lawan kata) dari ORISINAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "antiklimaks"
+     },
+     {
+      "key": "B",
+      "text": "reaktif"
+     },
+     {
+      "key": "C",
+      "text": "tiruan"
+     },
+     {
+      "key": "D",
+      "text": "asli"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata orisinal adalah tiruan. Hati-hati: asli justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 981,
+    "text": "Antonim (lawan kata) dari PASANG adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "divergen"
+     },
+     {
+      "key": "B",
+      "text": "homogen"
+     },
+     {
+      "key": "C",
+      "text": "idealis"
+     },
+     {
+      "key": "D",
+      "text": "surut"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata pasang adalah surut.",
+    "kind": "antonim"
+   },
+   {
+    "no": 982,
+    "text": "Antonim (lawan kata) dari PERMANEN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bergantung"
+     },
+     {
+      "key": "B",
+      "text": "perlambatan"
+     },
+     {
+      "key": "C",
+      "text": "tetap"
+     },
+     {
+      "key": "D",
+      "text": "sementara"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata permanen adalah sementara. Hati-hati: tetap justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 983,
+    "text": "Antonim (lawan kata) dari POSITIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "cembung"
+     },
+     {
+      "key": "B",
+      "text": "horizontal"
+     },
+     {
+      "key": "C",
+      "text": "junior"
+     },
+     {
+      "key": "D",
+      "text": "negatif"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata positif adalah negatif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 984,
+    "text": "Antonim (lawan kata) dari PRAGMATIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mikro"
+     },
+     {
+      "key": "B",
+      "text": "idealis"
+     },
+     {
+      "key": "C",
+      "text": "ilegal"
+     },
+     {
+      "key": "D",
+      "text": "divergen"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata pragmatis adalah idealis.",
+    "kind": "antonim"
+   },
+   {
+    "no": 985,
+    "text": "Antonim (lawan kata) dari PROGRESIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "relatif"
+     },
+     {
+      "key": "B",
+      "text": "antonim"
+     },
+     {
+      "key": "C",
+      "text": "pro"
+     },
+     {
+      "key": "D",
+      "text": "konservatif"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata progresif adalah konservatif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 986,
+    "text": "Antonim (lawan kata) dari PROAKTIF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sederhana"
+     },
+     {
+      "key": "B",
+      "text": "homogen"
+     },
+     {
+      "key": "C",
+      "text": "reaktif"
+     },
+     {
+      "key": "D",
+      "text": "profesional"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata proaktif adalah reaktif.",
+    "kind": "antonim"
+   },
+   {
+    "no": 987,
+    "text": "Antonim (lawan kata) dari RIGID adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "alami"
+     },
+     {
+      "key": "B",
+      "text": "fleksibel"
+     },
+     {
+      "key": "C",
+      "text": "kaku"
+     },
+     {
+      "key": "D",
+      "text": "terus-menerus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata rigid adalah fleksibel. Hati-hati: kaku justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 988,
+    "text": "Antonim (lawan kata) dari RIIL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "subjektif"
+     },
+     {
+      "key": "B",
+      "text": "yakin"
+     },
+     {
+      "key": "C",
+      "text": "semu"
+     },
+     {
+      "key": "D",
+      "text": "nyata"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata riil adalah semu. Hati-hati: nyata justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 989,
+    "text": "Antonim (lawan kata) dari RUMIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "minimum"
+     },
+     {
+      "key": "B",
+      "text": "variatif"
+     },
+     {
+      "key": "C",
+      "text": "sederhana"
+     },
+     {
+      "key": "D",
+      "text": "pelik"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata rumit adalah sederhana. Hati-hati: pelik justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 990,
+    "text": "Antonim (lawan kata) dari SENIOR adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pesimis"
+     },
+     {
+      "key": "B",
+      "text": "junior"
+     },
+     {
+      "key": "C",
+      "text": "renggang"
+     },
+     {
+      "key": "D",
+      "text": "minimum"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata senior adalah junior.",
+    "kind": "antonim"
+   },
+   {
+    "no": 991,
+    "text": "Antonim (lawan kata) dari SIMPATI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "parsial"
+     },
+     {
+      "key": "B",
+      "text": "antipati"
+     },
+     {
+      "key": "C",
+      "text": "homogen"
+     },
+     {
+      "key": "D",
+      "text": "junior"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata simpati adalah antipati.",
+    "kind": "antonim"
+   },
+   {
+    "no": 992,
+    "text": "Antonim (lawan kata) dari SINONIM adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "antonim"
+     },
+     {
+      "key": "B",
+      "text": "bergantung"
+     },
+     {
+      "key": "C",
+      "text": "horizontal"
+     },
+     {
+      "key": "D",
+      "text": "epilog"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata sinonim adalah antonim.",
+    "kind": "antonim"
+   },
+   {
+    "no": 993,
+    "text": "Antonim (lawan kata) dari SKEPTIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "yakin"
+     },
+     {
+      "key": "B",
+      "text": "defisit"
+     },
+     {
+      "key": "C",
+      "text": "ragu-ragu"
+     },
+     {
+      "key": "D",
+      "text": "impor"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata skeptis adalah yakin. Hati-hati: ragu-ragu justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 994,
+    "text": "Antonim (lawan kata) dari SPORADIS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "nyata"
+     },
+     {
+      "key": "B",
+      "text": "terus-menerus"
+     },
+     {
+      "key": "C",
+      "text": "antonim"
+     },
+     {
+      "key": "D",
+      "text": "sesekali"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata sporadis adalah terus-menerus. Hati-hati: sesekali justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 995,
+    "text": "Antonim (lawan kata) dari SURPLUS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "defisit"
+     },
+     {
+      "key": "B",
+      "text": "fakta"
+     },
+     {
+      "key": "C",
+      "text": "kelebihan"
+     },
+     {
+      "key": "D",
+      "text": "divergen"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata surplus adalah defisit. Hati-hati: kelebihan justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 996,
+    "text": "Antonim (lawan kata) dari TRANSPARAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "minimum"
+     },
+     {
+      "key": "B",
+      "text": "tembus pandang"
+     },
+     {
+      "key": "C",
+      "text": "tertutup"
+     },
+     {
+      "key": "D",
+      "text": "alami"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata transparan adalah tertutup. Hati-hati: tembus pandang justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 997,
+    "text": "Antonim (lawan kata) dari UNIVERSAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peduli"
+     },
+     {
+      "key": "B",
+      "text": "perlambatan"
+     },
+     {
+      "key": "C",
+      "text": "deduktif"
+     },
+     {
+      "key": "D",
+      "text": "parsial"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata universal adalah parsial.",
+    "kind": "antonim"
+   },
+   {
+    "no": 998,
+    "text": "Antonim (lawan kata) dari VERTIKAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "junior"
+     },
+     {
+      "key": "B",
+      "text": "horizontal"
+     },
+     {
+      "key": "C",
+      "text": "emigrasi"
+     },
+     {
+      "key": "D",
+      "text": "rendah hati"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata vertikal adalah horizontal.",
+    "kind": "antonim"
+   },
+   {
+    "no": 999,
+    "text": "Antonim (lawan kata) dari VIRTUAL adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "nyata"
+     },
+     {
+      "key": "B",
+      "text": "epilog"
+     },
+     {
+      "key": "C",
+      "text": "maya"
+     },
+     {
+      "key": "D",
+      "text": "hilir"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata virtual adalah nyata. Hati-hati: maya justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1000,
+    "text": "Antonim (lawan kata) dari MUTLAK adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gesit"
+     },
+     {
+      "key": "B",
+      "text": "debitur"
+     },
+     {
+      "key": "C",
+      "text": "relatif"
+     },
+     {
+      "key": "D",
+      "text": "absolut"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata mutlak adalah relatif. Hati-hati: absolut justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1001,
+    "text": "Antonim (lawan kata) dari MANDIRI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bergantung"
+     },
+     {
+      "key": "B",
+      "text": "swadaya"
+     },
+     {
+      "key": "C",
+      "text": "minimum"
+     },
+     {
+      "key": "D",
+      "text": "subjektif"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata mandiri adalah bergantung. Hati-hati: swadaya justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1002,
+    "text": "Antonim (lawan kata) dari LAMBAN adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gesit"
+     },
+     {
+      "key": "B",
+      "text": "lambat"
+     },
+     {
+      "key": "C",
+      "text": "terus-menerus"
+     },
+     {
+      "key": "D",
+      "text": "epilog"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata lamban adalah gesit. Hati-hati: lambat justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1003,
+    "text": "Antonim (lawan kata) dari BOROS adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "ada"
+     },
+     {
+      "key": "B",
+      "text": "royal"
+     },
+     {
+      "key": "C",
+      "text": "hemat"
+     },
+     {
+      "key": "D",
+      "text": "nadir"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata boros adalah hemat. Hati-hati: royal justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1004,
+    "text": "Antonim (lawan kata) dari CEROBOH adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "fakta"
+     },
+     {
+      "key": "B",
+      "text": "demosi"
+     },
+     {
+      "key": "C",
+      "text": "lalai"
+     },
+     {
+      "key": "D",
+      "text": "teliti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata ceroboh adalah teliti. Hati-hati: lalai justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1005,
+    "text": "Antonim (lawan kata) dari CANGGUNG adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "konservatif"
+     },
+     {
+      "key": "B",
+      "text": "luwes"
+     },
+     {
+      "key": "C",
+      "text": "kikuk"
+     },
+     {
+      "key": "D",
+      "text": "terus-menerus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata canggung adalah luwes. Hati-hati: kikuk justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1006,
+    "text": "Antonim (lawan kata) dari PROLOG adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "informal"
+     },
+     {
+      "key": "B",
+      "text": "pesimis"
+     },
+     {
+      "key": "C",
+      "text": "epilog"
+     },
+     {
+      "key": "D",
+      "text": "alami"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata prolog adalah epilog.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1007,
+    "text": "Antonim (lawan kata) dari MAKSIMUM adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "reaktif"
+     },
+     {
+      "key": "B",
+      "text": "perlambatan"
+     },
+     {
+      "key": "C",
+      "text": "epilog"
+     },
+     {
+      "key": "D",
+      "text": "minimum"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata maksimum adalah minimum.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1008,
+    "text": "Antonim (lawan kata) dari PROMOSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peduli"
+     },
+     {
+      "key": "B",
+      "text": "demosi"
+     },
+     {
+      "key": "C",
+      "text": "ilegal"
+     },
+     {
+      "key": "D",
+      "text": "minimum"
+     }
+    ],
+    "answer": "B",
+    "explain": "Lawan kata promosi adalah demosi.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1009,
+    "text": "Antonim (lawan kata) dari EKSPANSI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "hemat"
+     },
+     {
+      "key": "B",
+      "text": "pesimis"
+     },
+     {
+      "key": "C",
+      "text": "perluasan"
+     },
+     {
+      "key": "D",
+      "text": "penyusutan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata ekspansi adalah penyusutan. Hati-hati: perluasan justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1010,
+    "text": "Antonim (lawan kata) dari SENTRALISASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "relatif"
+     },
+     {
+      "key": "B",
+      "text": "defisit"
+     },
+     {
+      "key": "C",
+      "text": "desentralisasi"
+     },
+     {
+      "key": "D",
+      "text": "debitur"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata sentralisasi adalah desentralisasi.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1011,
+    "text": "Antonim (lawan kata) dari AKSELERASI adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "peduli"
+     },
+     {
+      "key": "B",
+      "text": "percepatan"
+     },
+     {
+      "key": "C",
+      "text": "horizontal"
+     },
+     {
+      "key": "D",
+      "text": "perlambatan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Lawan kata akselerasi adalah perlambatan. Hati-hati: percepatan justru persamaan katanya.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1012,
+    "text": "Antonim (lawan kata) dari KONKAF adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "cembung"
+     },
+     {
+      "key": "B",
+      "text": "emigrasi"
+     },
+     {
+      "key": "C",
+      "text": "junior"
+     },
+     {
+      "key": "D",
+      "text": "ofensif"
+     }
+    ],
+    "answer": "A",
+    "explain": "Lawan kata konkaf adalah cembung.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1013,
+    "text": "Antonim (lawan kata) dari ZENIT adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sementara"
+     },
+     {
+      "key": "B",
+      "text": "ofensif"
+     },
+     {
+      "key": "C",
+      "text": "nadir"
+     },
+     {
+      "key": "D",
+      "text": "junior"
+     }
+    ],
+    "answer": "C",
+    "explain": "Lawan kata zenit adalah nadir.",
+    "kind": "antonim"
+   },
+   {
+    "no": 1014,
+    "text": "PENJAHIT : JARUM = DOKTER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kokpit"
+     },
+     {
+      "key": "B",
+      "text": "perpustakaan"
+     },
+     {
+      "key": "C",
+      "text": "nelayan"
+     },
+     {
+      "key": "D",
+      "text": "stetoskop"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka dokter → stetoskop.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1015,
+    "text": "PENULIS : PENA = FOTOGRAFER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "dapur"
+     },
+     {
+      "key": "B",
+      "text": "buah"
+     },
+     {
+      "key": "C",
+      "text": "penjahit"
+     },
+     {
+      "key": "D",
+      "text": "kamera"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka fotografer → kamera.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1016,
+    "text": "DOKTER : STETOSKOP = NELAYAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bunga"
+     },
+     {
+      "key": "B",
+      "text": "jala"
+     },
+     {
+      "key": "C",
+      "text": "tangan"
+     },
+     {
+      "key": "D",
+      "text": "fotografer"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Dokter → stetoskop, maka nelayan → jala.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1017,
+    "text": "PENJAHIT : JARUM = PENULIS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pena"
+     },
+     {
+      "key": "B",
+      "text": "tekanan udara"
+     },
+     {
+      "key": "C",
+      "text": "mobil"
+     },
+     {
+      "key": "D",
+      "text": "petani"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka penulis → pena.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1018,
+    "text": "PETANI : CANGKUL = PELUKIS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kuas"
+     },
+     {
+      "key": "B",
+      "text": "penjahit"
+     },
+     {
+      "key": "C",
+      "text": "dingin"
+     },
+     {
+      "key": "D",
+      "text": "ular"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Petani → cangkul, maka pelukis → kuas.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1019,
+    "text": "PENULIS : PENA = DOKTER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "stetoskop"
+     },
+     {
+      "key": "B",
+      "text": "mebel"
+     },
+     {
+      "key": "C",
+      "text": "petani"
+     },
+     {
+      "key": "D",
+      "text": "ular"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka dokter → stetoskop.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1020,
+    "text": "TUKANG KAYU : GERGAJI = NELAYAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "jala"
+     },
+     {
+      "key": "B",
+      "text": "gelap"
+     },
+     {
+      "key": "C",
+      "text": "penulis"
+     },
+     {
+      "key": "D",
+      "text": "suhu"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Tukang kayu → gergaji, maka nelayan → jala.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1021,
+    "text": "SUSU : KEJU = KEDELAI : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tempe"
+     },
+     {
+      "key": "B",
+      "text": "tebu"
+     },
+     {
+      "key": "C",
+      "text": "apotek"
+     },
+     {
+      "key": "D",
+      "text": "penyakit"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kedelai → tempe.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1022,
+    "text": "KAPAS : BENANG = SUSU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "keju"
+     },
+     {
+      "key": "B",
+      "text": "mobil"
+     },
+     {
+      "key": "C",
+      "text": "sesak napas"
+     },
+     {
+      "key": "D",
+      "text": "pasir"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Kapas → benang, maka susu → keju.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1023,
+    "text": "SUSU : KEJU = KAPAS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bank"
+     },
+     {
+      "key": "B",
+      "text": "benang"
+     },
+     {
+      "key": "C",
+      "text": "kelembapan"
+     },
+     {
+      "key": "D",
+      "text": "tebu"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kapas → benang.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1024,
+    "text": "PASIR : KACA = SUSU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gandum"
+     },
+     {
+      "key": "B",
+      "text": "perpustakaan"
+     },
+     {
+      "key": "C",
+      "text": "ikan"
+     },
+     {
+      "key": "D",
+      "text": "keju"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka susu → keju.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1025,
+    "text": "PASIR : KACA = KAYU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kereta"
+     },
+     {
+      "key": "B",
+      "text": "mebel"
+     },
+     {
+      "key": "C",
+      "text": "tanah liat"
+     },
+     {
+      "key": "D",
+      "text": "banjir"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kayu → mebel.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1026,
+    "text": "PASIR : KACA = KEDELAI : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penyakit"
+     },
+     {
+      "key": "B",
+      "text": "kayu"
+     },
+     {
+      "key": "C",
+      "text": "tempe"
+     },
+     {
+      "key": "D",
+      "text": "panjang"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kedelai → tempe.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1027,
+    "text": "TANAH LIAT : GERABAH = GANDUM : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "roti"
+     },
+     {
+      "key": "B",
+      "text": "kuas"
+     },
+     {
+      "key": "C",
+      "text": "kedelai"
+     },
+     {
+      "key": "D",
+      "text": "berat"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Tanah liat → gerabah, maka gandum → roti.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1028,
+    "text": "HALAMAN : BUKU = GERBONG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "panjang"
+     },
+     {
+      "key": "B",
+      "text": "mengantuk"
+     },
+     {
+      "key": "C",
+      "text": "daun"
+     },
+     {
+      "key": "D",
+      "text": "kereta"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Halaman → buku, maka gerbong → kereta.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1029,
+    "text": "DAUN : POHON = JARI : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gerbong"
+     },
+     {
+      "key": "B",
+      "text": "mebel"
+     },
+     {
+      "key": "C",
+      "text": "buah"
+     },
+     {
+      "key": "D",
+      "text": "tangan"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka jari → tangan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1030,
+    "text": "ATAP : RUMAH = KATA : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengadilan"
+     },
+     {
+      "key": "B",
+      "text": "suhu"
+     },
+     {
+      "key": "C",
+      "text": "kalimat"
+     },
+     {
+      "key": "D",
+      "text": "daun"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka kata → kalimat.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1031,
+    "text": "KATA : KALIMAT = HALAMAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mebel"
+     },
+     {
+      "key": "B",
+      "text": "sesak napas"
+     },
+     {
+      "key": "C",
+      "text": "buku"
+     },
+     {
+      "key": "D",
+      "text": "jari"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Kata → kalimat, maka halaman → buku.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1032,
+    "text": "KELOPAK : BUNGA = RODA : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mobil"
+     },
+     {
+      "key": "B",
+      "text": "cangkul"
+     },
+     {
+      "key": "C",
+      "text": "kata"
+     },
+     {
+      "key": "D",
+      "text": "bank"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Kelopak → bunga, maka roda → mobil.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1033,
+    "text": "ATAP : RUMAH = GERBONG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kata"
+     },
+     {
+      "key": "B",
+      "text": "mengantuk"
+     },
+     {
+      "key": "C",
+      "text": "kereta"
+     },
+     {
+      "key": "D",
+      "text": "sekolah"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka gerbong → kereta.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1034,
+    "text": "DAUN : POHON = GERBONG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gerabah"
+     },
+     {
+      "key": "B",
+      "text": "atap"
+     },
+     {
+      "key": "C",
+      "text": "kereta"
+     },
+     {
+      "key": "D",
+      "text": "gula"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka gerbong → kereta.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1035,
+    "text": "PUSTAKAWAN : PERPUSTAKAAN = GURU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "penyakit"
+     },
+     {
+      "key": "B",
+      "text": "sekolah"
+     },
+     {
+      "key": "C",
+      "text": "planet"
+     },
+     {
+      "key": "D",
+      "text": "montir"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pustakawan → perpustakaan, maka guru → sekolah.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1036,
+    "text": "APOTEKER : APOTEK = MONTIR : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bengkel"
+     },
+     {
+      "key": "B",
+      "text": "hakim"
+     },
+     {
+      "key": "C",
+      "text": "mebel"
+     },
+     {
+      "key": "D",
+      "text": "malam"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Apoteker → apotek, maka montir → bengkel.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1037,
+    "text": "PILOT : KOKPIT = TELLER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "montir"
+     },
+     {
+      "key": "B",
+      "text": "sesak napas"
+     },
+     {
+      "key": "C",
+      "text": "banjir"
+     },
+     {
+      "key": "D",
+      "text": "bank"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka teller → bank.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1038,
+    "text": "GURU : SEKOLAH = TELLER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bank"
+     },
+     {
+      "key": "B",
+      "text": "ular"
+     },
+     {
+      "key": "C",
+      "text": "dingin"
+     },
+     {
+      "key": "D",
+      "text": "montir"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Guru → sekolah, maka teller → bank.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1039,
+    "text": "MONTIR : BENGKEL = APOTEKER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "guru"
+     },
+     {
+      "key": "B",
+      "text": "rendah"
+     },
+     {
+      "key": "C",
+      "text": "apotek"
+     },
+     {
+      "key": "D",
+      "text": "tangan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Montir → bengkel, maka apoteker → apotek.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1040,
+    "text": "PILOT : KOKPIT = MONTIR : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "hakim"
+     },
+     {
+      "key": "B",
+      "text": "bengkel"
+     },
+     {
+      "key": "C",
+      "text": "tempe"
+     },
+     {
+      "key": "D",
+      "text": "stetoskop"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka montir → bengkel.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1041,
+    "text": "HAKIM : PENGADILAN = PUSTAKAWAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gergaji"
+     },
+     {
+      "key": "B",
+      "text": "getaran gempa"
+     },
+     {
+      "key": "C",
+      "text": "perpustakaan"
+     },
+     {
+      "key": "D",
+      "text": "koki"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Hakim → pengadilan, maka pustakawan → perpustakaan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1042,
+    "text": "POLUSI UDARA : SESAK NAPAS = GESEKAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "begadang"
+     },
+     {
+      "key": "B",
+      "text": "panas"
+     },
+     {
+      "key": "C",
+      "text": "dapur"
+     },
+     {
+      "key": "D",
+      "text": "getaran gempa"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: sebab dan akibatnya. Polusi udara → sesak napas, maka gesekan → panas.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1043,
+    "text": "VIRUS : PENYAKIT = BEGADANG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mengantuk"
+     },
+     {
+      "key": "B",
+      "text": "penggundulan hutan"
+     },
+     {
+      "key": "C",
+      "text": "panjang"
+     },
+     {
+      "key": "D",
+      "text": "mobil"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka begadang → mengantuk.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1044,
+    "text": "KEMARAU PANJANG : KEKERINGAN = HUJAN DERAS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "bunga"
+     },
+     {
+      "key": "B",
+      "text": "begadang"
+     },
+     {
+      "key": "C",
+      "text": "banjir"
+     },
+     {
+      "key": "D",
+      "text": "tekanan udara"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: sebab dan akibatnya. Kemarau panjang → kekeringan, maka hujan deras → banjir.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1045,
+    "text": "VIRUS : PENYAKIT = KEMARAU PANJANG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "polusi udara"
+     },
+     {
+      "key": "B",
+      "text": "kekeringan"
+     },
+     {
+      "key": "C",
+      "text": "getaran gempa"
+     },
+     {
+      "key": "D",
+      "text": "kecepatan angin"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka kemarau panjang → kekeringan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1046,
+    "text": "BEGADANG : MENGANTUK = POLUSI UDARA : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sesak napas"
+     },
+     {
+      "key": "B",
+      "text": "penggundulan hutan"
+     },
+     {
+      "key": "C",
+      "text": "pengadilan"
+     },
+     {
+      "key": "D",
+      "text": "malam"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: sebab dan akibatnya. Begadang → mengantuk, maka polusi udara → sesak napas.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1047,
+    "text": "HUJAN DERAS : BANJIR = BEGADANG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "pengadilan"
+     },
+     {
+      "key": "B",
+      "text": "gesekan"
+     },
+     {
+      "key": "C",
+      "text": "kokpit"
+     },
+     {
+      "key": "D",
+      "text": "mengantuk"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: sebab dan akibatnya. Hujan deras → banjir, maka begadang → mengantuk.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1048,
+    "text": "GESEKAN : PANAS = PENGGUNDULAN HUTAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "longsor"
+     },
+     {
+      "key": "B",
+      "text": "gerabah"
+     },
+     {
+      "key": "C",
+      "text": "begadang"
+     },
+     {
+      "key": "D",
+      "text": "bunga"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: sebab dan akibatnya. Gesekan → panas, maka penggundulan hutan → longsor.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1049,
+    "text": "SPEEDOMETER : KECEPATAN KENDARAAN = PENGGARIS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "gula"
+     },
+     {
+      "key": "B",
+      "text": "barometer"
+     },
+     {
+      "key": "C",
+      "text": "mengantuk"
+     },
+     {
+      "key": "D",
+      "text": "panjang"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Speedometer → kecepatan kendaraan, maka penggaris → panjang.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1050,
+    "text": "BAROMETER : TEKANAN UDARA = PENGGARIS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mengantuk"
+     },
+     {
+      "key": "B",
+      "text": "panjang"
+     },
+     {
+      "key": "C",
+      "text": "banjir"
+     },
+     {
+      "key": "D",
+      "text": "speedometer"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka penggaris → panjang.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1051,
+    "text": "SEISMOGRAF : GETARAN GEMPA = BAROMETER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "tekanan udara"
+     },
+     {
+      "key": "B",
+      "text": "termometer"
+     },
+     {
+      "key": "C",
+      "text": "banjir"
+     },
+     {
+      "key": "D",
+      "text": "pohon"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka barometer → tekanan udara.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1052,
+    "text": "SEISMOGRAF : GETARAN GEMPA = TERMOMETER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sempit"
+     },
+     {
+      "key": "B",
+      "text": "timbangan"
+     },
+     {
+      "key": "C",
+      "text": "rumah"
+     },
+     {
+      "key": "D",
+      "text": "suhu"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka termometer → suhu.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1053,
+    "text": "BAROMETER : TEKANAN UDARA = TIMBANGAN : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "panas"
+     },
+     {
+      "key": "B",
+      "text": "seismograf"
+     },
+     {
+      "key": "C",
+      "text": "berat"
+     },
+     {
+      "key": "D",
+      "text": "ikan"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka timbangan → berat.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1054,
+    "text": "PENGGARIS : PANJANG = SPEEDOMETER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sekolah"
+     },
+     {
+      "key": "B",
+      "text": "termometer"
+     },
+     {
+      "key": "C",
+      "text": "kecepatan kendaraan"
+     },
+     {
+      "key": "D",
+      "text": "bank"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Penggaris → panjang, maka speedometer → kecepatan kendaraan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1055,
+    "text": "HIGROMETER : KELEMBAPAN = SPEEDOMETER : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "dingin"
+     },
+     {
+      "key": "B",
+      "text": "gergaji"
+     },
+     {
+      "key": "C",
+      "text": "kecepatan kendaraan"
+     },
+     {
+      "key": "D",
+      "text": "penggaris"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Higrometer → kelembapan, maka speedometer → kecepatan kendaraan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1056,
+    "text": "BAYAM : SAYURAN = HIU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "merpati"
+     },
+     {
+      "key": "B",
+      "text": "gerabah"
+     },
+     {
+      "key": "C",
+      "text": "ikan"
+     },
+     {
+      "key": "D",
+      "text": "kalimat"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka hiu → ikan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1057,
+    "text": "BAYAM : SAYURAN = BIOLA : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "alat musik"
+     },
+     {
+      "key": "B",
+      "text": "gergaji"
+     },
+     {
+      "key": "C",
+      "text": "mawar"
+     },
+     {
+      "key": "D",
+      "text": "rumah"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka biola → alat musik.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1058,
+    "text": "BIOLA : ALAT MUSIK = HIU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "panjang"
+     },
+     {
+      "key": "B",
+      "text": "ikan"
+     },
+     {
+      "key": "C",
+      "text": "mangga"
+     },
+     {
+      "key": "D",
+      "text": "pena"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: anggota dan golongannya. Biola → alat musik, maka hiu → ikan.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1059,
+    "text": "MERPATI : BURUNG = MERKURIUS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "roti"
+     },
+     {
+      "key": "B",
+      "text": "planet"
+     },
+     {
+      "key": "C",
+      "text": "stetoskop"
+     },
+     {
+      "key": "D",
+      "text": "mangga"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka merkurius → planet.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1060,
+    "text": "HIU : IKAN = MERPATI : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mangga"
+     },
+     {
+      "key": "B",
+      "text": "tempe"
+     },
+     {
+      "key": "C",
+      "text": "burung"
+     },
+     {
+      "key": "D",
+      "text": "bengkel"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: anggota dan golongannya. Hiu → ikan, maka merpati → burung.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1061,
+    "text": "MERPATI : BURUNG = KOBRA : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kelembapan"
+     },
+     {
+      "key": "B",
+      "text": "rumah"
+     },
+     {
+      "key": "C",
+      "text": "bayam"
+     },
+     {
+      "key": "D",
+      "text": "ular"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka kobra → ular.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1062,
+    "text": "BAYAM : SAYURAN = MERKURIUS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mawar"
+     },
+     {
+      "key": "B",
+      "text": "planet"
+     },
+     {
+      "key": "C",
+      "text": "pena"
+     },
+     {
+      "key": "D",
+      "text": "mobil"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka merkurius → planet.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1063,
+    "text": "SIANG : MALAM = LEBAR : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "rumah"
+     },
+     {
+      "key": "B",
+      "text": "burung"
+     },
+     {
+      "key": "C",
+      "text": "sempit"
+     },
+     {
+      "key": "D",
+      "text": "kaya"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: kata dan lawan katanya. Siang → malam, maka lebar → sempit.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1064,
+    "text": "KAYA : MISKIN = MAJU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "rumah"
+     },
+     {
+      "key": "B",
+      "text": "mundur"
+     },
+     {
+      "key": "C",
+      "text": "terang"
+     },
+     {
+      "key": "D",
+      "text": "benang"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka maju → mundur.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1065,
+    "text": "TERANG : GELAP = LEBAR : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "kaca"
+     },
+     {
+      "key": "B",
+      "text": "mengantuk"
+     },
+     {
+      "key": "C",
+      "text": "sempit"
+     },
+     {
+      "key": "D",
+      "text": "maju"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: kata dan lawan katanya. Terang → gelap, maka lebar → sempit.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1066,
+    "text": "TINGGI : RENDAH = LEBAR : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "sempit"
+     },
+     {
+      "key": "B",
+      "text": "stetoskop"
+     },
+     {
+      "key": "C",
+      "text": "kaya"
+     },
+     {
+      "key": "D",
+      "text": "mobil"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka lebar → sempit.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1067,
+    "text": "KAYA : MISKIN = PANAS : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "lebar"
+     },
+     {
+      "key": "B",
+      "text": "dingin"
+     },
+     {
+      "key": "C",
+      "text": "buku"
+     },
+     {
+      "key": "D",
+      "text": "kelembapan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka panas → dingin.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1068,
+    "text": "TINGGI : RENDAH = MAJU : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "mundur"
+     },
+     {
+      "key": "B",
+      "text": "ular"
+     },
+     {
+      "key": "C",
+      "text": "kekeringan"
+     },
+     {
+      "key": "D",
+      "text": "panas"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka maju → mundur.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1069,
+    "text": "MAJU : MUNDUR = SIANG : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "suhu"
+     },
+     {
+      "key": "B",
+      "text": "malam"
+     },
+     {
+      "key": "C",
+      "text": "panas"
+     },
+     {
+      "key": "D",
+      "text": "ikan"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: kata dan lawan katanya. Maju → mundur, maka siang → malam.",
+    "kind": "analogi"
+   },
+   {
+    "no": 1070,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Tidak ada pelamar yang lulus tes tertulis yang termasuk pelamar yang gugur di seleksi berkas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak ada peserta tahap wawancara yang termasuk pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian peserta tahap wawancara termasuk pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "C",
+      "text": "Semua pelamar yang gugur di seleksi berkas adalah peserta tahap wawancara."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Peserta tahap wawancara pasti termasuk pelamar yang lulus tes tertulis, dan tidak ada pelamar yang lulus tes tertulis yang termasuk pelamar yang gugur di seleksi berkas. Jadi tidak ada peserta tahap wawancara yang termasuk pelamar yang gugur di seleksi berkas.",
+    "kind": "logika"
+   },
+   {
+    "no": 1071,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Sari adalah salah satu peserta tahap wawancara.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua pelamar yang lulus tes tertulis adalah Sari."
+     },
+     {
+      "key": "C",
+      "text": "Sari adalah pelamar yang lulus tes tertulis."
+     },
+     {
+      "key": "D",
+      "text": "Sari bukan pelamar yang lulus tes tertulis."
+     }
+    ],
+    "answer": "C",
+    "explain": "Sari termasuk peserta tahap wawancara, dan semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Jadi Sari pasti pelamar yang lulus tes tertulis.",
+    "kind": "logika"
+   },
+   {
+    "no": 1072,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Hendra bukan pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra adalah pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Hendra adalah peserta tahap wawancara."
+     },
+     {
+      "key": "D",
+      "text": "Hendra bukan peserta tahap wawancara."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap peserta tahap wawancara pasti pelamar yang lulus tes tertulis. Karena Hendra bukan pelamar yang lulus tes tertulis, Hendra pasti bukan peserta tahap wawancara. Apakah Hendra termasuk pelamar yang gugur di seleksi berkas tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1073,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Sari adalah pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Sari bukan peserta tahap wawancara."
+     },
+     {
+      "key": "C",
+      "text": "Sari adalah pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "D",
+      "text": "Sari adalah peserta tahap wawancara."
+     }
+    ],
+    "answer": "A",
+    "explain": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis, tetapi tidak semua pelamar yang lulus tes tertulis pasti peserta tahap wawancara. Jadi status Sari sebagai peserta tahap wawancara tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1074,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Semua pelamar yang lulus tes tertulis wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian peserta tahap wawancara tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Semua yang wajib hadir pada apel pagi adalah peserta tahap wawancara."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Semua peserta tahap wawancara wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Peserta tahap wawancara termasuk pelamar yang lulus tes tertulis, dan semua pelamar yang lulus tes tertulis wajib hadir. Jadi semua peserta tahap wawancara juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1075,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Tidak ada karyawan bersertifikat yang termasuk karyawan magang.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua karyawan magang adalah anggota tim audit."
+     },
+     {
+      "key": "B",
+      "text": "Tidak ada anggota tim audit yang termasuk karyawan magang."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian anggota tim audit termasuk karyawan magang."
+     }
+    ],
+    "answer": "B",
+    "explain": "Anggota tim audit pasti termasuk karyawan bersertifikat, dan tidak ada karyawan bersertifikat yang termasuk karyawan magang. Jadi tidak ada anggota tim audit yang termasuk karyawan magang.",
+    "kind": "logika"
+   },
+   {
+    "no": 1076,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Lina adalah salah satu anggota tim audit.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua karyawan bersertifikat adalah Lina."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Lina bukan karyawan bersertifikat."
+     },
+     {
+      "key": "D",
+      "text": "Lina adalah karyawan bersertifikat."
+     }
+    ],
+    "answer": "D",
+    "explain": "Lina termasuk anggota tim audit, dan semua anggota tim audit adalah karyawan bersertifikat. Jadi Lina pasti karyawan bersertifikat.",
+    "kind": "logika"
+   },
+   {
+    "no": 1077,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Andi bukan karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Andi adalah karyawan magang."
+     },
+     {
+      "key": "C",
+      "text": "Andi adalah anggota tim audit."
+     },
+     {
+      "key": "D",
+      "text": "Andi bukan anggota tim audit."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap anggota tim audit pasti karyawan bersertifikat. Karena Andi bukan karyawan bersertifikat, Andi pasti bukan anggota tim audit. Apakah Andi termasuk karyawan magang tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1078,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Hendra adalah karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra adalah karyawan magang."
+     },
+     {
+      "key": "B",
+      "text": "Hendra bukan anggota tim audit."
+     },
+     {
+      "key": "C",
+      "text": "Hendra adalah anggota tim audit."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua anggota tim audit adalah karyawan bersertifikat, tetapi tidak semua karyawan bersertifikat pasti anggota tim audit. Jadi status Hendra sebagai anggota tim audit tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1079,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Semua karyawan bersertifikat wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian anggota tim audit tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah anggota tim audit."
+     },
+     {
+      "key": "D",
+      "text": "Semua anggota tim audit wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Anggota tim audit termasuk karyawan bersertifikat, dan semua karyawan bersertifikat wajib hadir. Jadi semua anggota tim audit juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1080,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Tidak ada pegawai yang mengikuti pelatihan anti-korupsi yang termasuk tamu kantor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak ada pegawai divisi keuangan yang termasuk tamu kantor."
+     },
+     {
+      "key": "B",
+      "text": "Semua tamu kantor adalah pegawai divisi keuangan."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian pegawai divisi keuangan termasuk tamu kantor."
+     }
+    ],
+    "answer": "A",
+    "explain": "Pegawai divisi keuangan pasti termasuk pegawai yang mengikuti pelatihan anti-korupsi, dan tidak ada pegawai yang mengikuti pelatihan anti-korupsi yang termasuk tamu kantor. Jadi tidak ada pegawai divisi keuangan yang termasuk tamu kantor.",
+    "kind": "logika"
+   },
+   {
+    "no": 1081,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Yusuf adalah salah satu pegawai divisi keuangan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf adalah pegawai yang mengikuti pelatihan anti-korupsi."
+     },
+     {
+      "key": "C",
+      "text": "Semua pegawai yang mengikuti pelatihan anti-korupsi adalah Yusuf."
+     },
+     {
+      "key": "D",
+      "text": "Yusuf bukan pegawai yang mengikuti pelatihan anti-korupsi."
+     }
+    ],
+    "answer": "B",
+    "explain": "Yusuf termasuk pegawai divisi keuangan, dan semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Jadi Yusuf pasti pegawai yang mengikuti pelatihan anti-korupsi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1082,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Fajar bukan pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar adalah pegawai divisi keuangan."
+     },
+     {
+      "key": "B",
+      "text": "Fajar adalah tamu kantor."
+     },
+     {
+      "key": "C",
+      "text": "Fajar bukan pegawai divisi keuangan."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap pegawai divisi keuangan pasti pegawai yang mengikuti pelatihan anti-korupsi. Karena Fajar bukan pegawai yang mengikuti pelatihan anti-korupsi, Fajar pasti bukan pegawai divisi keuangan. Apakah Fajar termasuk tamu kantor tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1083,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Maya adalah pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya adalah tamu kantor."
+     },
+     {
+      "key": "B",
+      "text": "Maya adalah pegawai divisi keuangan."
+     },
+     {
+      "key": "C",
+      "text": "Maya bukan pegawai divisi keuangan."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi, tetapi tidak semua pegawai yang mengikuti pelatihan anti-korupsi pasti pegawai divisi keuangan. Jadi status Maya sebagai pegawai divisi keuangan tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1084,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Semua pegawai yang mengikuti pelatihan anti-korupsi wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua yang wajib hadir pada apel pagi adalah pegawai divisi keuangan."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian pegawai divisi keuangan tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Semua pegawai divisi keuangan wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Pegawai divisi keuangan termasuk pegawai yang mengikuti pelatihan anti-korupsi, dan semua pegawai yang mengikuti pelatihan anti-korupsi wajib hadir. Jadi semua pegawai divisi keuangan juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1085,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Tidak ada mahasiswa dengan IPK di atas 3,5 yang termasuk mahasiswa yang cuti akademik.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Sebagian mahasiswa penerima beasiswa termasuk mahasiswa yang cuti akademik."
+     },
+     {
+      "key": "C",
+      "text": "Tidak ada mahasiswa penerima beasiswa yang termasuk mahasiswa yang cuti akademik."
+     },
+     {
+      "key": "D",
+      "text": "Semua mahasiswa yang cuti akademik adalah mahasiswa penerima beasiswa."
+     }
+    ],
+    "answer": "C",
+    "explain": "Mahasiswa penerima beasiswa pasti termasuk mahasiswa dengan IPK di atas 3,5, dan tidak ada mahasiswa dengan IPK di atas 3,5 yang termasuk mahasiswa yang cuti akademik. Jadi tidak ada mahasiswa penerima beasiswa yang termasuk mahasiswa yang cuti akademik.",
+    "kind": "logika"
+   },
+   {
+    "no": 1086,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Fajar adalah salah satu mahasiswa penerima beasiswa.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua mahasiswa dengan IPK di atas 3,5 adalah Fajar."
+     },
+     {
+      "key": "B",
+      "text": "Fajar adalah mahasiswa dengan IPK di atas 3,5."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Fajar bukan mahasiswa dengan IPK di atas 3,5."
+     }
+    ],
+    "answer": "B",
+    "explain": "Fajar termasuk mahasiswa penerima beasiswa, dan semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Jadi Fajar pasti mahasiswa dengan IPK di atas 3,5.",
+    "kind": "logika"
+   },
+   {
+    "no": 1087,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Maya bukan mahasiswa dengan IPK di atas 3,5.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya adalah mahasiswa yang cuti akademik."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Maya bukan mahasiswa penerima beasiswa."
+     },
+     {
+      "key": "D",
+      "text": "Maya adalah mahasiswa penerima beasiswa."
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap mahasiswa penerima beasiswa pasti mahasiswa dengan IPK di atas 3,5. Karena Maya bukan mahasiswa dengan IPK di atas 3,5, Maya pasti bukan mahasiswa penerima beasiswa. Apakah Maya termasuk mahasiswa yang cuti akademik tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1088,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Yusuf adalah mahasiswa dengan IPK di atas 3,5.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf adalah mahasiswa yang cuti akademik."
+     },
+     {
+      "key": "C",
+      "text": "Yusuf bukan mahasiswa penerima beasiswa."
+     },
+     {
+      "key": "D",
+      "text": "Yusuf adalah mahasiswa penerima beasiswa."
+     }
+    ],
+    "answer": "A",
+    "explain": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5, tetapi tidak semua mahasiswa dengan IPK di atas 3,5 pasti mahasiswa penerima beasiswa. Jadi status Yusuf sebagai mahasiswa penerima beasiswa tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1089,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Semua mahasiswa dengan IPK di atas 3,5 wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua mahasiswa penerima beasiswa wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian mahasiswa penerima beasiswa tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah mahasiswa penerima beasiswa."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Mahasiswa penerima beasiswa termasuk mahasiswa dengan IPK di atas 3,5, dan semua mahasiswa dengan IPK di atas 3,5 wajib hadir. Jadi semua mahasiswa penerima beasiswa juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1090,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Tidak ada mesin yang diperiksa setiap bulan yang termasuk mesin yang sudah dihapus dari inventaris.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak ada mesin di gedung A yang termasuk mesin yang sudah dihapus dari inventaris."
+     },
+     {
+      "key": "B",
+      "text": "Semua mesin yang sudah dihapus dari inventaris adalah mesin di gedung A."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian mesin di gedung A termasuk mesin yang sudah dihapus dari inventaris."
+     }
+    ],
+    "answer": "A",
+    "explain": "Mesin di gedung A pasti termasuk mesin yang diperiksa setiap bulan, dan tidak ada mesin yang diperiksa setiap bulan yang termasuk mesin yang sudah dihapus dari inventaris. Jadi tidak ada mesin di gedung A yang termasuk mesin yang sudah dihapus dari inventaris.",
+    "kind": "logika"
+   },
+   {
+    "no": 1091,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-07 adalah salah satu mesin di gedung A.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mesin M-07 bukan mesin yang diperiksa setiap bulan."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Mesin M-07 adalah mesin yang diperiksa setiap bulan."
+     },
+     {
+      "key": "D",
+      "text": "Semua mesin yang diperiksa setiap bulan adalah Mesin M-07."
+     }
+    ],
+    "answer": "C",
+    "explain": "Mesin M-07 termasuk mesin di gedung A, dan semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Jadi Mesin M-07 pasti mesin yang diperiksa setiap bulan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1092,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-07 bukan mesin yang diperiksa setiap bulan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Mesin M-07 adalah mesin di gedung A."
+     },
+     {
+      "key": "C",
+      "text": "Mesin M-07 adalah mesin yang sudah dihapus dari inventaris."
+     },
+     {
+      "key": "D",
+      "text": "Mesin M-07 bukan mesin di gedung A."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap mesin di gedung A pasti mesin yang diperiksa setiap bulan. Karena Mesin M-07 bukan mesin yang diperiksa setiap bulan, Mesin M-07 pasti bukan mesin di gedung A. Apakah Mesin M-07 termasuk mesin yang sudah dihapus dari inventaris tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1093,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-12 adalah mesin yang diperiksa setiap bulan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mesin M-12 adalah mesin yang sudah dihapus dari inventaris."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Mesin M-12 adalah mesin di gedung A."
+     },
+     {
+      "key": "D",
+      "text": "Mesin M-12 bukan mesin di gedung A."
+     }
+    ],
+    "answer": "B",
+    "explain": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan, tetapi tidak semua mesin yang diperiksa setiap bulan pasti mesin di gedung A. Jadi status Mesin M-12 sebagai mesin di gedung A tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1094,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Semua mesin yang diperiksa setiap bulan wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua yang wajib hadir pada apel pagi adalah mesin di gedung A."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian mesin di gedung A tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Semua mesin di gedung A wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Mesin di gedung A termasuk mesin yang diperiksa setiap bulan, dan semua mesin yang diperiksa setiap bulan wajib hadir. Jadi semua mesin di gedung A juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1095,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Tidak ada produk yang lolos uji mutu yang termasuk produk cacat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian produk ekspor termasuk produk cacat."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua produk cacat adalah produk ekspor."
+     },
+     {
+      "key": "D",
+      "text": "Tidak ada produk ekspor yang termasuk produk cacat."
+     }
+    ],
+    "answer": "D",
+    "explain": "Produk ekspor pasti termasuk produk yang lolos uji mutu, dan tidak ada produk yang lolos uji mutu yang termasuk produk cacat. Jadi tidak ada produk ekspor yang termasuk produk cacat.",
+    "kind": "logika"
+   },
+   {
+    "no": 1096,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-21 adalah salah satu produk ekspor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Produk K-21 adalah produk yang lolos uji mutu."
+     },
+     {
+      "key": "B",
+      "text": "Produk K-21 bukan produk yang lolos uji mutu."
+     },
+     {
+      "key": "C",
+      "text": "Semua produk yang lolos uji mutu adalah Produk K-21."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Produk K-21 termasuk produk ekspor, dan semua produk ekspor adalah produk yang lolos uji mutu. Jadi Produk K-21 pasti produk yang lolos uji mutu.",
+    "kind": "logika"
+   },
+   {
+    "no": 1097,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-21 bukan produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Produk K-21 bukan produk ekspor."
+     },
+     {
+      "key": "C",
+      "text": "Produk K-21 adalah produk ekspor."
+     },
+     {
+      "key": "D",
+      "text": "Produk K-21 adalah produk cacat."
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap produk ekspor pasti produk yang lolos uji mutu. Karena Produk K-21 bukan produk yang lolos uji mutu, Produk K-21 pasti bukan produk ekspor. Apakah Produk K-21 termasuk produk cacat tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1098,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-35 adalah produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Produk K-35 adalah produk cacat."
+     },
+     {
+      "key": "C",
+      "text": "Produk K-35 bukan produk ekspor."
+     },
+     {
+      "key": "D",
+      "text": "Produk K-35 adalah produk ekspor."
+     }
+    ],
+    "answer": "A",
+    "explain": "Semua produk ekspor adalah produk yang lolos uji mutu, tetapi tidak semua produk yang lolos uji mutu pasti produk ekspor. Jadi status Produk K-35 sebagai produk ekspor tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1099,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Semua produk yang lolos uji mutu wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian produk ekspor tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Semua produk ekspor wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah produk ekspor."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "B",
+    "explain": "Produk ekspor termasuk produk yang lolos uji mutu, dan semua produk yang lolos uji mutu wajib hadir. Jadi semua produk ekspor juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1100,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Tidak ada pemegang SIM B yang termasuk penumpang.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak ada pengemudi bus kota yang termasuk penumpang."
+     },
+     {
+      "key": "B",
+      "text": "Semua penumpang adalah pengemudi bus kota."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian pengemudi bus kota termasuk penumpang."
+     }
+    ],
+    "answer": "A",
+    "explain": "Pengemudi bus kota pasti termasuk pemegang SIM B, dan tidak ada pemegang SIM B yang termasuk penumpang. Jadi tidak ada pengemudi bus kota yang termasuk penumpang.",
+    "kind": "logika"
+   },
+   {
+    "no": 1101,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Maya adalah salah satu pengemudi bus kota.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Maya bukan pemegang SIM B."
+     },
+     {
+      "key": "C",
+      "text": "Maya adalah pemegang SIM B."
+     },
+     {
+      "key": "D",
+      "text": "Semua pemegang SIM B adalah Maya."
+     }
+    ],
+    "answer": "C",
+    "explain": "Maya termasuk pengemudi bus kota, dan semua pengemudi bus kota adalah pemegang SIM B. Jadi Maya pasti pemegang SIM B.",
+    "kind": "logika"
+   },
+   {
+    "no": 1102,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Sari bukan pemegang SIM B.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari bukan pengemudi bus kota."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sari adalah penumpang."
+     },
+     {
+      "key": "D",
+      "text": "Sari adalah pengemudi bus kota."
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap pengemudi bus kota pasti pemegang SIM B. Karena Sari bukan pemegang SIM B, Sari pasti bukan pengemudi bus kota. Apakah Sari termasuk penumpang tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1103,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Rina adalah pemegang SIM B.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina adalah penumpang."
+     },
+     {
+      "key": "B",
+      "text": "Rina adalah pengemudi bus kota."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Rina bukan pengemudi bus kota."
+     }
+    ],
+    "answer": "C",
+    "explain": "Semua pengemudi bus kota adalah pemegang SIM B, tetapi tidak semua pemegang SIM B pasti pengemudi bus kota. Jadi status Rina sebagai pengemudi bus kota tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1104,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Semua pemegang SIM B wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Sebagian pengemudi bus kota tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua pengemudi bus kota wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Semua yang wajib hadir pada apel pagi adalah pengemudi bus kota."
+     }
+    ],
+    "answer": "C",
+    "explain": "Pengemudi bus kota termasuk pemegang SIM B, dan semua pemegang SIM B wajib hadir. Jadi semua pengemudi bus kota juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1105,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Tidak ada atlet yang lolos tes kebugaran yang termasuk atlet yang cedera berat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian atlet tim nasional termasuk atlet yang cedera berat."
+     },
+     {
+      "key": "B",
+      "text": "Semua atlet yang cedera berat adalah atlet tim nasional."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Tidak ada atlet tim nasional yang termasuk atlet yang cedera berat."
+     }
+    ],
+    "answer": "D",
+    "explain": "Atlet tim nasional pasti termasuk atlet yang lolos tes kebugaran, dan tidak ada atlet yang lolos tes kebugaran yang termasuk atlet yang cedera berat. Jadi tidak ada atlet tim nasional yang termasuk atlet yang cedera berat.",
+    "kind": "logika"
+   },
+   {
+    "no": 1106,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Sari adalah salah satu atlet tim nasional.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua atlet yang lolos tes kebugaran adalah Sari."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sari bukan atlet yang lolos tes kebugaran."
+     },
+     {
+      "key": "D",
+      "text": "Sari adalah atlet yang lolos tes kebugaran."
+     }
+    ],
+    "answer": "D",
+    "explain": "Sari termasuk atlet tim nasional, dan semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Jadi Sari pasti atlet yang lolos tes kebugaran.",
+    "kind": "logika"
+   },
+   {
+    "no": 1107,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Budi bukan atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi adalah atlet yang cedera berat."
+     },
+     {
+      "key": "B",
+      "text": "Budi adalah atlet tim nasional."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Budi bukan atlet tim nasional."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap atlet tim nasional pasti atlet yang lolos tes kebugaran. Karena Budi bukan atlet yang lolos tes kebugaran, Budi pasti bukan atlet tim nasional. Apakah Budi termasuk atlet yang cedera berat tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1108,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Hendra adalah atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra adalah atlet tim nasional."
+     },
+     {
+      "key": "B",
+      "text": "Hendra bukan atlet tim nasional."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Hendra adalah atlet yang cedera berat."
+     }
+    ],
+    "answer": "C",
+    "explain": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran, tetapi tidak semua atlet yang lolos tes kebugaran pasti atlet tim nasional. Jadi status Hendra sebagai atlet tim nasional tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1109,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Semua atlet yang lolos tes kebugaran wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua atlet tim nasional wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian atlet tim nasional tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah atlet tim nasional."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Atlet tim nasional termasuk atlet yang lolos tes kebugaran, dan semua atlet yang lolos tes kebugaran wajib hadir. Jadi semua atlet tim nasional juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1110,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Tidak ada dokumen yang disimpan di brankas yang termasuk dokumen yang dipajang di papan pengumuman.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian dokumen rahasia termasuk dokumen yang dipajang di papan pengumuman."
+     },
+     {
+      "key": "B",
+      "text": "Tidak ada dokumen rahasia yang termasuk dokumen yang dipajang di papan pengumuman."
+     },
+     {
+      "key": "C",
+      "text": "Semua dokumen yang dipajang di papan pengumuman adalah dokumen rahasia."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dokumen rahasia pasti termasuk dokumen yang disimpan di brankas, dan tidak ada dokumen yang disimpan di brankas yang termasuk dokumen yang dipajang di papan pengumuman. Jadi tidak ada dokumen rahasia yang termasuk dokumen yang dipajang di papan pengumuman.",
+    "kind": "logika"
+   },
+   {
+    "no": 1111,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-9 adalah salah satu dokumen rahasia.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dokumen D-9 adalah dokumen yang disimpan di brankas."
+     },
+     {
+      "key": "B",
+      "text": "Semua dokumen yang disimpan di brankas adalah Dokumen D-9."
+     },
+     {
+      "key": "C",
+      "text": "Dokumen D-9 bukan dokumen yang disimpan di brankas."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dokumen D-9 termasuk dokumen rahasia, dan semua dokumen rahasia adalah dokumen yang disimpan di brankas. Jadi Dokumen D-9 pasti dokumen yang disimpan di brankas.",
+    "kind": "logika"
+   },
+   {
+    "no": 1112,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-9 bukan dokumen yang disimpan di brankas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dokumen D-9 bukan dokumen rahasia."
+     },
+     {
+      "key": "B",
+      "text": "Dokumen D-9 adalah dokumen yang dipajang di papan pengumuman."
+     },
+     {
+      "key": "C",
+      "text": "Dokumen D-9 adalah dokumen rahasia."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap dokumen rahasia pasti dokumen yang disimpan di brankas. Karena Dokumen D-9 bukan dokumen yang disimpan di brankas, Dokumen D-9 pasti bukan dokumen rahasia. Apakah Dokumen D-9 termasuk dokumen yang dipajang di papan pengumuman tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1113,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-4 adalah dokumen yang disimpan di brankas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dokumen D-4 bukan dokumen rahasia."
+     },
+     {
+      "key": "B",
+      "text": "Dokumen D-4 adalah dokumen rahasia."
+     },
+     {
+      "key": "C",
+      "text": "Dokumen D-4 adalah dokumen yang dipajang di papan pengumuman."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas, tetapi tidak semua dokumen yang disimpan di brankas pasti dokumen rahasia. Jadi status Dokumen D-4 sebagai dokumen rahasia tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1114,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Semua dokumen yang disimpan di brankas wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Sebagian dokumen rahasia tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah dokumen rahasia."
+     },
+     {
+      "key": "D",
+      "text": "Semua dokumen rahasia wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Dokumen rahasia termasuk dokumen yang disimpan di brankas, dan semua dokumen yang disimpan di brankas wajib hadir. Jadi semua dokumen rahasia juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1115,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Tidak ada karyawan yang wajib memakai helm yang termasuk karyawan yang bekerja dari rumah.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua karyawan yang bekerja dari rumah adalah staf gudang."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sebagian staf gudang termasuk karyawan yang bekerja dari rumah."
+     },
+     {
+      "key": "D",
+      "text": "Tidak ada staf gudang yang termasuk karyawan yang bekerja dari rumah."
+     }
+    ],
+    "answer": "D",
+    "explain": "Staf gudang pasti termasuk karyawan yang wajib memakai helm, dan tidak ada karyawan yang wajib memakai helm yang termasuk karyawan yang bekerja dari rumah. Jadi tidak ada staf gudang yang termasuk karyawan yang bekerja dari rumah.",
+    "kind": "logika"
+   },
+   {
+    "no": 1116,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Dewi adalah salah satu staf gudang.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi adalah karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "B",
+      "text": "Semua karyawan yang wajib memakai helm adalah Dewi."
+     },
+     {
+      "key": "C",
+      "text": "Dewi bukan karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dewi termasuk staf gudang, dan semua staf gudang adalah karyawan yang wajib memakai helm. Jadi Dewi pasti karyawan yang wajib memakai helm.",
+    "kind": "logika"
+   },
+   {
+    "no": 1117,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Rina bukan karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Rina bukan staf gudang."
+     },
+     {
+      "key": "C",
+      "text": "Rina adalah karyawan yang bekerja dari rumah."
+     },
+     {
+      "key": "D",
+      "text": "Rina adalah staf gudang."
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap staf gudang pasti karyawan yang wajib memakai helm. Karena Rina bukan karyawan yang wajib memakai helm, Rina pasti bukan staf gudang. Apakah Rina termasuk karyawan yang bekerja dari rumah tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1118,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Rina adalah karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina adalah staf gudang."
+     },
+     {
+      "key": "B",
+      "text": "Rina adalah karyawan yang bekerja dari rumah."
+     },
+     {
+      "key": "C",
+      "text": "Rina bukan staf gudang."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua staf gudang adalah karyawan yang wajib memakai helm, tetapi tidak semua karyawan yang wajib memakai helm pasti staf gudang. Jadi status Rina sebagai staf gudang tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1119,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Semua karyawan yang wajib memakai helm wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua yang wajib hadir pada apel pagi adalah staf gudang."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian staf gudang tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua staf gudang wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Staf gudang termasuk karyawan yang wajib memakai helm, dan semua karyawan yang wajib memakai helm wajib hadir. Jadi semua staf gudang juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1120,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Tidak ada kendaraan yang diasuransikan yang termasuk kendaraan pribadi tamu.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian kendaraan dinas termasuk kendaraan pribadi tamu."
+     },
+     {
+      "key": "B",
+      "text": "Tidak ada kendaraan dinas yang termasuk kendaraan pribadi tamu."
+     },
+     {
+      "key": "C",
+      "text": "Semua kendaraan pribadi tamu adalah kendaraan dinas."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kendaraan dinas pasti termasuk kendaraan yang diasuransikan, dan tidak ada kendaraan yang diasuransikan yang termasuk kendaraan pribadi tamu. Jadi tidak ada kendaraan dinas yang termasuk kendaraan pribadi tamu.",
+    "kind": "logika"
+   },
+   {
+    "no": 1121,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 5678 AB adalah salah satu kendaraan dinas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Mobil B 5678 AB bukan kendaraan yang diasuransikan."
+     },
+     {
+      "key": "C",
+      "text": "Semua kendaraan yang diasuransikan adalah Mobil B 5678 AB."
+     },
+     {
+      "key": "D",
+      "text": "Mobil B 5678 AB adalah kendaraan yang diasuransikan."
+     }
+    ],
+    "answer": "D",
+    "explain": "Mobil B 5678 AB termasuk kendaraan dinas, dan semua kendaraan dinas adalah kendaraan yang diasuransikan. Jadi Mobil B 5678 AB pasti kendaraan yang diasuransikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1122,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 1234 XY bukan kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mobil B 1234 XY bukan kendaraan dinas."
+     },
+     {
+      "key": "B",
+      "text": "Mobil B 1234 XY adalah kendaraan dinas."
+     },
+     {
+      "key": "C",
+      "text": "Mobil B 1234 XY adalah kendaraan pribadi tamu."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap kendaraan dinas pasti kendaraan yang diasuransikan. Karena Mobil B 1234 XY bukan kendaraan yang diasuransikan, Mobil B 1234 XY pasti bukan kendaraan dinas. Apakah Mobil B 1234 XY termasuk kendaraan pribadi tamu tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1123,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 5678 AB adalah kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mobil B 5678 AB adalah kendaraan dinas."
+     },
+     {
+      "key": "B",
+      "text": "Mobil B 5678 AB bukan kendaraan dinas."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Mobil B 5678 AB adalah kendaraan pribadi tamu."
+     }
+    ],
+    "answer": "C",
+    "explain": "Semua kendaraan dinas adalah kendaraan yang diasuransikan, tetapi tidak semua kendaraan yang diasuransikan pasti kendaraan dinas. Jadi status Mobil B 5678 AB sebagai kendaraan dinas tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1124,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Semua kendaraan yang diasuransikan wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua yang wajib hadir pada apel pagi adalah kendaraan dinas."
+     },
+     {
+      "key": "B",
+      "text": "Semua kendaraan dinas wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian kendaraan dinas tidak wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "B",
+    "explain": "Kendaraan dinas termasuk kendaraan yang diasuransikan, dan semua kendaraan yang diasuransikan wajib hadir. Jadi semua kendaraan dinas juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1125,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Tidak ada siswa kelas 12 yang termasuk alumni.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua alumni adalah peserta lomba."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian peserta lomba termasuk alumni."
+     },
+     {
+      "key": "D",
+      "text": "Tidak ada peserta lomba yang termasuk alumni."
+     }
+    ],
+    "answer": "D",
+    "explain": "Peserta lomba pasti termasuk siswa kelas 12, dan tidak ada siswa kelas 12 yang termasuk alumni. Jadi tidak ada peserta lomba yang termasuk alumni.",
+    "kind": "logika"
+   },
+   {
+    "no": 1126,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Andi adalah salah satu peserta lomba.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Andi bukan siswa kelas 12."
+     },
+     {
+      "key": "C",
+      "text": "Semua siswa kelas 12 adalah Andi."
+     },
+     {
+      "key": "D",
+      "text": "Andi adalah siswa kelas 12."
+     }
+    ],
+    "answer": "D",
+    "explain": "Andi termasuk peserta lomba, dan semua peserta lomba adalah siswa kelas 12. Jadi Andi pasti siswa kelas 12.",
+    "kind": "logika"
+   },
+   {
+    "no": 1127,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Maya bukan siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya adalah peserta lomba."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Maya bukan peserta lomba."
+     },
+     {
+      "key": "D",
+      "text": "Maya adalah alumni."
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap peserta lomba pasti siswa kelas 12. Karena Maya bukan siswa kelas 12, Maya pasti bukan peserta lomba. Apakah Maya termasuk alumni tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1128,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Fajar adalah siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar bukan peserta lomba."
+     },
+     {
+      "key": "B",
+      "text": "Fajar adalah peserta lomba."
+     },
+     {
+      "key": "C",
+      "text": "Fajar adalah alumni."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua peserta lomba adalah siswa kelas 12, tetapi tidak semua siswa kelas 12 pasti peserta lomba. Jadi status Fajar sebagai peserta lomba tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1129,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Semua siswa kelas 12 wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua peserta lomba wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah peserta lomba."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian peserta lomba tidak wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "A",
+    "explain": "Peserta lomba termasuk siswa kelas 12, dan semua siswa kelas 12 wajib hadir. Jadi semua peserta lomba juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1130,
+    "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata hari ini hujan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rapat diadakan secara daring."
+     },
+     {
+      "key": "B",
+      "text": "Rapat tidak diadakan secara daring."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Hari ini tidak hujan."
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya (hari ini hujan) terpenuhi, maka akibatnya pasti terjadi: rapat diadakan secara daring (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1131,
+    "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata rapat tidak diadakan secara daring.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hari ini hujan."
+     },
+     {
+      "key": "B",
+      "text": "Rapat diadakan secara daring."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Hari ini tidak hujan."
+     }
+    ],
+    "answer": "D",
+    "explain": "Akibatnya tidak terjadi (rapat tidak diadakan secara daring), maka syaratnya pasti tidak terjadi: hari ini tidak hujan (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1132,
+    "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Jika rapat diadakan secara daring, maka karyawan bekerja dari rumah.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika karyawan bekerja dari rumah, maka hari ini hujan."
+     },
+     {
+      "key": "B",
+      "text": "Jika rapat diadakan secara daring, maka hari ini hujan."
+     },
+     {
+      "key": "C",
+      "text": "Jika hari ini tidak hujan, maka karyawan tidak bekerja dari rumah."
+     },
+     {
+      "key": "D",
+      "text": "Jika hari ini hujan, maka karyawan bekerja dari rumah."
+     }
+    ],
+    "answer": "D",
+    "explain": "Rantai jika-maka: hari ini hujan → rapat diadakan secara daring → karyawan bekerja dari rumah. Jadi jika hari ini hujan, maka karyawan bekerja dari rumah (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1133,
+    "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata hari ini tidak hujan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rapat tidak diadakan secara daring."
+     },
+     {
+      "key": "B",
+      "text": "Rapat diadakan secara daring."
+     },
+     {
+      "key": "C",
+      "text": "Hari ini hujan."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila hari ini tidak hujan, rapat diadakan secara daring bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1134,
+    "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata rapat diadakan secara daring.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hari ini hujan."
+     },
+     {
+      "key": "B",
+      "text": "Karyawan tidak bekerja dari rumah."
+     },
+     {
+      "key": "C",
+      "text": "Hari ini tidak hujan."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Rapat diadakan secara daring bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa hari ini hujan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1135,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata target penjualan tercapai.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Karyawan tidak mendapat bonus."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Karyawan mendapat bonus."
+     },
+     {
+      "key": "D",
+      "text": "Target penjualan tidak tercapai."
+     }
+    ],
+    "answer": "C",
+    "explain": "Syaratnya (target penjualan tercapai) terpenuhi, maka akibatnya pasti terjadi: karyawan mendapat bonus (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1136,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata karyawan tidak mendapat bonus.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Target penjualan tidak tercapai."
+     },
+     {
+      "key": "C",
+      "text": "Target penjualan tercapai."
+     },
+     {
+      "key": "D",
+      "text": "Karyawan mendapat bonus."
+     }
+    ],
+    "answer": "B",
+    "explain": "Akibatnya tidak terjadi (karyawan tidak mendapat bonus), maka syaratnya pasti tidak terjadi: target penjualan tidak tercapai (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1137,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Jika karyawan mendapat bonus, maka semangat kerja meningkat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika semangat kerja meningkat, maka target penjualan tercapai."
+     },
+     {
+      "key": "B",
+      "text": "Jika target penjualan tercapai, maka semangat kerja meningkat."
+     },
+     {
+      "key": "C",
+      "text": "Jika karyawan mendapat bonus, maka target penjualan tercapai."
+     },
+     {
+      "key": "D",
+      "text": "Jika target penjualan tidak tercapai, maka semangat kerja tidak meningkat."
+     }
+    ],
+    "answer": "B",
+    "explain": "Rantai jika-maka: target penjualan tercapai → karyawan mendapat bonus → semangat kerja meningkat. Jadi jika target penjualan tercapai, maka semangat kerja meningkat (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1138,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata target penjualan tidak tercapai.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Karyawan tidak mendapat bonus."
+     },
+     {
+      "key": "B",
+      "text": "Target penjualan tercapai."
+     },
+     {
+      "key": "C",
+      "text": "Karyawan mendapat bonus."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila target penjualan tidak tercapai, karyawan mendapat bonus bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1139,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata karyawan mendapat bonus.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Target penjualan tercapai."
+     },
+     {
+      "key": "C",
+      "text": "Semangat kerja tidak meningkat."
+     },
+     {
+      "key": "D",
+      "text": "Target penjualan tidak tercapai."
+     }
+    ],
+    "answer": "A",
+    "explain": "Karyawan mendapat bonus bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa target penjualan tercapai.",
+    "kind": "logika"
+   },
+   {
+    "no": 1140,
+    "text": "Jika listrik padam, maka generator dinyalakan. Ternyata listrik padam.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Generator dinyalakan."
+     },
+     {
+      "key": "B",
+      "text": "Listrik tidak padam."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Generator tidak dinyalakan."
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya (listrik padam) terpenuhi, maka akibatnya pasti terjadi: generator dinyalakan (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1141,
+    "text": "Jika listrik padam, maka generator dinyalakan. Ternyata generator tidak dinyalakan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Listrik tidak padam."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Generator dinyalakan."
+     },
+     {
+      "key": "D",
+      "text": "Listrik padam."
+     }
+    ],
+    "answer": "A",
+    "explain": "Akibatnya tidak terjadi (generator tidak dinyalakan), maka syaratnya pasti tidak terjadi: listrik tidak padam (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1142,
+    "text": "Jika listrik padam, maka generator dinyalakan. Jika generator dinyalakan, maka produksi tetap berjalan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika produksi tetap berjalan, maka listrik padam."
+     },
+     {
+      "key": "B",
+      "text": "Jika listrik padam, maka produksi tetap berjalan."
+     },
+     {
+      "key": "C",
+      "text": "Jika generator dinyalakan, maka listrik padam."
+     },
+     {
+      "key": "D",
+      "text": "Jika listrik tidak padam, maka produksi terhenti."
+     }
+    ],
+    "answer": "B",
+    "explain": "Rantai jika-maka: listrik padam → generator dinyalakan → produksi tetap berjalan. Jadi jika listrik padam, maka produksi tetap berjalan (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1143,
+    "text": "Jika listrik padam, maka generator dinyalakan. Ternyata listrik tidak padam.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Generator tidak dinyalakan."
+     },
+     {
+      "key": "B",
+      "text": "Generator dinyalakan."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Listrik padam."
+     }
+    ],
+    "answer": "C",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila listrik tidak padam, generator dinyalakan bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1144,
+    "text": "Jika listrik padam, maka generator dinyalakan. Ternyata generator dinyalakan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Listrik padam."
+     },
+     {
+      "key": "C",
+      "text": "Produksi terhenti."
+     },
+     {
+      "key": "D",
+      "text": "Listrik tidak padam."
+     }
+    ],
+    "answer": "A",
+    "explain": "Generator dinyalakan bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa listrik padam.",
+    "kind": "logika"
+   },
+   {
+    "no": 1145,
+    "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi belajar dengan tekun.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Andi tidak lulus ujian."
+     },
+     {
+      "key": "C",
+      "text": "Andi lulus ujian."
+     },
+     {
+      "key": "D",
+      "text": "Andi tidak belajar dengan tekun."
+     }
+    ],
+    "answer": "C",
+    "explain": "Syaratnya (Andi belajar dengan tekun) terpenuhi, maka akibatnya pasti terjadi: Andi lulus ujian (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1146,
+    "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi tidak lulus ujian.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi lulus ujian."
+     },
+     {
+      "key": "B",
+      "text": "Andi belajar dengan tekun."
+     },
+     {
+      "key": "C",
+      "text": "Andi tidak belajar dengan tekun."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (Andi tidak lulus ujian), maka syaratnya pasti tidak terjadi: Andi tidak belajar dengan tekun (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1147,
+    "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Jika Andi lulus ujian, maka Andi diterima bekerja.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika Andi tidak belajar dengan tekun, maka Andi tidak diterima bekerja."
+     },
+     {
+      "key": "B",
+      "text": "Jika Andi belajar dengan tekun, maka Andi diterima bekerja."
+     },
+     {
+      "key": "C",
+      "text": "Jika Andi lulus ujian, maka Andi belajar dengan tekun."
+     },
+     {
+      "key": "D",
+      "text": "Jika Andi diterima bekerja, maka Andi belajar dengan tekun."
+     }
+    ],
+    "answer": "B",
+    "explain": "Rantai jika-maka: Andi belajar dengan tekun → Andi lulus ujian → Andi diterima bekerja. Jadi jika Andi belajar dengan tekun, maka Andi diterima bekerja (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1148,
+    "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi tidak belajar dengan tekun.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi tidak lulus ujian."
+     },
+     {
+      "key": "B",
+      "text": "Andi lulus ujian."
+     },
+     {
+      "key": "C",
+      "text": "Andi belajar dengan tekun."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila Andi tidak belajar dengan tekun, Andi lulus ujian bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1149,
+    "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi lulus ujian.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi tidak diterima bekerja."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Andi belajar dengan tekun."
+     },
+     {
+      "key": "D",
+      "text": "Andi tidak belajar dengan tekun."
+     }
+    ],
+    "answer": "B",
+    "explain": "Andi lulus ujian bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa Andi belajar dengan tekun.",
+    "kind": "logika"
+   },
+   {
+    "no": 1150,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata jalan tol macet.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bus terlambat tiba."
+     },
+     {
+      "key": "B",
+      "text": "Jalan tol tidak macet."
+     },
+     {
+      "key": "C",
+      "text": "Bus tidak terlambat tiba."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya (jalan tol macet) terpenuhi, maka akibatnya pasti terjadi: bus terlambat tiba (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1151,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata bus tidak terlambat tiba.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jalan tol tidak macet."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Jalan tol macet."
+     },
+     {
+      "key": "D",
+      "text": "Bus terlambat tiba."
+     }
+    ],
+    "answer": "A",
+    "explain": "Akibatnya tidak terjadi (bus tidak terlambat tiba), maka syaratnya pasti tidak terjadi: jalan tol tidak macet (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1152,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Jika bus terlambat tiba, maka acara dimulai terlambat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika bus terlambat tiba, maka jalan tol macet."
+     },
+     {
+      "key": "B",
+      "text": "Jika acara dimulai terlambat, maka jalan tol macet."
+     },
+     {
+      "key": "C",
+      "text": "Jika jalan tol macet, maka acara dimulai terlambat."
+     },
+     {
+      "key": "D",
+      "text": "Jika jalan tol tidak macet, maka acara tidak dimulai terlambat."
+     }
+    ],
+    "answer": "C",
+    "explain": "Rantai jika-maka: jalan tol macet → bus terlambat tiba → acara dimulai terlambat. Jadi jika jalan tol macet, maka acara dimulai terlambat (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1153,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata jalan tol tidak macet.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jalan tol macet."
+     },
+     {
+      "key": "B",
+      "text": "Bus terlambat tiba."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Bus tidak terlambat tiba."
+     }
+    ],
+    "answer": "C",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila jalan tol tidak macet, bus terlambat tiba bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1154,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata bus terlambat tiba.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Jalan tol macet."
+     },
+     {
+      "key": "C",
+      "text": "Jalan tol tidak macet."
+     },
+     {
+      "key": "D",
+      "text": "Acara tidak dimulai terlambat."
+     }
+    ],
+    "answer": "A",
+    "explain": "Bus terlambat tiba bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa jalan tol macet.",
+    "kind": "logika"
+   },
+   {
+    "no": 1155,
+    "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata harga bahan baku naik.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Harga bahan baku tidak naik."
+     },
+     {
+      "key": "B",
+      "text": "Biaya produksi naik."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Biaya produksi tidak naik."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya (harga bahan baku naik) terpenuhi, maka akibatnya pasti terjadi: biaya produksi naik (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1156,
+    "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata biaya produksi tidak naik.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Harga bahan baku naik."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Harga bahan baku tidak naik."
+     },
+     {
+      "key": "D",
+      "text": "Biaya produksi naik."
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (biaya produksi tidak naik), maka syaratnya pasti tidak terjadi: harga bahan baku tidak naik (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1157,
+    "text": "Jika harga bahan baku naik, maka biaya produksi naik. Jika biaya produksi naik, maka harga jual dinaikkan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika harga jual dinaikkan, maka harga bahan baku naik."
+     },
+     {
+      "key": "B",
+      "text": "Jika biaya produksi naik, maka harga bahan baku naik."
+     },
+     {
+      "key": "C",
+      "text": "Jika harga bahan baku naik, maka harga jual dinaikkan."
+     },
+     {
+      "key": "D",
+      "text": "Jika harga bahan baku tidak naik, maka harga jual tidak dinaikkan."
+     }
+    ],
+    "answer": "C",
+    "explain": "Rantai jika-maka: harga bahan baku naik → biaya produksi naik → harga jual dinaikkan. Jadi jika harga bahan baku naik, maka harga jual dinaikkan (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1158,
+    "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata harga bahan baku tidak naik.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Biaya produksi naik."
+     },
+     {
+      "key": "B",
+      "text": "Harga bahan baku naik."
+     },
+     {
+      "key": "C",
+      "text": "Biaya produksi tidak naik."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila harga bahan baku tidak naik, biaya produksi naik bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1159,
+    "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata biaya produksi naik.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Harga jual tidak dinaikkan."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Harga bahan baku naik."
+     },
+     {
+      "key": "D",
+      "text": "Harga bahan baku tidak naik."
+     }
+    ],
+    "answer": "B",
+    "explain": "Biaya produksi naik bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa harga bahan baku naik.",
+    "kind": "logika"
+   },
+   {
+    "no": 1160,
+    "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata server diperbarui.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aplikasi tidak berhenti sementara."
+     },
+     {
+      "key": "B",
+      "text": "Server tidak diperbarui."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Aplikasi berhenti sementara."
+     }
+    ],
+    "answer": "D",
+    "explain": "Syaratnya (server diperbarui) terpenuhi, maka akibatnya pasti terjadi: aplikasi berhenti sementara (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1161,
+    "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata aplikasi tidak berhenti sementara.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Server diperbarui."
+     },
+     {
+      "key": "C",
+      "text": "Server tidak diperbarui."
+     },
+     {
+      "key": "D",
+      "text": "Aplikasi berhenti sementara."
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (aplikasi tidak berhenti sementara), maka syaratnya pasti tidak terjadi: server tidak diperbarui (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1162,
+    "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Jika aplikasi berhenti sementara, maka pengguna menerima pemberitahuan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika server diperbarui, maka pengguna menerima pemberitahuan."
+     },
+     {
+      "key": "B",
+      "text": "Jika pengguna menerima pemberitahuan, maka server diperbarui."
+     },
+     {
+      "key": "C",
+      "text": "Jika aplikasi berhenti sementara, maka server diperbarui."
+     },
+     {
+      "key": "D",
+      "text": "Jika server tidak diperbarui, maka pengguna tidak menerima pemberitahuan."
+     }
+    ],
+    "answer": "A",
+    "explain": "Rantai jika-maka: server diperbarui → aplikasi berhenti sementara → pengguna menerima pemberitahuan. Jadi jika server diperbarui, maka pengguna menerima pemberitahuan (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1163,
+    "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata server tidak diperbarui.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Aplikasi berhenti sementara."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Server diperbarui."
+     },
+     {
+      "key": "D",
+      "text": "Aplikasi tidak berhenti sementara."
+     }
+    ],
+    "answer": "B",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila server tidak diperbarui, aplikasi berhenti sementara bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1164,
+    "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata aplikasi berhenti sementara.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Server tidak diperbarui."
+     },
+     {
+      "key": "B",
+      "text": "Pengguna tidak menerima pemberitahuan."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Server diperbarui."
+     }
+    ],
+    "answer": "C",
+    "explain": "Aplikasi berhenti sementara bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa server diperbarui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1165,
+    "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata Sari berolahraga rutin.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Tubuh Sari tidak bugar."
+     },
+     {
+      "key": "C",
+      "text": "Tubuh Sari bugar."
+     },
+     {
+      "key": "D",
+      "text": "Sari tidak berolahraga rutin."
+     }
+    ],
+    "answer": "C",
+    "explain": "Syaratnya (Sari berolahraga rutin) terpenuhi, maka akibatnya pasti terjadi: tubuh Sari bugar (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1166,
+    "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata tubuh Sari tidak bugar.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari berolahraga rutin."
+     },
+     {
+      "key": "B",
+      "text": "Tubuh Sari bugar."
+     },
+     {
+      "key": "C",
+      "text": "Sari tidak berolahraga rutin."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (tubuh Sari tidak bugar), maka syaratnya pasti tidak terjadi: Sari tidak berolahraga rutin (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1167,
+    "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Jika tubuh Sari bugar, maka Sari jarang sakit.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika Sari jarang sakit, maka Sari berolahraga rutin."
+     },
+     {
+      "key": "B",
+      "text": "Jika tubuh Sari bugar, maka Sari berolahraga rutin."
+     },
+     {
+      "key": "C",
+      "text": "Jika Sari berolahraga rutin, maka Sari jarang sakit."
+     },
+     {
+      "key": "D",
+      "text": "Jika Sari tidak berolahraga rutin, maka Sari tidak jarang sakit."
+     }
+    ],
+    "answer": "C",
+    "explain": "Rantai jika-maka: Sari berolahraga rutin → tubuh Sari bugar → Sari jarang sakit. Jadi jika Sari berolahraga rutin, maka Sari jarang sakit (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1168,
+    "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata Sari tidak berolahraga rutin.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tubuh Sari bugar."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sari berolahraga rutin."
+     },
+     {
+      "key": "D",
+      "text": "Tubuh Sari tidak bugar."
+     }
+    ],
+    "answer": "B",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila Sari tidak berolahraga rutin, tubuh Sari bugar bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1169,
+    "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata tubuh Sari bugar.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari berolahraga rutin."
+     },
+     {
+      "key": "B",
+      "text": "Sari tidak berolahraga rutin."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sari tidak jarang sakit."
+     }
+    ],
+    "answer": "C",
+    "explain": "Tubuh Sari bugar bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa Sari berolahraga rutin.",
+    "kind": "logika"
+   },
+   {
+    "no": 1170,
+    "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata stok barang habis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pesanan ditunda."
+     },
+     {
+      "key": "B",
+      "text": "Stok barang tidak habis."
+     },
+     {
+      "key": "C",
+      "text": "Pesanan tidak ditunda."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya (stok barang habis) terpenuhi, maka akibatnya pasti terjadi: pesanan ditunda (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1171,
+    "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata pesanan tidak ditunda.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Pesanan ditunda."
+     },
+     {
+      "key": "C",
+      "text": "Stok barang tidak habis."
+     },
+     {
+      "key": "D",
+      "text": "Stok barang habis."
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (pesanan tidak ditunda), maka syaratnya pasti tidak terjadi: stok barang tidak habis (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1172,
+    "text": "Jika stok barang habis, maka pesanan ditunda. Jika pesanan ditunda, maka pelanggan diberi kompensasi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika stok barang tidak habis, maka pelanggan tidak diberi kompensasi."
+     },
+     {
+      "key": "B",
+      "text": "Jika pesanan ditunda, maka stok barang habis."
+     },
+     {
+      "key": "C",
+      "text": "Jika pelanggan diberi kompensasi, maka stok barang habis."
+     },
+     {
+      "key": "D",
+      "text": "Jika stok barang habis, maka pelanggan diberi kompensasi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Rantai jika-maka: stok barang habis → pesanan ditunda → pelanggan diberi kompensasi. Jadi jika stok barang habis, maka pelanggan diberi kompensasi (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1173,
+    "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata stok barang tidak habis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Pesanan tidak ditunda."
+     },
+     {
+      "key": "C",
+      "text": "Stok barang habis."
+     },
+     {
+      "key": "D",
+      "text": "Pesanan ditunda."
+     }
+    ],
+    "answer": "A",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila stok barang tidak habis, pesanan ditunda bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1174,
+    "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata pesanan ditunda.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pelanggan tidak diberi kompensasi."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Stok barang tidak habis."
+     },
+     {
+      "key": "D",
+      "text": "Stok barang habis."
+     }
+    ],
+    "answer": "B",
+    "explain": "Pesanan ditunda bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa stok barang habis.",
+    "kind": "logika"
+   },
+   {
+    "no": 1175,
+    "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata cuaca cerah.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Upacara tidak diadakan di lapangan."
+     },
+     {
+      "key": "B",
+      "text": "Upacara diadakan di lapangan."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Cuaca tidak cerah."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya (cuaca cerah) terpenuhi, maka akibatnya pasti terjadi: upacara diadakan di lapangan (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1176,
+    "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata upacara tidak diadakan di lapangan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cuaca cerah."
+     },
+     {
+      "key": "B",
+      "text": "Upacara diadakan di lapangan."
+     },
+     {
+      "key": "C",
+      "text": "Cuaca tidak cerah."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Akibatnya tidak terjadi (upacara tidak diadakan di lapangan), maka syaratnya pasti tidak terjadi: cuaca tidak cerah (modus tollens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1177,
+    "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Jika upacara diadakan di lapangan, maka peserta memakai topi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Jika cuaca tidak cerah, maka peserta tidak memakai topi."
+     },
+     {
+      "key": "B",
+      "text": "Jika peserta memakai topi, maka cuaca cerah."
+     },
+     {
+      "key": "C",
+      "text": "Jika upacara diadakan di lapangan, maka cuaca cerah."
+     },
+     {
+      "key": "D",
+      "text": "Jika cuaca cerah, maka peserta memakai topi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Rantai jika-maka: cuaca cerah → upacara diadakan di lapangan → peserta memakai topi. Jadi jika cuaca cerah, maka peserta memakai topi (silogisme hipotetis).",
+    "kind": "logika"
+   },
+   {
+    "no": 1178,
+    "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata cuaca tidak cerah.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Cuaca cerah."
+     },
+     {
+      "key": "B",
+      "text": "Upacara tidak diadakan di lapangan."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Upacara diadakan di lapangan."
+     }
+    ],
+    "answer": "C",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila cuaca tidak cerah, upacara diadakan di lapangan bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1179,
+    "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata upacara diadakan di lapangan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Peserta tidak memakai topi."
+     },
+     {
+      "key": "B",
+      "text": "Cuaca cerah."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Cuaca tidak cerah."
+     }
+    ],
+    "answer": "C",
+    "explain": "Upacara diadakan di lapangan bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa cuaca cerah.",
+    "kind": "logika"
+   }
+  ]
  }
 ];

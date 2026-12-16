@@ -15,6 +15,7 @@ from pathlib import Path
 
 from pecahan import build_pecahan
 from selisih import build_selisih_angka, build_selisih_huruf
+from verbal import build_verbal
 
 ROOT = Path(__file__).resolve().parent.parent / "website"
 IMG = ROOT / "img" / "p3"
@@ -173,7 +174,8 @@ def main():
     bank = [build_rotasi(1, rng),
             build_pecahan(2, random.Random(7), n=200, draw=20),
             build_selisih_angka(3, random.Random(11), n=210, draw=30),
-            build_selisih_huruf(4, random.Random(13), n=210, draw=30)]
+            build_selisih_huruf(4, random.Random(13), n=210, draw=30),
+            build_verbal(5, random.Random(17), draw=30)]
 
     # Nomor soal harus unik di seluruh paket (jawaban disimpan per nomor soal).
     k = 0
