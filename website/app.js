@@ -5,7 +5,7 @@
     { id: 1, name: "Paket 1", desc: "Soal dari PDF latihan", bank: window.BANK },
     { id: 2, name: "Paket 2", desc: "Soal baru, tingkat setara", bank: window.BANK2 },
     { id: 3, name: "Paket 3", desc: "7 subtes, soal acak dari bank soal", bank: window.BANK3,
-      intro: "Latihan psikotes dengan soal acak dari bank soal: rotasi huruf, hitung pecahan, selisih angka dan huruf, penalaran verbal, deret angka, dan bangun ruang. Kerjakan secepat dan seteliti mungkin, seperti tes aslinya." },
+      intro: "Latihan psikotes dengan soal acak dari bank soal: rotasi huruf, hitung pecahan, selisih angka dan huruf, penalaran verbal, deret angka dan huruf, dan bangun ruang. Kerjakan secepat dan seteliti mungkin, seperti tes aslinya." },
   ].filter(p => p.bank);
   const PACK_KEY = "psikotes_pack_v1";
   let PACK = PACKS[0];

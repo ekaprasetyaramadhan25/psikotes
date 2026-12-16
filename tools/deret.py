@@ -105,7 +105,83 @@ POLA = [(p_aritmetika, 3), (p_geometri, 2), (p_bertingkat, 3), (p_selang_seling,
         (p_tambah_kurang, 2), (p_kuadrat, 2), (p_kubik, 1), (p_fibonacci, 2), (p_selisih_kali, 2), (p_kali_naik, 1)]
 
 
-def build_deret(no, rng, n=220, draw=20):
+# ---------------- deret huruf ----------------
+ABJAD = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
+
+def h_lompat(rng):
+    d = rng.choice([2, 3, 4, 5, -2, -3, -4])
+    n = 6
+    start = rng.randint(0, 25 - d * (n - 1)) if d > 0 else rng.randint(-d * (n - 1), 25)
+    idx = [start + i * d for i in range(n)]
+    return idx, f"Setiap huruf {'maju' if d > 0 else 'mundur'} {abs(d)} langkah ({'lewati ' + str(abs(d) - 1) + ' huruf' if abs(d) > 1 else ''})."
+
+
+def h_bertingkat(rng):
+    d0, dd = rng.choice([1, 2]), 1
+    sign = rng.choice([1, -1])
+    n = 6
+    steps = [d0 + i * dd for i in range(n - 1)]
+    total = sum(steps)
+    if total > 25:
+        return None
+    start = rng.randint(0, 25 - total) if sign > 0 else rng.randint(total, 25)
+    idx = [start]
+    for st in steps:
+        idx.append(idx[-1] + sign * st)
+    return idx, f"Langkahnya bertambah satu: {', '.join(('+' if sign > 0 else '−') + str(x) for x in steps)}."
+
+
+def h_maju_mundur(rng):
+    a, b = rng.choice([3, 4, 5]), rng.choice([1, 2])
+    n = 8
+    idx = [rng.randint(0, 6)]
+    for i in range(n - 1):
+        idx.append(idx[-1] + (a if i % 2 == 0 else -b))
+    if max(idx) > 25:
+        return None
+    return idx, f"Bergantian maju {a} langkah lalu mundur {b} langkah."
+
+
+def h_selang_seling(rng):
+    d1, d2 = rng.choice([1, 2, 3]), rng.choice([-1, -2, 1, 2])
+    a, b = rng.randint(0, 8), rng.randint(14, 25) if d2 < 0 else rng.randint(4, 12)
+    n = 8
+    idx = [a + (i // 2) * d1 if i % 2 == 0 else b + (i // 2) * d2 for i in range(n)]
+    if min(idx) < 0 or max(idx) > 25:
+        return None
+    return idx, (f"Dua deret berselang-seling: huruf ke-1, 3, 5, … {'maju' if d1 > 0 else 'mundur'} {abs(d1)}; "
+                 f"huruf ke-2, 4, 6, … {'maju' if d2 > 0 else 'mundur'} {abs(d2)}.")
+
+
+POLA_HURUF = [h_lompat, h_lompat, h_bertingkat, h_maju_mundur, h_selang_seling]
+
+
+def soal_huruf(rng, n, seen):
+    out = []
+    while len(out) < n:
+        r = rng.choice(POLA_HURUF)(rng)
+        if not r:
+            continue
+        idx, why = r
+        if min(idx) < 0 or max(idx) > 25:
+            continue
+        text = ", ".join(ABJAD[i] for i in idx[:-1]) + ", …"
+        if text in seen:
+            continue
+        seen.add(text)
+        ans = idx[-1]
+        near = [ans + d for d in (-2, -1, 1, 2, 3) if 0 <= ans + d <= 25]
+        jauh = [ans + d for d in (-4, -3, 4) if 0 <= ans + d <= 25]
+        rng.shuffle(near)
+        wrong = [ABJAD[i] for i in (near + jauh)[:3]]
+        assert len(wrong) == 3
+        out.append((text, ABJAD[ans], wrong,
+                    why.replace(" ()", "") + f" Jadi huruf berikutnya adalah {ABJAD[ans]}."))
+    return out
+
+
+def build_deret(no, rng, n=160, draw=20, n_huruf=80):
     makers = [f for f, w in POLA for _ in range(w)]
     keys = (list("ABCD") * (n // 4 + 1))[:n]
     rng.shuffle(keys)
@@ -144,21 +220,32 @@ def build_deret(no, rng, n=220, draw=20):
         opts.insert("ABCD".index(key), ans)
         qs.append({
             "no": i + 1,
+            "kind": "angka",
             "text": text,
             "big": True,
             "options": [{"key": k, "text": str(v)} for k, v in zip("ABCD", opts)],
             "answer": key,
             "explain": f"{why} Jadi {tanya} adalah {ans}.",
         })
+    hk = (list("ABCD") * (n_huruf // 4 + 1))[:n_huruf]
+    rng.shuffle(hk)
+    for (text, ans, wrong, expl), key in zip(soal_huruf(rng, n_huruf, set()), hk):
+        opts = wrong[:]
+        rng.shuffle(opts)
+        opts.insert("ABCD".index(key), ans)
+        qs.append({"no": len(qs) + 1, "kind": "huruf", "text": text, "big": True,
+                   "options": [{"key": k, "text": v} for k, v in zip("ABCD", opts)], "answer": key, "explain": expl})
     return {
         "no": no,
-        "title": "Deret Angka",
-        "subtitle": "Tes Penalaran Numerik (Number Series)",
+        "title": "Deret Angka & Huruf",
+        "subtitle": "Penalaran Numerik-Logika",
         "minutes": 8,
         "draw": draw,
-        "instruction": ("Temukan pola pada deret angka, lalu tentukan angka yang menggantikan tanda titik-titik (…). "
+        "mix": {"angka": 14, "huruf": 6},
+        "instruction": ("Temukan pola pada deret angka atau huruf, lalu tentukan angka yang menggantikan tanda titik-titik (…). "
                         "Titik-titik bisa berada di akhir deret (angka berikutnya) atau di tengah (angka yang hilang). "
                         "Pola bisa berupa penjumlahan, perkalian, selisih yang bertingkat, bilangan kuadrat, "
-                        "atau dua deret yang berselang-seling."),
+                        "atau dua deret yang berselang-seling. Untuk deret huruf, hitung langkah maju/mundur pada abjad "
+                        "(A=1, B=2, …, Z=26)."),
         "questions": qs,
     }

@@ -13,9 +13,9 @@ Tujuh subtes. Setiap kali tes dimulai, soalnya diambil acak dari bank soal dan u
 | 2. Hitung Pecahan | 200 | 20 | 5 menit |
 | 3. Selisih Angka | 210 | 30 | 4 menit |
 | 4. Selisih Huruf | 210 | 30 | 4 menit |
-| 5. Penalaran Verbal | 319 | 30 (8 sinonim, 8 antonim, 7 analogi, 7 kesimpulan) | 10 menit |
-| 6. Deret Angka | 220 | 20 | 8 menit |
-| 7. Bangun Ruang | 220 (100 hitung kubus, 60 lengkapi balok, 60 jaring-jaring) | 20 (8 / 6 / 6) | 10 menit |
+| 5. Penalaran Verbal | 411 | 30 (8 sinonim, 8 antonim, 7 analogi, 7 kesimpulan) | 10 menit |
+| 6. Deret Angka & Huruf | 300 (220 angka, 80 huruf) | 20 (14 angka, 6 huruf) | 8 menit |
+| 7. Bangun Ruang | 290 | 20 (6 kubus dari jaring, 4 hitung kubus, 2 lengkapi balok, 2 jaring sah, 2 dadu, 2 kubus dicat, 2 luas/volume) | 10 menit |
 
 Fitur: tryout lengkap atau latihan per subtes, timer per subtes, tanda ragu-ragu, navigasi nomor soal,
 pintasan keyboard (A–D, ← →), hasil per subtes, pembahasan, dan riwayat skor.

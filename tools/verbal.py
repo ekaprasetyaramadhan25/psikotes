@@ -224,6 +224,75 @@ def kesimpulan_soal(rng):
         out.append((f"Jika {p}, maka {q}. Ternyata {q}.",
                     TIDAK_PASTI, [f"{cap(p)}.", f"{cap(np)}.", f"{cap(nr)}."],
                     f"{cap(q)} bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa {p}."))
+    for a, b, c, *benda in KATEGORI:
+        x = "yang tercatat di daftar hari ini"
+        out.append((f"Semua {a} adalah {b}. Sebagian {x} adalah {a}.",
+                    f"Sebagian {x} adalah {b}.",
+                    [f"Semua {x} adalah {b}.", f"Sebagian {x} bukan {b}.", TIDAK_PASTI],
+                    f"Ada sebagian {x} yang termasuk {a}, dan semua {a} adalah {b}. "
+                    f"Jadi sebagian {x} pasti {b}. Sisanya tidak diketahui."))
+    for subjek, p, q in ATAU:
+        n = rng.choice(NAMA)
+        out.append((f"Setiap {subjek} wajib memiliki {p} atau {q}. {n} adalah {subjek} yang tidak memiliki {p}.",
+                    f"{n} memiliki {q}.",
+                    [f"{n} tidak memiliki {q}.", f"{n} bukan {subjek}.", TIDAK_PASTI],
+                    f"Syaratnya salah satu dari dua. Karena {n} tidak memiliki {p}, {n} pasti memiliki {q}."))
+    out += soal_urutan(rng, 60)
+    return out
+
+
+ATAU = [
+    ("teknisi lapangan", "sertifikat K3", "surat izin kerja khusus"),
+    ("tamu gedung", "kartu akses", "surat undangan"),
+    ("pelamar posisi analis", "ijazah statistika", "sertifikat analisis data"),
+    ("pengemudi operasional", "SIM B1", "SIM B2"),
+    ("peserta pelatihan", "laptop pribadi", "laptop pinjaman kantor"),
+    ("anggota tim audit", "sertifikat auditor", "pengalaman audit tiga tahun"),
+    ("petugas gudang", "rompi reflektor", "seragam lapangan"),
+    ("karyawan yang dinas luar kota", "surat tugas", "izin atasan langsung"),
+    ("operator mesin cetak", "sertifikat operator", "surat rekomendasi supervisor"),
+    ("pegawai baru", "NPWP", "surat keterangan pengurusan NPWP"),
+    ("pembicara seminar", "materi presentasi", "makalah tertulis"),
+    ("petugas keamanan", "radio panggil", "telepon dinas"),
+]
+
+URUTAN = [  # (lebih, kurang, tanya tertinggi, tanya terendah, tanya kedua)
+    ("nilainya lebih tinggi daripada", "nilainya lebih rendah daripada",
+     "Siapa yang nilainya paling tinggi?", "Siapa yang nilainya paling rendah?", "Siapa yang nilainya tertinggi kedua?"),
+    ("datang lebih awal daripada", "datang lebih lambat daripada",
+     "Siapa yang datang paling awal?", "Siapa yang datang paling akhir?", "Siapa yang datang kedua?"),
+    ("lebih tinggi daripada", "lebih pendek daripada",
+     "Siapa yang paling tinggi?", "Siapa yang paling pendek?", "Siapa yang tertinggi kedua?"),
+    ("masa kerjanya lebih lama daripada", "masa kerjanya lebih singkat daripada",
+     "Siapa yang masa kerjanya paling lama?", "Siapa yang masa kerjanya paling singkat?",
+     "Siapa yang masa kerjanya terlama kedua?"),
+    ("menyelesaikan laporan lebih cepat daripada", "menyelesaikan laporan lebih lambat daripada",
+     "Siapa yang menyelesaikan laporan paling cepat?", "Siapa yang menyelesaikan laporan paling lambat?",
+     "Siapa yang menyelesaikan laporan tercepat kedua?"),
+]
+
+
+def soal_urutan(rng, n):
+    out, seen = [], set()
+    while len(out) < n:
+        lebih, kurang, q_top, q_bot, q_dua = rng.choice(URUTAN)
+        k = rng.choice([4, 4, 5])
+        orang = rng.sample(NAMA, k)              # orang[0] tertinggi ... orang[-1] terendah
+        klausa = []
+        for i in range(k - 1):
+            x, y = orang[i], orang[i + 1]
+            klausa.append(f"{x} {lebih} {y}." if rng.random() < 0.5 else f"{y} {kurang} {x}.")
+        rng.shuffle(klausa)
+        jenis = rng.choice(["top", "bot", "dua"])
+        tanya, ans = {"top": (q_top, orang[0]), "bot": (q_bot, orang[-1]), "dua": (q_dua, orang[1])}[jenis]
+        key = (tuple(orang), jenis)
+        if key in seen:
+            continue
+        seen.add(key)
+        lain = [o for o in orang if o != ans]
+        rng.shuffle(lain)
+        out.append((" ".join(klausa) + "\n" + tanya, ans, lain[:3],
+                    "Urutan dari yang paling atas: " + " > ".join(orang) + f". Jadi jawabannya {ans}."))
     return out
 
 
@@ -258,20 +327,24 @@ def build_verbal(no, rng, draw=30):
                       pilih_pengecoh(rng, w, ans, ANTONIM, GRUP_ANTONIM, trap=JEBAKAN_ANTONIM.get(w)),
                       f"Lawan kata {w} adalah {ans}."
                       + (f" Hati-hati: {JEBAKAN_ANTONIM[w]} justru persamaan katanya." if w in JEBAKAN_ANTONIM else "")))
+    # Analogi format PDF: "A : B = … : …", pilihan berupa pasangan kata.
     rel_names = list(ANALOGI)
     for rel in rel_names:
         pairs = ANALOGI[rel]
         combos = [(x, y) for x in pairs for y in pairs if x != y]
         rng.shuffle(combos)
-        for (a, b), (c, d) in combos[:7]:
-            lain = [p[1] for r in rel_names if r != rel for p in ANALOGI[r] if p[1] not in TERLARANG.get(rel, ())]
-            # satu pengecoh dari golongan kata yang sama dengan C (jebakan: salah jenis hubungan)
-            sejenis = [p[0] for p in pairs if p[0] not in (a, c)]
-            wrong = [y for y in rng.sample(lain, 6) if y not in (a, b, c, d)][:2] + [rng.choice(sejenis)]
-            items.append(("analogi", f"{a.upper()} : {b.upper()} = {c.upper()} : …", d, wrong,
-                          f"Hubungannya: {rel}. {cap(a)} → {b}, maka {c} → {d}."))
+        for (a, b), (c, d) in combos[:8]:
+            lain = [p for r in rel_names if r != rel for p in ANALOGI[r]
+                    if not set(p) & {a, b, c, d} and p[1] not in TERLARANG.get(rel, ())]
+            pasang = lambda x, y: f"{cap(x)} : {cap(y)}"
+            # pengecoh: dua pasangan dengan hubungan lain + pasangan yang benar tapi urutannya terbalik
+            wrong = [pasang(*p) for p in rng.sample(lain, 2)] + [pasang(d, c)]
+            items.append(("analogi", f"{a.upper()} : {b.upper()} = … : …", pasang(c, d), wrong,
+                          f"Hubungannya: {rel}. {cap(a)} → {b}, sama seperti {c} → {d}. "
+                          f"Perhatikan urutannya: {cap(d)} : {cap(c)} terbalik, jadi salah."))
     for prem, ans, wrong, expl in kesimpulan_soal(rng):
-        items.append(("logika", f"{prem}\n\nKesimpulan yang paling tepat adalah …", ans, wrong, expl))
+        text = prem.replace("\n", "\n\n") if "\n" in prem else f"{prem}\n\nKesimpulan yang paling tepat adalah …"
+        items.append(("logika", text, ans, wrong, expl))
 
     keys = (list("ABCD") * (len(items) // 4 + 1))[:len(items)]
     rng.shuffle(keys)

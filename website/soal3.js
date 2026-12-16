@@ -25794,7 +25794,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "mutlak"
+      "text": "sah"
      },
      {
       "key": "C",
@@ -25802,10 +25802,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sah"
+      "text": "mutlak"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Absolut berarti mutlak.",
     "kind": "sinonim",
     "big": true
@@ -25816,22 +25816,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mutlak"
+      "text": "perahu"
      },
      {
       "key": "B",
-      "text": "penyesuaian"
-     },
-     {
-      "key": "C",
       "text": "cakap"
      },
      {
+      "key": "C",
+      "text": "mutlak"
+     },
+     {
       "key": "D",
-      "text": "perahu"
+      "text": "penyesuaian"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Adaptasi berarti penyesuaian.",
     "kind": "sinonim",
     "big": true
@@ -25842,7 +25842,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sangat penting"
+      "text": "kerangka berpikir"
      },
      {
       "key": "B",
@@ -25854,7 +25854,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "kerangka berpikir"
+      "text": "sangat penting"
      }
     ],
     "answer": "B",
@@ -25868,22 +25868,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penyesuaian"
-     },
-     {
-      "key": "B",
-      "text": "berhasil guna"
-     },
-     {
-      "key": "C",
       "text": "bermakna ganda"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "kaki langit"
+     },
+     {
+      "key": "C",
+      "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "berhasil guna"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Ambigu berarti bermakna ganda.",
     "kind": "sinonim",
     "big": true
@@ -25894,7 +25894,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "keganjilan"
+      "text": "terbaru"
      },
      {
       "key": "B",
@@ -25902,14 +25902,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "perahu"
+      "text": "keganjilan"
      },
      {
       "key": "D",
-      "text": "terbaru"
+      "text": "perahu"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Anomali berarti keganjilan.",
     "kind": "sinonim",
     "big": true
@@ -25920,22 +25920,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penilaian"
-     },
-     {
-      "key": "B",
-      "text": "bosan"
-     },
-     {
-      "key": "C",
       "text": "perahu"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "pelopor"
+     },
+     {
+      "key": "C",
+      "text": "bosan"
+     },
+     {
+      "key": "D",
+      "text": "penilaian"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Bahtera berarti perahu.",
     "kind": "sinonim",
     "big": true
@@ -25946,22 +25946,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "terus terang"
-     },
-     {
-      "key": "B",
-      "text": "tafsiran"
-     },
-     {
-      "key": "C",
       "text": "berat sebelah"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "pengungsian"
+     },
+     {
+      "key": "C",
+      "text": "tafsiran"
+     },
+     {
+      "key": "D",
+      "text": "terus terang"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Bias berarti berat sebelah.",
     "kind": "sinonim",
     "big": true
@@ -25972,22 +25972,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tersurat"
-     },
-     {
-      "key": "B",
       "text": "kaki langit"
      },
      {
+      "key": "B",
+      "text": "ranah"
+     },
+     {
       "key": "C",
-      "text": "penyimpangan"
+      "text": "tersurat"
      },
      {
       "key": "D",
-      "text": "ranah"
+      "text": "penyimpangan"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Cakrawala berarti kaki langit.",
     "kind": "sinonim",
     "big": true
@@ -25998,11 +25998,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mandek"
+      "text": "kekurangan"
      },
      {
       "key": "B",
-      "text": "kekurangan"
+      "text": "pengabdian"
      },
      {
       "key": "C",
@@ -26010,10 +26010,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "pengabdian"
+      "text": "mandek"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Dedikasi berarti pengabdian.",
     "kind": "sinonim",
     "big": true
@@ -26024,7 +26024,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kekurangan"
+      "text": "kesimpulan"
      },
      {
       "key": "B",
@@ -26032,14 +26032,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "kesimpulan"
+      "text": "peluang"
      },
      {
       "key": "D",
-      "text": "peluang"
+      "text": "kekurangan"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Defisit berarti kekurangan.",
     "kind": "sinonim",
     "big": true
@@ -26050,11 +26050,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penyesuaian"
+      "text": "penyimpangan"
      },
      {
       "key": "B",
-      "text": "pemugaran"
+      "text": "penyesuaian"
      },
      {
       "key": "C",
@@ -26062,10 +26062,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "penyimpangan"
+      "text": "pemugaran"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Deviasi berarti penyimpangan.",
     "kind": "sinonim",
     "big": true
@@ -26102,22 +26102,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kecenderungan"
-     },
-     {
-      "key": "B",
       "text": "berhasil guna"
      },
      {
+      "key": "B",
+      "text": "kecenderungan"
+     },
+     {
       "key": "C",
-      "text": "nyata"
+      "text": "hambatan"
      },
      {
       "key": "D",
-      "text": "hambatan"
+      "text": "nyata"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Efektif berarti berhasil guna.",
     "kind": "sinonim",
     "big": true
@@ -26132,7 +26132,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "pemugaran"
+      "text": "perkiraan"
      },
      {
       "key": "C",
@@ -26140,7 +26140,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "perkiraan"
+      "text": "pemugaran"
      }
     ],
     "answer": "C",
@@ -26158,11 +26158,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "tersirat"
+      "text": "hukuman"
      },
      {
       "key": "C",
-      "text": "hukuman"
+      "text": "tersirat"
      },
      {
       "key": "D",
@@ -26180,7 +26180,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tersirat"
+      "text": "mandek"
      },
      {
       "key": "B",
@@ -26192,10 +26192,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "mandek"
+      "text": "tersirat"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Implisit berarti tersirat.",
     "kind": "sinonim",
     "big": true
@@ -26210,11 +26210,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "perdebatan"
+      "text": "tembus pandang"
      },
      {
       "key": "C",
-      "text": "tembus pandang"
+      "text": "perdebatan"
      },
      {
       "key": "D",
@@ -26232,22 +26232,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tepat"
-     },
-     {
-      "key": "B",
       "text": "peningkatan"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "pengabdian"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "ragu-ragu"
+     },
+     {
+      "key": "D",
+      "text": "tepat"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Eskalasi berarti peningkatan.",
     "kind": "sinonim",
     "big": true
@@ -26258,22 +26258,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pantas"
-     },
-     {
-      "key": "B",
       "text": "bosan"
      },
      {
+      "key": "B",
+      "text": "tiruan"
+     },
+     {
       "key": "C",
-      "text": "perkiraan"
+      "text": "pantas"
      },
      {
       "key": "D",
-      "text": "tiruan"
+      "text": "perkiraan"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Estimasi berarti perkiraan.",
     "kind": "sinonim",
     "big": true
@@ -26284,22 +26284,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengungsian"
-     },
-     {
-      "key": "B",
-      "text": "pancaran"
-     },
-     {
-      "key": "C",
       "text": "penyesuaian"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "belum waktunya"
+     },
+     {
+      "key": "C",
+      "text": "pengungsian"
+     },
+     {
+      "key": "D",
+      "text": "pancaran"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Evakuasi berarti pengungsian.",
     "kind": "sinonim",
     "big": true
@@ -26310,7 +26310,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "perluasan"
+      "text": "kesimpulan"
      },
      {
       "key": "B",
@@ -26322,7 +26322,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "kesimpulan"
+      "text": "perluasan"
      }
     ],
     "answer": "B",
@@ -26340,18 +26340,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "beragam"
-     },
-     {
-      "key": "C",
       "text": "naik turun"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "serta-merta"
+     },
+     {
+      "key": "D",
+      "text": "beragam"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Fluktuasi berarti naik turun.",
     "kind": "sinonim",
     "big": true
@@ -26362,7 +26362,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bertahap"
+      "text": "sesekali"
      },
      {
       "key": "B",
@@ -26370,14 +26370,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "sesekali"
+      "text": "cakap"
      },
      {
       "key": "D",
-      "text": "cakap"
+      "text": "bertahap"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Gradual berarti bertahap.",
     "kind": "sinonim",
     "big": true
@@ -26388,11 +26388,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "perubahan"
+      "text": "gengsi"
      },
      {
       "key": "B",
-      "text": "gengsi"
+      "text": "sindiran"
      },
      {
       "key": "C",
@@ -26400,7 +26400,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sindiran"
+      "text": "perubahan"
      }
     ],
     "answer": "C",
@@ -26414,22 +26414,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "dapat dipercaya"
+      "text": "peningkatan"
      },
      {
       "key": "B",
-      "text": "sindiran"
+      "text": "dapat dipercaya"
      },
      {
       "key": "C",
-      "text": "ranah"
+      "text": "sindiran"
      },
      {
       "key": "D",
-      "text": "peningkatan"
+      "text": "ranah"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Insinuasi berarti sindiran.",
     "kind": "sinonim",
     "big": true
@@ -26440,15 +26440,15 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pantas"
+      "text": "penyesuaian"
      },
      {
       "key": "B",
-      "text": "pengabdian"
+      "text": "pantas"
      },
      {
       "key": "C",
-      "text": "penyesuaian"
+      "text": "pengabdian"
      },
      {
       "key": "D",
@@ -26466,7 +26466,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "berdaya guna"
+      "text": "sarana"
      },
      {
       "key": "B",
@@ -26474,7 +26474,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "sarana"
+      "text": "berdaya guna"
      },
      {
       "key": "D",
@@ -26496,11 +26496,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "yang didahulukan"
+      "text": "inti"
      },
      {
       "key": "C",
-      "text": "inti"
+      "text": "yang didahulukan"
      },
      {
       "key": "D",
@@ -26518,11 +26518,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kerja sama"
+      "text": "penyesuaian"
      },
      {
       "key": "B",
-      "text": "penyesuaian"
+      "text": "masuk akal"
      },
      {
       "key": "C",
@@ -26530,10 +26530,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "masuk akal"
+      "text": "kerja sama"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Kolaborasi berarti kerja sama.",
     "kind": "sinonim",
     "big": true
@@ -26544,22 +26544,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bosan"
-     },
-     {
-      "key": "B",
       "text": "perubahan"
      },
      {
+      "key": "B",
+      "text": "cakap"
+     },
+     {
       "key": "C",
-      "text": "tidak mencari untung"
+      "text": "bosan"
      },
      {
       "key": "D",
-      "text": "cakap"
+      "text": "tidak mencari untung"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Kompeten berarti cakap.",
     "kind": "sinonim",
     "big": true
@@ -26570,7 +26570,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengabdian"
+      "text": "kesimpulan"
      },
      {
       "key": "B",
@@ -26578,14 +26578,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "mandek"
+      "text": "pengabdian"
      },
      {
       "key": "D",
-      "text": "kesimpulan"
+      "text": "mandek"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Konklusi berarti kesimpulan.",
     "kind": "sinonim",
     "big": true
@@ -26596,22 +26596,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penilaian"
-     },
-     {
-      "key": "B",
       "text": "nyata"
      },
      {
+      "key": "B",
+      "text": "kerja sama"
+     },
+     {
       "key": "C",
-      "text": "mendesak"
+      "text": "penilaian"
      },
      {
       "key": "D",
-      "text": "kerja sama"
+      "text": "mendesak"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Konkret berarti nyata.",
     "kind": "sinonim",
     "big": true
@@ -26622,22 +26622,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "peluang"
-     },
-     {
-      "key": "B",
       "text": "pertentangan"
      },
      {
+      "key": "B",
+      "text": "paduan"
+     },
+     {
       "key": "C",
-      "text": "rekaan"
+      "text": "peluang"
      },
      {
       "key": "D",
-      "text": "paduan"
+      "text": "rekaan"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Kontradiksi berarti pertentangan.",
     "kind": "sinonim",
     "big": true
@@ -26648,7 +26648,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "dapat dipercaya"
+      "text": "penyesuaian"
      },
      {
       "key": "B",
@@ -26656,14 +26656,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "penyesuaian"
+      "text": "dapat dipercaya"
      },
      {
       "key": "D",
       "text": "titik puncak"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Kredibel berarti dapat dipercaya.",
     "kind": "sinonim",
     "big": true
@@ -26674,11 +26674,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "paham"
+      "text": "pengurangan risiko"
      },
      {
       "key": "B",
-      "text": "tafsiran"
+      "text": "paham"
      },
      {
       "key": "C",
@@ -26686,7 +26686,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "pengurangan risiko"
+      "text": "tafsiran"
      }
     ],
     "answer": "C",
@@ -26700,22 +26700,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "cocok"
-     },
-     {
-      "key": "B",
-      "text": "hambatan"
-     },
-     {
-      "key": "C",
       "text": "terus terang"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "serta-merta"
+     },
+     {
+      "key": "C",
+      "text": "hambatan"
+     },
+     {
+      "key": "D",
+      "text": "cocok"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lugas berarti terus terang.",
     "kind": "sinonim",
     "big": true
@@ -26726,7 +26726,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bermakna ganda"
+      "text": "berhasil guna"
      },
      {
       "key": "B",
@@ -26734,7 +26734,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "berhasil guna"
+      "text": "bermakna ganda"
      },
      {
       "key": "D",
@@ -26752,22 +26752,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengurangan risiko"
+      "text": "paduan"
      },
      {
       "key": "B",
-      "text": "beragam"
+      "text": "pengurangan risiko"
      },
      {
       "key": "C",
-      "text": "paduan"
+      "text": "beragam"
      },
      {
       "key": "D",
       "text": "penyimpangan"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Mitigasi berarti pengurangan risiko.",
     "kind": "sinonim",
     "big": true
@@ -26778,22 +26778,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kesimpulan"
+      "text": "relatif"
      },
      {
       "key": "B",
-      "text": "tiruan"
+      "text": "kesimpulan"
      },
      {
       "key": "C",
-      "text": "pelopor"
+      "text": "tiruan"
      },
      {
       "key": "D",
-      "text": "relatif"
+      "text": "pelopor"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Nisbi berarti relatif.",
     "kind": "sinonim",
     "big": true
@@ -26804,22 +26804,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "perubahan"
+      "text": "asli"
      },
      {
       "key": "B",
-      "text": "perahu"
-     },
-     {
-      "key": "C",
       "text": "pengabdian"
      },
      {
+      "key": "C",
+      "text": "perahu"
+     },
+     {
       "key": "D",
-      "text": "asli"
+      "text": "perubahan"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Otentik berarti asli.",
     "kind": "sinonim",
     "big": true
@@ -26830,7 +26830,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengurangan risiko"
+      "text": "keganjilan"
      },
      {
       "key": "B",
@@ -26842,7 +26842,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "keganjilan"
+      "text": "pengurangan risiko"
      }
     ],
     "answer": "C",
@@ -26860,15 +26860,15 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "pengurangan risiko"
+      "text": "bertahap"
      },
      {
       "key": "C",
-      "text": "pembaruan"
+      "text": "pengurangan risiko"
      },
      {
       "key": "D",
-      "text": "bertahap"
+      "text": "pembaruan"
      }
     ],
     "answer": "A",
@@ -26882,22 +26882,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "keutuhan"
-     },
-     {
-      "key": "B",
       "text": "belum waktunya"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "terus terang"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "penyimpangan"
+     },
+     {
+      "key": "D",
+      "text": "keutuhan"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Prematur berarti belum waktunya.",
     "kind": "sinonim",
     "big": true
@@ -26908,7 +26908,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "beragam"
+      "text": "gengsi"
      },
      {
       "key": "B",
@@ -26920,10 +26920,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "gengsi"
+      "text": "beragam"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Prestise berarti gengsi.",
     "kind": "sinonim",
     "big": true
@@ -26934,7 +26934,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "wilayah hukum"
+      "text": "bosan"
      },
      {
       "key": "B",
@@ -26942,7 +26942,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "bosan"
+      "text": "wilayah hukum"
      },
      {
       "key": "D",
@@ -26960,11 +26960,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mutlak"
+      "text": "peluang"
      },
      {
       "key": "B",
-      "text": "sesekali"
+      "text": "mutlak"
      },
      {
       "key": "C",
@@ -26972,10 +26972,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "peluang"
+      "text": "sesekali"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Prospek berarti peluang.",
     "kind": "sinonim",
     "big": true
@@ -26986,22 +26986,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "paham"
-     },
-     {
-      "key": "B",
       "text": "masuk akal"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "terbaru"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "belum waktunya"
+     },
+     {
+      "key": "D",
+      "text": "paham"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Rasional berarti masuk akal.",
     "kind": "sinonim",
     "big": true
@@ -27012,22 +27012,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "berkaitan"
-     },
-     {
-      "key": "B",
       "text": "relatif"
      },
      {
+      "key": "B",
+      "text": "gabungan kata"
+     },
+     {
       "key": "C",
-      "text": "kosong"
+      "text": "berkaitan"
      },
      {
       "key": "D",
-      "text": "gabungan kata"
+      "text": "kosong"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Relevan berarti berkaitan.",
     "kind": "sinonim",
     "big": true
@@ -27038,7 +27038,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mendesak"
+      "text": "pemugaran"
      },
      {
       "key": "B",
@@ -27046,14 +27046,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "titik puncak"
+      "text": "mendesak"
      },
      {
       "key": "D",
-      "text": "pemugaran"
+      "text": "titik puncak"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Renovasi berarti pemugaran.",
     "kind": "sinonim",
     "big": true
@@ -27064,11 +27064,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "beragam"
+      "text": "hukuman"
      },
      {
       "key": "B",
-      "text": "hambatan"
+      "text": "beragam"
      },
      {
       "key": "C",
@@ -27076,10 +27076,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "hukuman"
+      "text": "hambatan"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Sanksi berarti hukuman.",
     "kind": "sinonim",
     "big": true
@@ -27090,7 +27090,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sah"
+      "text": "sesekali"
      },
      {
       "key": "B",
@@ -27098,7 +27098,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "sesekali"
+      "text": "sah"
      },
      {
       "key": "D",
@@ -27120,18 +27120,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "paduan"
+      "text": "peningkatan"
      },
      {
       "key": "C",
-      "text": "peningkatan"
+      "text": "paduan"
      },
      {
       "key": "D",
       "text": "belum waktunya"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Sintesis berarti paduan.",
     "kind": "sinonim",
     "big": true
@@ -27142,22 +27142,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pelopor"
-     },
-     {
-      "key": "B",
-      "text": "pembaruan"
-     },
-     {
-      "key": "C",
       "text": "keganjilan"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "ragu-ragu"
+     },
+     {
+      "key": "C",
+      "text": "pelopor"
+     },
+     {
+      "key": "D",
+      "text": "pembaruan"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Skeptis berarti ragu-ragu.",
     "kind": "sinonim",
     "big": true
@@ -27168,11 +27168,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengecualian"
+      "text": "sarana"
      },
      {
       "key": "B",
-      "text": "serta-merta"
+      "text": "pengecualian"
      },
      {
       "key": "C",
@@ -27180,10 +27180,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sarana"
+      "text": "serta-merta"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Spontan berarti serta-merta.",
     "kind": "sinonim",
     "big": true
@@ -27194,7 +27194,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penyesuaian"
+      "text": "kerja sama"
      },
      {
       "key": "B",
@@ -27206,7 +27206,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "kerja sama"
+      "text": "penyesuaian"
      }
     ],
     "answer": "C",
@@ -27220,22 +27220,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "inti"
-     },
-     {
-      "key": "B",
-      "text": "tidak mencari untung"
-     },
-     {
-      "key": "C",
       "text": "sesekali"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "ragu-ragu"
+     },
+     {
+      "key": "C",
+      "text": "inti"
+     },
+     {
+      "key": "D",
+      "text": "tidak mencari untung"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Substansi berarti inti.",
     "kind": "sinonim",
     "big": true
@@ -27246,22 +27246,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "cocok"
+      "text": "batas waktu"
      },
      {
       "key": "B",
-      "text": "sindiran"
+      "text": "cocok"
      },
      {
       "key": "C",
-      "text": "batas waktu"
+      "text": "sindiran"
      },
      {
       "key": "D",
       "text": "pembaruan"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Tenggat berarti batas waktu.",
     "kind": "sinonim",
     "big": true
@@ -27272,11 +27272,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tembus pandang"
+      "text": "perahu"
      },
      {
       "key": "B",
-      "text": "perahu"
+      "text": "titik puncak"
      },
      {
       "key": "C",
@@ -27284,10 +27284,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "titik puncak"
+      "text": "tembus pandang"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Transparan berarti tembus pandang.",
     "kind": "sinonim",
     "big": true
@@ -27298,7 +27298,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mendesak"
+      "text": "bertahap"
      },
      {
       "key": "B",
@@ -27306,14 +27306,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "bertahap"
+      "text": "mendesak"
      },
      {
       "key": "D",
       "text": "bosan"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Urgen berarti mendesak.",
     "kind": "sinonim",
     "big": true
@@ -27324,11 +27324,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "paham"
+      "text": "kosong"
      },
      {
       "key": "B",
-      "text": "berkaitan"
+      "text": "paham"
      },
      {
       "key": "C",
@@ -27336,10 +27336,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "kosong"
+      "text": "berkaitan"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Vakum berarti kosong.",
     "kind": "sinonim",
     "big": true
@@ -27350,22 +27350,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "titik puncak"
-     },
-     {
-      "key": "B",
-      "text": "cakap"
-     },
-     {
-      "key": "C",
       "text": "lisan"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "relatif"
+     },
+     {
+      "key": "C",
+      "text": "titik puncak"
+     },
+     {
+      "key": "D",
+      "text": "cakap"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Verbal berarti lisan.",
     "kind": "sinonim",
     "big": true
@@ -27380,18 +27380,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "sarana"
-     },
-     {
-      "key": "C",
       "text": "tepat"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "kerja sama"
+     },
+     {
+      "key": "D",
+      "text": "sarana"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Wahana berarti sarana.",
     "kind": "sinonim",
     "big": true
@@ -27402,22 +27402,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "titik puncak"
+      "text": "kecenderungan"
      },
      {
       "key": "B",
-      "text": "mutlak"
-     },
-     {
-      "key": "C",
       "text": "penyesuaian"
      },
      {
+      "key": "C",
+      "text": "titik puncak"
+     },
+     {
       "key": "D",
-      "text": "kecenderungan"
+      "text": "mutlak"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Zenit berarti titik puncak.",
     "kind": "sinonim",
     "big": true
@@ -27428,22 +27428,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sangat penting"
-     },
-     {
-      "key": "B",
-      "text": "tembus pandang"
-     },
-     {
-      "key": "C",
       "text": "tidak mencari untung"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "wilayah hukum"
+     },
+     {
+      "key": "C",
+      "text": "sangat penting"
+     },
+     {
+      "key": "D",
+      "text": "tembus pandang"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Nirlaba berarti tidak mencari untung.",
     "kind": "sinonim",
     "big": true
@@ -27454,22 +27454,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bermakna ganda"
+      "text": "timpang"
      },
      {
       "key": "B",
-      "text": "keutuhan"
-     },
-     {
-      "key": "C",
       "text": "paduan"
      },
      {
+      "key": "C",
+      "text": "keutuhan"
+     },
+     {
       "key": "D",
-      "text": "timpang"
+      "text": "bermakna ganda"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Integritas berarti keutuhan.",
     "kind": "sinonim",
     "big": true
@@ -27480,22 +27480,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tidak mencari untung"
-     },
-     {
-      "key": "B",
       "text": "perubahan"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "kerja sama"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "sangat penting"
+     },
+     {
+      "key": "D",
+      "text": "tidak mencari untung"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Amandemen berarti perubahan.",
     "kind": "sinonim",
     "big": true
@@ -27506,7 +27506,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengabdian"
+      "text": "pengecualian"
      },
      {
       "key": "B",
@@ -27514,14 +27514,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "bermakna ganda"
+      "text": "pengabdian"
      },
      {
       "key": "D",
-      "text": "pengecualian"
+      "text": "bermakna ganda"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Dispensasi berarti pengecualian.",
     "kind": "sinonim",
     "big": true
@@ -27532,22 +27532,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "paham"
-     },
-     {
-      "key": "B",
-      "text": "pengurangan risiko"
-     },
-     {
-      "key": "C",
       "text": "pancaran"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "paham"
+     },
+     {
+      "key": "C",
       "text": "pembaruan"
+     },
+     {
+      "key": "D",
+      "text": "pengurangan risiko"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Emisi berarti pancaran.",
     "kind": "sinonim",
     "big": true
@@ -27558,22 +27558,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "penilaian"
-     },
-     {
-      "key": "B",
       "text": "tidak mencari untung"
      },
      {
+      "key": "B",
+      "text": "penilaian"
+     },
+     {
       "key": "C",
-      "text": "kesimpulan"
+      "text": "tepat"
      },
      {
       "key": "D",
-      "text": "tepat"
+      "text": "kesimpulan"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Evaluasi berarti penilaian.",
     "kind": "sinonim",
     "big": true
@@ -27584,11 +27584,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "tersurat"
+      "text": "asli"
      },
      {
       "key": "B",
-      "text": "asli"
+      "text": "gabungan kata"
      },
      {
       "key": "C",
@@ -27596,10 +27596,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "gabungan kata"
+      "text": "tersurat"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Frasa berarti gabungan kata.",
     "kind": "sinonim",
     "big": true
@@ -27614,18 +27614,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "tidak mencari untung"
+      "text": "terbaru"
      },
      {
       "key": "C",
-      "text": "beragam"
+      "text": "tidak mencari untung"
      },
      {
       "key": "D",
-      "text": "terbaru"
+      "text": "beragam"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Heterogen berarti beragam.",
     "kind": "sinonim",
     "big": true
@@ -27636,11 +27636,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sejenis"
+      "text": "tafsiran"
      },
      {
       "key": "B",
-      "text": "asli"
+      "text": "sejenis"
      },
      {
       "key": "C",
@@ -27648,10 +27648,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "tafsiran"
+      "text": "asli"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Homogen berarti sejenis.",
     "kind": "sinonim",
     "big": true
@@ -27662,11 +27662,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sesekali"
+      "text": "sejenis"
      },
      {
       "key": "B",
-      "text": "pembaruan"
+      "text": "sesekali"
      },
      {
       "key": "C",
@@ -27674,10 +27674,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sejenis"
+      "text": "pembaruan"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Inovasi berarti pembaruan.",
     "kind": "sinonim",
     "big": true
@@ -27688,22 +27688,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "cocok"
-     },
-     {
-      "key": "B",
-      "text": "perdebatan"
-     },
-     {
-      "key": "C",
       "text": "kesimpulan"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "cocok"
+     },
+     {
+      "key": "C",
       "text": "tepat"
+     },
+     {
+      "key": "D",
+      "text": "perdebatan"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Kompatibel berarti cocok.",
     "kind": "sinonim",
     "big": true
@@ -27714,11 +27714,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sah"
+      "text": "pantas"
      },
      {
       "key": "B",
-      "text": "pantas"
+      "text": "sah"
      },
      {
       "key": "C",
@@ -27729,7 +27729,7 @@ window.BANK3 = [
       "text": "pihak lawan"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Legal berarti sah.",
     "kind": "sinonim",
     "big": true
@@ -27740,22 +27740,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pengungsian"
+      "text": "tiruan"
      },
      {
       "key": "B",
-      "text": "terbaru"
+      "text": "pengungsian"
      },
      {
       "key": "C",
-      "text": "tiruan"
+      "text": "terbaru"
      },
      {
       "key": "D",
       "text": "timpang"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Mutakhir berarti terbaru.",
     "kind": "sinonim",
     "big": true
@@ -27766,22 +27766,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pihak lawan"
-     },
-     {
-      "key": "B",
       "text": "sangat penting"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "paduan"
+     },
+     {
+      "key": "C",
+      "text": "pihak lawan"
      },
      {
       "key": "D",
       "text": "mutlak"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Oposisi berarti pihak lawan.",
     "kind": "sinonim",
     "big": true
@@ -27792,11 +27792,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "hukuman"
+      "text": "keganjilan"
      },
      {
       "key": "B",
-      "text": "keganjilan"
+      "text": "perdebatan"
      },
      {
       "key": "C",
@@ -27804,10 +27804,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "perdebatan"
+      "text": "hukuman"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Polemik berarti perdebatan.",
     "kind": "sinonim",
     "big": true
@@ -27818,22 +27818,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "perkiraan"
+      "text": "kecenderungan"
      },
      {
       "key": "B",
-      "text": "ragu-ragu"
-     },
-     {
-      "key": "C",
       "text": "pemulihan"
      },
      {
+      "key": "C",
+      "text": "ragu-ragu"
+     },
+     {
       "key": "D",
-      "text": "kecenderungan"
+      "text": "perkiraan"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Rehabilitasi berarti pemulihan.",
     "kind": "sinonim",
     "big": true
@@ -27848,18 +27848,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "sesekali"
+      "text": "tembus pandang"
      },
      {
       "key": "C",
-      "text": "pengurangan risiko"
+      "text": "sesekali"
      },
      {
       "key": "D",
-      "text": "tembus pandang"
+      "text": "pengurangan risiko"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Sporadis berarti sesekali.",
     "kind": "sinonim",
     "big": true
@@ -27874,18 +27874,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "kecenderungan"
+      "text": "sindiran"
      },
      {
       "key": "C",
-      "text": "sindiran"
+      "text": "kecenderungan"
      },
      {
       "key": "D",
       "text": "paduan"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Tendensi berarti kecenderungan.",
     "kind": "sinonim",
     "big": true
@@ -27896,22 +27896,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "peningkatan"
-     },
-     {
-      "key": "B",
       "text": "sangat penting"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "perkiraan"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "penyesuaian"
+     },
+     {
+      "key": "D",
+      "text": "peningkatan"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Vital berarti sangat penting.",
     "kind": "sinonim",
     "big": true
@@ -27922,7 +27922,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "wilayah hukum"
+      "text": "lisan"
      },
      {
       "key": "B",
@@ -27930,14 +27930,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "lisan"
+      "text": "nyata"
      },
      {
       "key": "D",
-      "text": "nyata"
+      "text": "wilayah hukum"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Yurisdiksi berarti wilayah hukum.",
     "kind": "sinonim",
     "big": true
@@ -27948,22 +27948,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kekal"
-     },
-     {
-      "key": "B",
       "text": "fana"
      },
      {
+      "key": "B",
+      "text": "masuk akal"
+     },
+     {
       "key": "C",
-      "text": "reaktif"
+      "text": "kekal"
      },
      {
       "key": "D",
-      "text": "masuk akal"
+      "text": "reaktif"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Lawan kata abadi adalah fana. Hati-hati: kekal justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -27974,22 +27974,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "reaktif"
-     },
-     {
-      "key": "B",
       "text": "subjektif"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "kaku"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "masuk akal"
+     },
+     {
+      "key": "D",
+      "text": "reaktif"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata absurd adalah masuk akal.",
     "kind": "antonim",
     "big": true
@@ -28004,18 +28004,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "pasif"
-     },
-     {
-      "key": "C",
       "text": "inklusif"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "rendah hati"
+     },
+     {
+      "key": "D",
+      "text": "pasif"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Lawan kata agresif adalah pasif. Hati-hati: menyerang justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28026,22 +28026,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bergantung"
-     },
-     {
-      "key": "B",
-      "text": "penyusutan"
-     },
-     {
-      "key": "C",
       "text": "renggang"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "karib"
+     },
+     {
+      "key": "C",
+      "text": "penyusutan"
+     },
+     {
+      "key": "D",
+      "text": "bergantung"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lawan kata akrab adalah renggang. Hati-hati: karib justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28056,11 +28056,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "relatif"
+      "text": "pro"
      },
      {
       "key": "C",
-      "text": "pro"
+      "text": "relatif"
      },
      {
       "key": "D",
@@ -28078,7 +28078,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "acuh tak acuh"
+      "text": "mikro"
      },
      {
       "key": "B",
@@ -28086,7 +28086,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "mikro"
+      "text": "acuh tak acuh"
      },
      {
       "key": "D",
@@ -28112,11 +28112,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "impor"
+      "text": "sombong"
      },
      {
       "key": "D",
-      "text": "sombong"
+      "text": "impor"
      }
     ],
     "answer": "A",
@@ -28134,18 +28134,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "alami"
+      "text": "mikro"
      },
      {
       "key": "C",
-      "text": "profesional"
+      "text": "alami"
      },
      {
       "key": "D",
-      "text": "mikro"
+      "text": "profesional"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata artifisial adalah alami.",
     "kind": "antonim",
     "big": true
@@ -28156,7 +28156,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "epilog"
+      "text": "ofensif"
      },
      {
       "key": "B",
@@ -28168,10 +28168,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "ofensif"
+      "text": "epilog"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Lawan kata defensif adalah ofensif.",
     "kind": "antonim",
     "big": true
@@ -28182,22 +28182,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "konstruktif"
+      "text": "gesit"
      },
      {
       "key": "B",
-      "text": "surut"
+      "text": "konstruktif"
      },
      {
       "key": "C",
-      "text": "minimum"
+      "text": "surut"
      },
      {
       "key": "D",
-      "text": "gesit"
+      "text": "minimum"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Lawan kata destruktif adalah konstruktif.",
     "kind": "antonim",
     "big": true
@@ -28208,22 +28208,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "minor"
+      "text": "statis"
      },
      {
       "key": "B",
-      "text": "deduktif"
-     },
-     {
-      "key": "C",
       "text": "bergerak"
      },
      {
+      "key": "C",
+      "text": "minor"
+     },
+     {
       "key": "D",
-      "text": "statis"
+      "text": "deduktif"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Lawan kata dinamis adalah statis. Hati-hati: bergerak justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28238,15 +28238,15 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "gesit"
-     },
-     {
-      "key": "C",
       "text": "pro"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "konservatif"
+     },
+     {
+      "key": "D",
+      "text": "gesit"
      }
     ],
     "answer": "A",
@@ -28260,7 +28260,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "nyata"
+      "text": "sederhana"
      },
      {
       "key": "B",
@@ -28272,7 +28272,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sederhana"
+      "text": "nyata"
      }
     ],
     "answer": "B",
@@ -28286,22 +28286,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "demosi"
+      "text": "internal"
      },
      {
       "key": "B",
-      "text": "epilog"
+      "text": "demosi"
      },
      {
       "key": "C",
-      "text": "inklusif"
+      "text": "epilog"
      },
      {
       "key": "D",
-      "text": "internal"
+      "text": "inklusif"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Lawan kata eksternal adalah internal.",
     "kind": "antonim",
     "big": true
@@ -28312,22 +28312,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "fleksibel"
-     },
-     {
-      "key": "B",
       "text": "kuno"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "introvert"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "perlambatan"
+     },
+     {
+      "key": "D",
+      "text": "fleksibel"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Lawan kata ekstrovert adalah introvert.",
     "kind": "antonim",
     "big": true
@@ -28338,7 +28338,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "deduktif"
+      "text": "terus-menerus"
      },
      {
       "key": "B",
@@ -28346,11 +28346,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "terus-menerus"
+      "text": "lentur"
      },
      {
       "key": "D",
-      "text": "lentur"
+      "text": "deduktif"
      }
     ],
     "answer": "B",
@@ -28364,7 +28364,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "fakta"
+      "text": "horizontal"
      },
      {
       "key": "B",
@@ -28372,7 +28372,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "horizontal"
+      "text": "fakta"
      },
      {
       "key": "D",
@@ -28390,22 +28390,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "introvert"
-     },
-     {
-      "key": "B",
       "text": "antonim"
      },
      {
+      "key": "B",
+      "text": "rekaan"
+     },
+     {
       "key": "C",
-      "text": "fakta"
+      "text": "introvert"
      },
      {
       "key": "D",
-      "text": "rekaan"
+      "text": "fakta"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata fiksi adalah fakta. Hati-hati: rekaan justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28442,7 +28442,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "debitur"
+      "text": "hilir"
      },
      {
       "key": "B",
@@ -28450,14 +28450,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "hilir"
+      "text": "idealis"
      },
      {
       "key": "D",
-      "text": "idealis"
+      "text": "debitur"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lawan kata hulu adalah hilir.",
     "kind": "antonim",
     "big": true
@@ -28468,22 +28468,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "surut"
-     },
-     {
-      "key": "B",
       "text": "internal"
      },
      {
+      "key": "B",
+      "text": "emigrasi"
+     },
+     {
       "key": "C",
-      "text": "konstruktif"
+      "text": "surut"
      },
      {
       "key": "D",
-      "text": "emigrasi"
+      "text": "konstruktif"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Lawan kata imigrasi adalah emigrasi.",
     "kind": "antonim",
     "big": true
@@ -28498,18 +28498,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "ofensif"
-     },
-     {
-      "key": "C",
       "text": "deduktif"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "debitur"
+     },
+     {
+      "key": "D",
+      "text": "ofensif"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Lawan kata induktif adalah deduktif.",
     "kind": "antonim",
     "big": true
@@ -28520,11 +28520,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "internal"
+      "text": "subjektif"
      },
      {
       "key": "B",
-      "text": "subjektif"
+      "text": "yakin"
      },
      {
       "key": "C",
@@ -28532,7 +28532,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "yakin"
+      "text": "internal"
      }
     ],
     "answer": "C",
@@ -28546,22 +28546,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "debitur"
-     },
-     {
-      "key": "B",
       "text": "antiklimaks"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "demosi"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "ada"
+     },
+     {
+      "key": "D",
+      "text": "debitur"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Lawan kata klimaks adalah antiklimaks.",
     "kind": "antonim",
     "big": true
@@ -28576,18 +28576,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "pro"
+      "text": "desentralisasi"
      },
      {
       "key": "C",
-      "text": "negatif"
+      "text": "pro"
      },
      {
       "key": "D",
-      "text": "desentralisasi"
+      "text": "negatif"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata kontra adalah pro.",
     "kind": "antonim",
     "big": true
@@ -28598,7 +28598,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "internal"
+      "text": "statis"
      },
      {
       "key": "B",
@@ -28606,11 +28606,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "statis"
+      "text": "relatif"
      },
      {
       "key": "D",
-      "text": "relatif"
+      "text": "internal"
      }
     ],
     "answer": "B",
@@ -28624,7 +28624,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "debitur"
+      "text": "teliti"
      },
      {
       "key": "B",
@@ -28632,14 +28632,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "teliti"
+      "text": "debitur"
      },
      {
       "key": "D",
       "text": "subjektif"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Lawan kata kreditur adalah debitur.",
     "kind": "antonim",
     "big": true
@@ -28650,7 +28650,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sah"
+      "text": "relatif"
      },
      {
       "key": "B",
@@ -28658,7 +28658,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "relatif"
+      "text": "sah"
      },
      {
       "key": "D",
@@ -28702,22 +28702,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mikro"
+      "text": "perlambatan"
      },
      {
       "key": "B",
-      "text": "bergantung"
-     },
-     {
-      "key": "C",
       "text": "yakin"
      },
      {
+      "key": "C",
+      "text": "mikro"
+     },
+     {
       "key": "D",
-      "text": "perlambatan"
+      "text": "bergantung"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Lawan kata makro adalah mikro.",
     "kind": "antonim",
     "big": true
@@ -28732,18 +28732,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "masuk akal"
+      "text": "minor"
      },
      {
       "key": "C",
-      "text": "minor"
+      "text": "masuk akal"
      },
      {
       "key": "D",
       "text": "defisit"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Lawan kata mayor adalah minor.",
     "kind": "antonim",
     "big": true
@@ -28754,7 +28754,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "parsial"
+      "text": "kuno"
      },
      {
       "key": "B",
@@ -28762,14 +28762,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "mutakhir"
+      "text": "parsial"
      },
      {
       "key": "D",
-      "text": "kuno"
+      "text": "mutakhir"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Lawan kata modern adalah kuno. Hati-hati: mutakhir justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28780,22 +28780,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "variatif"
-     },
-     {
-      "key": "B",
-      "text": "membosankan"
-     },
-     {
-      "key": "C",
       "text": "penyusutan"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "variatif"
+     },
+     {
+      "key": "C",
       "text": "sederhana"
+     },
+     {
+      "key": "D",
+      "text": "membosankan"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Lawan kata monoton adalah variatif. Hati-hati: membosankan justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28806,7 +28806,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "kosong"
+      "text": "tertutup"
      },
      {
       "key": "B",
@@ -28814,14 +28814,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "ada"
+      "text": "kosong"
      },
      {
       "key": "D",
-      "text": "tertutup"
+      "text": "ada"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata nihil adalah ada. Hati-hati: kosong justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28836,7 +28836,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "subjektif"
+      "text": "sementara"
      },
      {
       "key": "C",
@@ -28844,10 +28844,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "sementara"
+      "text": "subjektif"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Lawan kata objektif adalah subjektif.",
     "kind": "antonim",
     "big": true
@@ -28858,22 +28858,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "inklusif"
-     },
-     {
-      "key": "B",
-      "text": "pesimis"
-     },
-     {
-      "key": "C",
       "text": "terus-menerus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "yakin berhasil"
+     },
+     {
+      "key": "C",
+      "text": "inklusif"
+     },
+     {
+      "key": "D",
+      "text": "pesimis"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Lawan kata optimis adalah pesimis. Hati-hati: yakin berhasil justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28888,18 +28888,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "reaktif"
+      "text": "asli"
      },
      {
       "key": "C",
-      "text": "tiruan"
+      "text": "reaktif"
      },
      {
       "key": "D",
-      "text": "asli"
+      "text": "tiruan"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata orisinal adalah tiruan. Hati-hati: asli justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28910,7 +28910,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "divergen"
+      "text": "surut"
      },
      {
       "key": "B",
@@ -28922,10 +28922,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "surut"
+      "text": "divergen"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Lawan kata pasang adalah surut.",
     "kind": "antonim",
     "big": true
@@ -28936,22 +28936,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bergantung"
-     },
-     {
-      "key": "B",
       "text": "perlambatan"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "tetap"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "sementara"
+     },
+     {
+      "key": "D",
+      "text": "bergantung"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata permanen adalah sementara. Hati-hati: tetap justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -28962,22 +28962,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "cembung"
-     },
-     {
-      "key": "B",
-      "text": "horizontal"
-     },
-     {
-      "key": "C",
       "text": "junior"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "negatif"
+     },
+     {
+      "key": "C",
+      "text": "cembung"
+     },
+     {
+      "key": "D",
+      "text": "horizontal"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Lawan kata positif adalah negatif.",
     "kind": "antonim",
     "big": true
@@ -28988,22 +28988,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "mikro"
-     },
-     {
-      "key": "B",
-      "text": "idealis"
-     },
-     {
-      "key": "C",
       "text": "ilegal"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "divergen"
+     },
+     {
+      "key": "C",
+      "text": "idealis"
+     },
+     {
+      "key": "D",
+      "text": "mikro"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata pragmatis adalah idealis.",
     "kind": "antonim",
     "big": true
@@ -29018,18 +29018,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "antonim"
+      "text": "konservatif"
      },
      {
       "key": "C",
-      "text": "pro"
+      "text": "antonim"
      },
      {
       "key": "D",
-      "text": "konservatif"
+      "text": "pro"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Lawan kata progresif adalah konservatif.",
     "kind": "antonim",
     "big": true
@@ -29040,22 +29040,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "sederhana"
-     },
-     {
-      "key": "B",
       "text": "homogen"
      },
      {
+      "key": "B",
+      "text": "sederhana"
+     },
+     {
       "key": "C",
-      "text": "reaktif"
+      "text": "profesional"
      },
      {
       "key": "D",
-      "text": "profesional"
+      "text": "reaktif"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata proaktif adalah reaktif.",
     "kind": "antonim",
     "big": true
@@ -29066,7 +29066,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "alami"
+      "text": "terus-menerus"
      },
      {
       "key": "B",
@@ -29074,11 +29074,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "kaku"
+      "text": "alami"
      },
      {
       "key": "D",
-      "text": "terus-menerus"
+      "text": "kaku"
      }
     ],
     "answer": "B",
@@ -29092,7 +29092,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "subjektif"
+      "text": "semu"
      },
      {
       "key": "B",
@@ -29100,14 +29100,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "semu"
+      "text": "nyata"
      },
      {
       "key": "D",
-      "text": "nyata"
+      "text": "subjektif"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lawan kata riil adalah semu. Hati-hati: nyata justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29118,11 +29118,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "minimum"
+      "text": "variatif"
      },
      {
       "key": "B",
-      "text": "variatif"
+      "text": "pelik"
      },
      {
       "key": "C",
@@ -29130,7 +29130,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "pelik"
+      "text": "minimum"
      }
     ],
     "answer": "C",
@@ -29144,22 +29144,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "pesimis"
-     },
-     {
-      "key": "B",
-      "text": "junior"
-     },
-     {
-      "key": "C",
       "text": "renggang"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "minimum"
+     },
+     {
+      "key": "C",
+      "text": "junior"
+     },
+     {
+      "key": "D",
+      "text": "pesimis"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata senior adalah junior.",
     "kind": "antonim",
     "big": true
@@ -29174,18 +29174,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "antipati"
+      "text": "junior"
      },
      {
       "key": "C",
-      "text": "homogen"
+      "text": "antipati"
      },
      {
       "key": "D",
-      "text": "junior"
+      "text": "homogen"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata simpati adalah antipati.",
     "kind": "antonim",
     "big": true
@@ -29196,11 +29196,11 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "antonim"
+      "text": "epilog"
      },
      {
       "key": "B",
-      "text": "bergantung"
+      "text": "antonim"
      },
      {
       "key": "C",
@@ -29208,10 +29208,10 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "epilog"
+      "text": "bergantung"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Lawan kata sinonim adalah antonim.",
     "kind": "antonim",
     "big": true
@@ -29226,15 +29226,15 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "defisit"
+      "text": "impor"
      },
      {
       "key": "C",
-      "text": "ragu-ragu"
+      "text": "defisit"
      },
      {
       "key": "D",
-      "text": "impor"
+      "text": "ragu-ragu"
      }
     ],
     "answer": "A",
@@ -29248,22 +29248,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "nyata"
+      "text": "antonim"
      },
      {
       "key": "B",
-      "text": "terus-menerus"
+      "text": "nyata"
      },
      {
       "key": "C",
-      "text": "antonim"
+      "text": "terus-menerus"
      },
      {
       "key": "D",
       "text": "sesekali"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata sporadis adalah terus-menerus. Hati-hati: sesekali justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29278,11 +29278,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "fakta"
+      "text": "kelebihan"
      },
      {
       "key": "C",
-      "text": "kelebihan"
+      "text": "fakta"
      },
      {
       "key": "D",
@@ -29300,22 +29300,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "minimum"
-     },
-     {
-      "key": "B",
       "text": "tembus pandang"
      },
      {
+      "key": "B",
+      "text": "alami"
+     },
+     {
       "key": "C",
-      "text": "tertutup"
+      "text": "minimum"
      },
      {
       "key": "D",
-      "text": "alami"
+      "text": "tertutup"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata transparan adalah tertutup. Hati-hati: tembus pandang justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29326,22 +29326,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "peduli"
-     },
-     {
-      "key": "B",
       "text": "perlambatan"
      },
      {
+      "key": "B",
+      "text": "parsial"
+     },
+     {
       "key": "C",
-      "text": "deduktif"
+      "text": "peduli"
      },
      {
       "key": "D",
-      "text": "parsial"
+      "text": "deduktif"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Lawan kata universal adalah parsial.",
     "kind": "antonim",
     "big": true
@@ -29352,22 +29352,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "junior"
-     },
-     {
-      "key": "B",
-      "text": "horizontal"
-     },
-     {
-      "key": "C",
       "text": "emigrasi"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "junior"
+     },
+     {
+      "key": "C",
       "text": "rendah hati"
+     },
+     {
+      "key": "D",
+      "text": "horizontal"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Lawan kata vertikal adalah horizontal.",
     "kind": "antonim",
     "big": true
@@ -29382,7 +29382,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "epilog"
+      "text": "hilir"
      },
      {
       "key": "C",
@@ -29390,7 +29390,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "hilir"
+      "text": "epilog"
      }
     ],
     "answer": "A",
@@ -29404,22 +29404,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "gesit"
+      "text": "absolut"
      },
      {
       "key": "B",
-      "text": "debitur"
-     },
-     {
-      "key": "C",
       "text": "relatif"
      },
      {
+      "key": "C",
+      "text": "gesit"
+     },
+     {
       "key": "D",
-      "text": "absolut"
+      "text": "debitur"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Lawan kata mutlak adalah relatif. Hati-hati: absolut justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29430,7 +29430,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "bergantung"
+      "text": "minimum"
      },
      {
       "key": "B",
@@ -29438,14 +29438,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "minimum"
+      "text": "subjektif"
      },
      {
       "key": "D",
-      "text": "subjektif"
+      "text": "bergantung"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Lawan kata mandiri adalah bergantung. Hati-hati: swadaya justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29456,22 +29456,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "gesit"
-     },
-     {
-      "key": "B",
       "text": "lambat"
      },
      {
+      "key": "B",
+      "text": "gesit"
+     },
+     {
       "key": "C",
-      "text": "terus-menerus"
+      "text": "epilog"
      },
      {
       "key": "D",
-      "text": "epilog"
+      "text": "terus-menerus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Lawan kata lamban adalah gesit. Hati-hati: lambat justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29482,22 +29482,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "ada"
-     },
-     {
-      "key": "B",
-      "text": "royal"
-     },
-     {
-      "key": "C",
       "text": "hemat"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "nadir"
+     },
+     {
+      "key": "C",
+      "text": "royal"
+     },
+     {
+      "key": "D",
+      "text": "ada"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lawan kata boros adalah hemat. Hati-hati: royal justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29516,14 +29516,14 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "lalai"
+      "text": "teliti"
      },
      {
       "key": "D",
-      "text": "teliti"
+      "text": "lalai"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata ceroboh adalah teliti. Hati-hati: lalai justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29534,22 +29534,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "konservatif"
+      "text": "terus-menerus"
      },
      {
       "key": "B",
-      "text": "luwes"
-     },
-     {
-      "key": "C",
       "text": "kikuk"
      },
      {
+      "key": "C",
+      "text": "luwes"
+     },
+     {
       "key": "D",
-      "text": "terus-menerus"
+      "text": "konservatif"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Lawan kata canggung adalah luwes. Hati-hati: kikuk justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29560,22 +29560,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "informal"
-     },
-     {
-      "key": "B",
-      "text": "pesimis"
-     },
-     {
-      "key": "C",
       "text": "epilog"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "alami"
+     },
+     {
+      "key": "C",
+      "text": "pesimis"
+     },
+     {
+      "key": "D",
+      "text": "informal"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Lawan kata prolog adalah epilog.",
     "kind": "antonim",
     "big": true
@@ -29590,18 +29590,18 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "perlambatan"
-     },
-     {
-      "key": "C",
       "text": "epilog"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "minimum"
+     },
+     {
+      "key": "D",
+      "text": "perlambatan"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata maksimum adalah minimum.",
     "kind": "antonim",
     "big": true
@@ -29638,22 +29638,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "hemat"
-     },
-     {
-      "key": "B",
-      "text": "pesimis"
-     },
-     {
-      "key": "C",
       "text": "perluasan"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "hemat"
+     },
+     {
+      "key": "C",
       "text": "penyusutan"
+     },
+     {
+      "key": "D",
+      "text": "pesimis"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata ekspansi adalah penyusutan. Hati-hati: perluasan justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29664,7 +29664,7 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "relatif"
+      "text": "debitur"
      },
      {
       "key": "B",
@@ -29676,7 +29676,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "debitur"
+      "text": "relatif"
      }
     ],
     "answer": "C",
@@ -29690,22 +29690,22 @@ window.BANK3 = [
     "options": [
      {
       "key": "A",
-      "text": "peduli"
-     },
-     {
-      "key": "B",
       "text": "percepatan"
      },
      {
+      "key": "B",
+      "text": "peduli"
+     },
+     {
       "key": "C",
-      "text": "horizontal"
+      "text": "perlambatan"
      },
      {
       "key": "D",
-      "text": "perlambatan"
+      "text": "horizontal"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Lawan kata akselerasi adalah perlambatan. Hati-hati: percepatan justru persamaan katanya.",
     "kind": "antonim",
     "big": true
@@ -29724,11 +29724,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "junior"
+      "text": "ofensif"
      },
      {
       "key": "D",
-      "text": "ofensif"
+      "text": "junior"
      }
     ],
     "answer": "A",
@@ -29746,1480 +29746,1688 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "ofensif"
+      "text": "junior"
      },
      {
       "key": "C",
-      "text": "nadir"
+      "text": "ofensif"
      },
      {
       "key": "D",
-      "text": "junior"
+      "text": "nadir"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Lawan kata zenit adalah nadir.",
     "kind": "antonim",
     "big": true
    },
    {
     "no": 1014,
-    "text": "PENJAHIT : JARUM = DOKTER : …",
+    "text": "PENJAHIT : JARUM = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kokpit"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "B",
-      "text": "perpustakaan"
+      "text": "Dokter : Stetoskop"
      },
      {
       "key": "C",
-      "text": "nelayan"
+      "text": "Pustakawan : Perpustakaan"
      },
      {
       "key": "D",
-      "text": "stetoskop"
+      "text": "Stetoskop : Dokter"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka dokter → stetoskop.",
+    "answer": "B",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, sama seperti dokter → stetoskop. Perhatikan urutannya: Stetoskop : Dokter terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1015,
-    "text": "PENULIS : PENA = FOTOGRAFER : …",
+    "text": "PENULIS : PENA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "dapur"
+      "text": "Hakim : Pengadilan"
      },
      {
       "key": "B",
-      "text": "buah"
+      "text": "Kamera : Fotografer"
      },
      {
       "key": "C",
-      "text": "penjahit"
+      "text": "Seismograf : Getaran gempa"
      },
      {
       "key": "D",
-      "text": "kamera"
+      "text": "Fotografer : Kamera"
      }
     ],
     "answer": "D",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka fotografer → kamera.",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, sama seperti fotografer → kamera. Perhatikan urutannya: Kamera : Fotografer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1016,
-    "text": "DOKTER : STETOSKOP = NELAYAN : …",
+    "text": "DOKTER : STETOSKOP = … : …",
     "options": [
      {
       "key": "A",
-      "text": "bunga"
+      "text": "Hujan deras : Banjir"
      },
      {
       "key": "B",
-      "text": "jala"
+      "text": "Nelayan : Jala"
      },
      {
       "key": "C",
-      "text": "tangan"
+      "text": "Jala : Nelayan"
      },
      {
       "key": "D",
-      "text": "fotografer"
+      "text": "Gesekan : Panas"
      }
     ],
     "answer": "B",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Dokter → stetoskop, maka nelayan → jala.",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Dokter → stetoskop, sama seperti nelayan → jala. Perhatikan urutannya: Jala : Nelayan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1017,
-    "text": "PENJAHIT : JARUM = PENULIS : …",
+    "text": "PENJAHIT : JARUM = … : …",
     "options": [
      {
       "key": "A",
-      "text": "pena"
+      "text": "Termometer : Suhu"
      },
      {
       "key": "B",
-      "text": "tekanan udara"
+      "text": "Pena : Penulis"
      },
      {
       "key": "C",
-      "text": "mobil"
+      "text": "Mangga : Buah"
      },
      {
       "key": "D",
-      "text": "petani"
+      "text": "Penulis : Pena"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka penulis → pena.",
+    "answer": "D",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, sama seperti penulis → pena. Perhatikan urutannya: Pena : Penulis terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1018,
-    "text": "PETANI : CANGKUL = PELUKIS : …",
+    "text": "PETANI : CANGKUL = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kuas"
+      "text": "Kuas : Pelukis"
      },
      {
       "key": "B",
-      "text": "penjahit"
+      "text": "Atap : Rumah"
      },
      {
       "key": "C",
-      "text": "dingin"
+      "text": "Pelukis : Kuas"
      },
      {
       "key": "D",
-      "text": "ular"
+      "text": "Koki : Dapur"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Petani → cangkul, maka pelukis → kuas.",
+    "answer": "C",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Petani → cangkul, sama seperti pelukis → kuas. Perhatikan urutannya: Kuas : Pelukis terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1019,
-    "text": "PENULIS : PENA = DOKTER : …",
+    "text": "PENULIS : PENA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "stetoskop"
+      "text": "Tanah liat : Gerabah"
      },
      {
       "key": "B",
-      "text": "mebel"
+      "text": "Dokter : Stetoskop"
      },
      {
       "key": "C",
-      "text": "petani"
+      "text": "Daun : Pohon"
      },
      {
       "key": "D",
-      "text": "ular"
+      "text": "Stetoskop : Dokter"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka dokter → stetoskop.",
+    "answer": "B",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, sama seperti dokter → stetoskop. Perhatikan urutannya: Stetoskop : Dokter terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1020,
-    "text": "TUKANG KAYU : GERGAJI = NELAYAN : …",
+    "text": "TUKANG KAYU : GERGAJI = … : …",
     "options": [
      {
       "key": "A",
-      "text": "jala"
+      "text": "Terang : Gelap"
      },
      {
       "key": "B",
-      "text": "gelap"
+      "text": "Gerbong : Kereta"
      },
      {
       "key": "C",
-      "text": "penulis"
+      "text": "Jala : Nelayan"
      },
      {
       "key": "D",
-      "text": "suhu"
+      "text": "Nelayan : Jala"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: pekerja dan alat utamanya. Tukang kayu → gergaji, maka nelayan → jala.",
+    "answer": "D",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Tukang kayu → gergaji, sama seperti nelayan → jala. Perhatikan urutannya: Jala : Nelayan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1021,
-    "text": "SUSU : KEJU = KEDELAI : …",
+    "text": "PELUKIS : KUAS = … : …",
     "options": [
      {
       "key": "A",
-      "text": "tempe"
+      "text": "Pena : Penulis"
      },
      {
       "key": "B",
-      "text": "tebu"
+      "text": "Jari : Tangan"
      },
      {
       "key": "C",
-      "text": "apotek"
+      "text": "Biola : Alat musik"
      },
      {
       "key": "D",
-      "text": "penyakit"
+      "text": "Penulis : Pena"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kedelai → tempe.",
+    "answer": "D",
+    "explain": "Hubungannya: pekerja dan alat utamanya. Pelukis → kuas, sama seperti penulis → pena. Perhatikan urutannya: Pena : Penulis terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1022,
-    "text": "KAPAS : BENANG = SUSU : …",
+    "text": "TEBU : GULA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "keju"
+      "text": "Gandum : Roti"
      },
      {
       "key": "B",
-      "text": "mobil"
+      "text": "Roti : Gandum"
      },
      {
       "key": "C",
-      "text": "sesak napas"
+      "text": "Jari : Tangan"
      },
      {
       "key": "D",
-      "text": "pasir"
+      "text": "Tinggi : Rendah"
      }
     ],
     "answer": "A",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Kapas → benang, maka susu → keju.",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Tebu → gula, sama seperti gandum → roti. Perhatikan urutannya: Roti : Gandum terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1023,
-    "text": "SUSU : KEJU = KAPAS : …",
+    "text": "SUSU : KEJU = … : …",
     "options": [
      {
       "key": "A",
-      "text": "bank"
+      "text": "Barometer : Tekanan udara"
      },
      {
       "key": "B",
-      "text": "benang"
+      "text": "Mangga : Buah"
      },
      {
       "key": "C",
-      "text": "kelembapan"
+      "text": "Tempe : Kedelai"
      },
      {
       "key": "D",
-      "text": "tebu"
+      "text": "Kedelai : Tempe"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kapas → benang.",
+    "answer": "D",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, sama seperti kedelai → tempe. Perhatikan urutannya: Tempe : Kedelai terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1024,
-    "text": "PASIR : KACA = SUSU : …",
+    "text": "PASIR : KACA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "gandum"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "B",
-      "text": "perpustakaan"
+      "text": "Kobra : Ular"
      },
      {
       "key": "C",
-      "text": "ikan"
+      "text": "Gerabah : Tanah liat"
      },
      {
       "key": "D",
-      "text": "keju"
+      "text": "Tanah liat : Gerabah"
      }
     ],
     "answer": "D",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka susu → keju.",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, sama seperti tanah liat → gerabah. Perhatikan urutannya: Gerabah : Tanah liat terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1025,
-    "text": "PASIR : KACA = KAYU : …",
+    "text": "GANDUM : ROTI = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kereta"
+      "text": "Susu : Keju"
      },
      {
       "key": "B",
-      "text": "mebel"
+      "text": "Keju : Susu"
      },
      {
       "key": "C",
-      "text": "tanah liat"
+      "text": "Gerbong : Kereta"
      },
      {
       "key": "D",
-      "text": "banjir"
+      "text": "Maju : Mundur"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kayu → mebel.",
+    "answer": "A",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Gandum → roti, sama seperti susu → keju. Perhatikan urutannya: Keju : Susu terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1026,
-    "text": "PASIR : KACA = KEDELAI : …",
+    "text": "SUSU : KEJU = … : …",
     "options": [
      {
       "key": "A",
-      "text": "penyakit"
+      "text": "Penggaris : Panjang"
      },
      {
       "key": "B",
-      "text": "kayu"
+      "text": "Roti : Gandum"
      },
      {
       "key": "C",
-      "text": "tempe"
+      "text": "Gandum : Roti"
      },
      {
       "key": "D",
-      "text": "panjang"
+      "text": "Pelukis : Kuas"
      }
     ],
     "answer": "C",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kedelai → tempe.",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, sama seperti gandum → roti. Perhatikan urutannya: Roti : Gandum terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1027,
-    "text": "TANAH LIAT : GERABAH = GANDUM : …",
+    "text": "SUSU : KEJU = … : …",
     "options": [
      {
       "key": "A",
-      "text": "roti"
+      "text": "Gerbong : Kereta"
      },
      {
       "key": "B",
-      "text": "kuas"
+      "text": "Tebu : Gula"
      },
      {
       "key": "C",
-      "text": "kedelai"
+      "text": "Teller : Bank"
      },
      {
       "key": "D",
-      "text": "berat"
+      "text": "Gula : Tebu"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: bahan dan hasil olahannya. Tanah liat → gerabah, maka gandum → roti.",
+    "answer": "B",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, sama seperti tebu → gula. Perhatikan urutannya: Gula : Tebu terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1028,
-    "text": "HALAMAN : BUKU = GERBONG : …",
+    "text": "KEDELAI : TEMPE = … : …",
     "options": [
      {
       "key": "A",
-      "text": "panjang"
+      "text": "Benang : Kapas"
      },
      {
       "key": "B",
-      "text": "mengantuk"
+      "text": "Kapas : Benang"
      },
      {
       "key": "C",
-      "text": "daun"
+      "text": "Kobra : Ular"
      },
      {
       "key": "D",
-      "text": "kereta"
+      "text": "Pelukis : Kuas"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Halaman → buku, maka gerbong → kereta.",
+    "answer": "B",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Kedelai → tempe, sama seperti kapas → benang. Perhatikan urutannya: Benang : Kapas terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1029,
-    "text": "DAUN : POHON = JARI : …",
+    "text": "KAPAS : BENANG = … : …",
     "options": [
      {
       "key": "A",
-      "text": "gerbong"
+      "text": "Tukang kayu : Gergaji"
      },
      {
       "key": "B",
-      "text": "mebel"
+      "text": "Merkurius : Planet"
      },
      {
       "key": "C",
-      "text": "buah"
+      "text": "Kedelai : Tempe"
      },
      {
       "key": "D",
-      "text": "tangan"
+      "text": "Tempe : Kedelai"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka jari → tangan.",
+    "answer": "C",
+    "explain": "Hubungannya: bahan dan hasil olahannya. Kapas → benang, sama seperti kedelai → tempe. Perhatikan urutannya: Tempe : Kedelai terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1030,
-    "text": "ATAP : RUMAH = KATA : …",
+    "text": "GERBONG : KERETA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "pengadilan"
+      "text": "Timbangan : Berat"
      },
      {
       "key": "B",
-      "text": "suhu"
+      "text": "Kata : Kalimat"
      },
      {
       "key": "C",
-      "text": "kalimat"
+      "text": "Kalimat : Kata"
      },
      {
       "key": "D",
-      "text": "daun"
+      "text": "Tinggi : Rendah"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka kata → kalimat.",
+    "answer": "B",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Gerbong → kereta, sama seperti kata → kalimat. Perhatikan urutannya: Kalimat : Kata terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1031,
-    "text": "KATA : KALIMAT = HALAMAN : …",
+    "text": "KELOPAK : BUNGA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mebel"
+      "text": "Biola : Alat musik"
      },
      {
       "key": "B",
-      "text": "sesak napas"
+      "text": "Daun : Pohon"
      },
      {
       "key": "C",
-      "text": "buku"
+      "text": "Fotografer : Kamera"
      },
      {
       "key": "D",
-      "text": "jari"
+      "text": "Pohon : Daun"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Kata → kalimat, maka halaman → buku.",
+    "answer": "B",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Kelopak → bunga, sama seperti daun → pohon. Perhatikan urutannya: Pohon : Daun terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1032,
-    "text": "KELOPAK : BUNGA = RODA : …",
+    "text": "DAUN : POHON = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mobil"
+      "text": "Roda : Mobil"
      },
      {
       "key": "B",
-      "text": "cangkul"
+      "text": "Virus : Penyakit"
      },
      {
       "key": "C",
-      "text": "kata"
+      "text": "Mobil : Roda"
      },
      {
       "key": "D",
-      "text": "bank"
+      "text": "Penulis : Pena"
      }
     ],
     "answer": "A",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Kelopak → bunga, maka roda → mobil.",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, sama seperti roda → mobil. Perhatikan urutannya: Mobil : Roda terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1033,
-    "text": "ATAP : RUMAH = GERBONG : …",
+    "text": "KELOPAK : BUNGA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kata"
+      "text": "Mobil : Roda"
      },
      {
       "key": "B",
-      "text": "mengantuk"
+      "text": "Speedometer : Kecepatan kendaraan"
      },
      {
       "key": "C",
-      "text": "kereta"
+      "text": "Tanah liat : Gerabah"
      },
      {
       "key": "D",
-      "text": "sekolah"
+      "text": "Roda : Mobil"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka gerbong → kereta.",
+    "answer": "D",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Kelopak → bunga, sama seperti roda → mobil. Perhatikan urutannya: Mobil : Roda terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1034,
-    "text": "DAUN : POHON = GERBONG : …",
+    "text": "GERBONG : KERETA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "gerabah"
+      "text": "Tinggi : Rendah"
      },
      {
       "key": "B",
-      "text": "atap"
+      "text": "Bunga : Kelopak"
      },
      {
       "key": "C",
-      "text": "kereta"
+      "text": "Penggaris : Panjang"
      },
      {
       "key": "D",
-      "text": "gula"
+      "text": "Kelopak : Bunga"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka gerbong → kereta.",
+    "answer": "D",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Gerbong → kereta, sama seperti kelopak → bunga. Perhatikan urutannya: Bunga : Kelopak terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1035,
-    "text": "PUSTAKAWAN : PERPUSTAKAAN = GURU : …",
+    "text": "ATAP : RUMAH = … : …",
     "options": [
      {
       "key": "A",
-      "text": "penyakit"
+      "text": "Mawar : Bunga"
      },
      {
       "key": "B",
-      "text": "sekolah"
+      "text": "Halaman : Buku"
      },
      {
       "key": "C",
-      "text": "planet"
+      "text": "Gesekan : Panas"
      },
      {
       "key": "D",
-      "text": "montir"
+      "text": "Buku : Halaman"
      }
     ],
     "answer": "B",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Pustakawan → perpustakaan, maka guru → sekolah.",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, sama seperti halaman → buku. Perhatikan urutannya: Buku : Halaman terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1036,
-    "text": "APOTEKER : APOTEK = MONTIR : …",
+    "text": "ATAP : RUMAH = … : …",
     "options": [
      {
       "key": "A",
-      "text": "bengkel"
+      "text": "Maju : Mundur"
      },
      {
       "key": "B",
-      "text": "hakim"
+      "text": "Kelopak : Bunga"
      },
      {
       "key": "C",
-      "text": "mebel"
+      "text": "Bunga : Kelopak"
      },
      {
       "key": "D",
-      "text": "malam"
+      "text": "Biola : Alat musik"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Apoteker → apotek, maka montir → bengkel.",
+    "answer": "B",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, sama seperti kelopak → bunga. Perhatikan urutannya: Bunga : Kelopak terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1037,
-    "text": "PILOT : KOKPIT = TELLER : …",
+    "text": "DAUN : POHON = … : …",
     "options": [
      {
       "key": "A",
-      "text": "montir"
+      "text": "Panas : Dingin"
      },
      {
       "key": "B",
-      "text": "sesak napas"
+      "text": "Tangan : Jari"
      },
      {
       "key": "C",
-      "text": "banjir"
+      "text": "Merpati : Burung"
      },
      {
       "key": "D",
-      "text": "bank"
+      "text": "Jari : Tangan"
      }
     ],
     "answer": "D",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka teller → bank.",
+    "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, sama seperti jari → tangan. Perhatikan urutannya: Tangan : Jari terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1038,
-    "text": "GURU : SEKOLAH = TELLER : …",
+    "text": "TELLER : BANK = … : …",
     "options": [
      {
       "key": "A",
-      "text": "bank"
+      "text": "Kokpit : Pilot"
      },
      {
       "key": "B",
-      "text": "ular"
+      "text": "Atap : Rumah"
      },
      {
       "key": "C",
-      "text": "dingin"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "D",
-      "text": "montir"
+      "text": "Siang : Malam"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Guru → sekolah, maka teller → bank.",
+    "answer": "C",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Teller → bank, sama seperti pilot → kokpit. Perhatikan urutannya: Kokpit : Pilot terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1039,
-    "text": "MONTIR : BENGKEL = APOTEKER : …",
+    "text": "MONTIR : BENGKEL = … : …",
     "options": [
      {
       "key": "A",
-      "text": "guru"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "B",
-      "text": "rendah"
+      "text": "Roda : Mobil"
      },
      {
       "key": "C",
-      "text": "apotek"
+      "text": "Kokpit : Pilot"
      },
      {
       "key": "D",
-      "text": "tangan"
+      "text": "Kayu : Mebel"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Montir → bengkel, maka apoteker → apotek.",
+    "answer": "A",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Montir → bengkel, sama seperti pilot → kokpit. Perhatikan urutannya: Kokpit : Pilot terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1040,
-    "text": "PILOT : KOKPIT = MONTIR : …",
+    "text": "GURU : SEKOLAH = … : …",
     "options": [
      {
       "key": "A",
-      "text": "hakim"
+      "text": "Penjahit : Jarum"
      },
      {
       "key": "B",
-      "text": "bengkel"
+      "text": "Pengadilan : Hakim"
      },
      {
       "key": "C",
-      "text": "tempe"
+      "text": "Hakim : Pengadilan"
      },
      {
       "key": "D",
-      "text": "stetoskop"
+      "text": "Polusi udara : Sesak napas"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka montir → bengkel.",
+    "answer": "C",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Guru → sekolah, sama seperti hakim → pengadilan. Perhatikan urutannya: Pengadilan : Hakim terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1041,
-    "text": "HAKIM : PENGADILAN = PUSTAKAWAN : …",
+    "text": "PUSTAKAWAN : PERPUSTAKAAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "gergaji"
+      "text": "Sekolah : Guru"
      },
      {
       "key": "B",
-      "text": "getaran gempa"
+      "text": "Seismograf : Getaran gempa"
      },
      {
       "key": "C",
-      "text": "perpustakaan"
+      "text": "Tukang kayu : Gergaji"
      },
      {
       "key": "D",
-      "text": "koki"
+      "text": "Guru : Sekolah"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: profesi dan tempat kerjanya. Hakim → pengadilan, maka pustakawan → perpustakaan.",
+    "answer": "D",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pustakawan → perpustakaan, sama seperti guru → sekolah. Perhatikan urutannya: Sekolah : Guru terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1042,
-    "text": "POLUSI UDARA : SESAK NAPAS = GESEKAN : …",
+    "text": "PUSTAKAWAN : PERPUSTAKAAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "begadang"
+      "text": "Montir : Bengkel"
      },
      {
       "key": "B",
-      "text": "panas"
+      "text": "Bengkel : Montir"
      },
      {
       "key": "C",
-      "text": "dapur"
+      "text": "Termometer : Suhu"
      },
      {
       "key": "D",
-      "text": "getaran gempa"
+      "text": "Jari : Tangan"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: sebab dan akibatnya. Polusi udara → sesak napas, maka gesekan → panas.",
+    "answer": "A",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pustakawan → perpustakaan, sama seperti montir → bengkel. Perhatikan urutannya: Bengkel : Montir terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1043,
-    "text": "VIRUS : PENYAKIT = BEGADANG : …",
+    "text": "MONTIR : BENGKEL = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mengantuk"
+      "text": "Lebar : Sempit"
      },
      {
       "key": "B",
-      "text": "penggundulan hutan"
+      "text": "Gerbong : Kereta"
      },
      {
       "key": "C",
-      "text": "panjang"
+      "text": "Apoteker : Apotek"
      },
      {
       "key": "D",
-      "text": "mobil"
+      "text": "Apotek : Apoteker"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka begadang → mengantuk.",
+    "answer": "C",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Montir → bengkel, sama seperti apoteker → apotek. Perhatikan urutannya: Apotek : Apoteker terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1044,
-    "text": "KEMARAU PANJANG : KEKERINGAN = HUJAN DERAS : …",
+    "text": "HAKIM : PENGADILAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "bunga"
+      "text": "Atap : Rumah"
      },
      {
       "key": "B",
-      "text": "begadang"
+      "text": "Petani : Cangkul"
      },
      {
       "key": "C",
-      "text": "banjir"
+      "text": "Bengkel : Montir"
      },
      {
       "key": "D",
-      "text": "tekanan udara"
+      "text": "Montir : Bengkel"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: sebab dan akibatnya. Kemarau panjang → kekeringan, maka hujan deras → banjir.",
+    "answer": "D",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Hakim → pengadilan, sama seperti montir → bengkel. Perhatikan urutannya: Bengkel : Montir terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1045,
-    "text": "VIRUS : PENYAKIT = KEMARAU PANJANG : …",
+    "text": "PILOT : KOKPIT = … : …",
     "options": [
      {
       "key": "A",
-      "text": "polusi udara"
+      "text": "Roda : Mobil"
      },
      {
       "key": "B",
-      "text": "kekeringan"
+      "text": "Penggundulan hutan : Longsor"
      },
      {
       "key": "C",
-      "text": "getaran gempa"
+      "text": "Bank : Teller"
      },
      {
       "key": "D",
-      "text": "kecepatan angin"
+      "text": "Teller : Bank"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka kemarau panjang → kekeringan.",
+    "answer": "D",
+    "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, sama seperti teller → bank. Perhatikan urutannya: Bank : Teller terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1046,
-    "text": "BEGADANG : MENGANTUK = POLUSI UDARA : …",
+    "text": "VIRUS : PENYAKIT = … : …",
     "options": [
      {
       "key": "A",
-      "text": "sesak napas"
+      "text": "Kedelai : Tempe"
      },
      {
       "key": "B",
-      "text": "penggundulan hutan"
+      "text": "Longsor : Penggundulan hutan"
      },
      {
       "key": "C",
-      "text": "pengadilan"
+      "text": "Tebu : Gula"
      },
      {
       "key": "D",
-      "text": "malam"
+      "text": "Penggundulan hutan : Longsor"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: sebab dan akibatnya. Begadang → mengantuk, maka polusi udara → sesak napas.",
+    "answer": "D",
+    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, sama seperti penggundulan hutan → longsor. Perhatikan urutannya: Longsor : Penggundulan hutan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1047,
-    "text": "HUJAN DERAS : BANJIR = BEGADANG : …",
+    "text": "GESEKAN : PANAS = … : …",
     "options": [
      {
       "key": "A",
-      "text": "pengadilan"
+      "text": "Kemarau panjang : Kekeringan"
      },
      {
       "key": "B",
-      "text": "gesekan"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "C",
-      "text": "kokpit"
+      "text": "Biola : Alat musik"
      },
      {
       "key": "D",
-      "text": "mengantuk"
+      "text": "Kekeringan : Kemarau panjang"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: sebab dan akibatnya. Hujan deras → banjir, maka begadang → mengantuk.",
+    "answer": "A",
+    "explain": "Hubungannya: sebab dan akibatnya. Gesekan → panas, sama seperti kemarau panjang → kekeringan. Perhatikan urutannya: Kekeringan : Kemarau panjang terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1048,
-    "text": "GESEKAN : PANAS = PENGGUNDULAN HUTAN : …",
+    "text": "HUJAN DERAS : BANJIR = … : …",
     "options": [
      {
       "key": "A",
-      "text": "longsor"
+      "text": "Longsor : Penggundulan hutan"
      },
      {
       "key": "B",
-      "text": "gerabah"
+      "text": "Maju : Mundur"
      },
      {
       "key": "C",
-      "text": "begadang"
+      "text": "Penggundulan hutan : Longsor"
      },
      {
       "key": "D",
-      "text": "bunga"
+      "text": "Anemometer : Kecepatan angin"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: sebab dan akibatnya. Gesekan → panas, maka penggundulan hutan → longsor.",
+    "answer": "C",
+    "explain": "Hubungannya: sebab dan akibatnya. Hujan deras → banjir, sama seperti penggundulan hutan → longsor. Perhatikan urutannya: Longsor : Penggundulan hutan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1049,
-    "text": "SPEEDOMETER : KECEPATAN KENDARAAN = PENGGARIS : …",
+    "text": "VIRUS : PENYAKIT = … : …",
     "options": [
      {
       "key": "A",
-      "text": "gula"
+      "text": "Guru : Sekolah"
      },
      {
       "key": "B",
-      "text": "barometer"
+      "text": "Banjir : Hujan deras"
      },
      {
       "key": "C",
-      "text": "mengantuk"
+      "text": "Hujan deras : Banjir"
      },
      {
       "key": "D",
-      "text": "panjang"
+      "text": "Susu : Keju"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Speedometer → kecepatan kendaraan, maka penggaris → panjang.",
+    "answer": "C",
+    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, sama seperti hujan deras → banjir. Perhatikan urutannya: Banjir : Hujan deras terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1050,
-    "text": "BAROMETER : TEKANAN UDARA = PENGGARIS : …",
+    "text": "GESEKAN : PANAS = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mengantuk"
+      "text": "Penyakit : Virus"
      },
      {
       "key": "B",
-      "text": "panjang"
+      "text": "Seismograf : Getaran gempa"
      },
      {
       "key": "C",
-      "text": "banjir"
+      "text": "Virus : Penyakit"
      },
      {
       "key": "D",
-      "text": "speedometer"
+      "text": "Siang : Malam"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka penggaris → panjang.",
+    "answer": "C",
+    "explain": "Hubungannya: sebab dan akibatnya. Gesekan → panas, sama seperti virus → penyakit. Perhatikan urutannya: Penyakit : Virus terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1051,
-    "text": "SEISMOGRAF : GETARAN GEMPA = BAROMETER : …",
+    "text": "POLUSI UDARA : SESAK NAPAS = … : …",
     "options": [
      {
       "key": "A",
-      "text": "tekanan udara"
+      "text": "Longsor : Penggundulan hutan"
      },
      {
       "key": "B",
-      "text": "termometer"
+      "text": "Penggundulan hutan : Longsor"
      },
      {
       "key": "C",
-      "text": "banjir"
+      "text": "Kapas : Benang"
      },
      {
       "key": "D",
-      "text": "pohon"
+      "text": "Petani : Cangkul"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka barometer → tekanan udara.",
+    "answer": "B",
+    "explain": "Hubungannya: sebab dan akibatnya. Polusi udara → sesak napas, sama seperti penggundulan hutan → longsor. Perhatikan urutannya: Longsor : Penggundulan hutan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1052,
-    "text": "SEISMOGRAF : GETARAN GEMPA = TERMOMETER : …",
+    "text": "VIRUS : PENYAKIT = … : …",
     "options": [
      {
       "key": "A",
-      "text": "sempit"
+      "text": "Kemarau panjang : Kekeringan"
      },
      {
       "key": "B",
-      "text": "timbangan"
+      "text": "Kapas : Benang"
      },
      {
       "key": "C",
-      "text": "rumah"
+      "text": "Kekeringan : Kemarau panjang"
      },
      {
       "key": "D",
-      "text": "suhu"
+      "text": "Siang : Malam"
      }
     ],
-    "answer": "D",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka termometer → suhu.",
+    "answer": "A",
+    "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, sama seperti kemarau panjang → kekeringan. Perhatikan urutannya: Kekeringan : Kemarau panjang terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1053,
-    "text": "BAROMETER : TEKANAN UDARA = TIMBANGAN : …",
+    "text": "HUJAN DERAS : BANJIR = … : …",
     "options": [
      {
       "key": "A",
-      "text": "panas"
+      "text": "Penyakit : Virus"
      },
      {
       "key": "B",
-      "text": "seismograf"
+      "text": "Kayu : Mebel"
      },
      {
       "key": "C",
-      "text": "berat"
+      "text": "Virus : Penyakit"
      },
      {
       "key": "D",
-      "text": "ikan"
+      "text": "Jari : Tangan"
      }
     ],
     "answer": "C",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka timbangan → berat.",
+    "explain": "Hubungannya: sebab dan akibatnya. Hujan deras → banjir, sama seperti virus → penyakit. Perhatikan urutannya: Penyakit : Virus terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1054,
-    "text": "PENGGARIS : PANJANG = SPEEDOMETER : …",
+    "text": "BAROMETER : TEKANAN UDARA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "sekolah"
+      "text": "Virus : Penyakit"
      },
      {
       "key": "B",
-      "text": "termometer"
+      "text": "Getaran gempa : Seismograf"
      },
      {
       "key": "C",
-      "text": "kecepatan kendaraan"
+      "text": "Hiu : Ikan"
      },
      {
       "key": "D",
-      "text": "bank"
+      "text": "Seismograf : Getaran gempa"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Penggaris → panjang, maka speedometer → kecepatan kendaraan.",
+    "answer": "D",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, sama seperti seismograf → getaran gempa. Perhatikan urutannya: Getaran gempa : Seismograf terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1055,
-    "text": "HIGROMETER : KELEMBAPAN = SPEEDOMETER : …",
+    "text": "SEISMOGRAF : GETARAN GEMPA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "dingin"
+      "text": "Hiu : Ikan"
      },
      {
       "key": "B",
-      "text": "gergaji"
+      "text": "Tekanan udara : Barometer"
      },
      {
       "key": "C",
-      "text": "kecepatan kendaraan"
+      "text": "Barometer : Tekanan udara"
      },
      {
       "key": "D",
-      "text": "penggaris"
+      "text": "Kata : Kalimat"
      }
     ],
     "answer": "C",
-    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Higrometer → kelembapan, maka speedometer → kecepatan kendaraan.",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, sama seperti barometer → tekanan udara. Perhatikan urutannya: Tekanan udara : Barometer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1056,
-    "text": "BAYAM : SAYURAN = HIU : …",
+    "text": "SPEEDOMETER : KECEPATAN KENDARAAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "merpati"
+      "text": "Berat : Timbangan"
      },
      {
       "key": "B",
-      "text": "gerabah"
+      "text": "Timbangan : Berat"
      },
      {
       "key": "C",
-      "text": "ikan"
+      "text": "Koki : Dapur"
      },
      {
       "key": "D",
-      "text": "kalimat"
+      "text": "Biola : Alat musik"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka hiu → ikan.",
+    "answer": "B",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Speedometer → kecepatan kendaraan, sama seperti timbangan → berat. Perhatikan urutannya: Berat : Timbangan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1057,
-    "text": "BAYAM : SAYURAN = BIOLA : …",
+    "text": "BAROMETER : TEKANAN UDARA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "alat musik"
+      "text": "Guru : Sekolah"
      },
      {
       "key": "B",
-      "text": "gergaji"
+      "text": "Termometer : Suhu"
      },
      {
       "key": "C",
-      "text": "mawar"
+      "text": "Suhu : Termometer"
      },
      {
       "key": "D",
-      "text": "rumah"
+      "text": "Jari : Tangan"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka biola → alat musik.",
+    "answer": "B",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, sama seperti termometer → suhu. Perhatikan urutannya: Suhu : Termometer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1058,
-    "text": "BIOLA : ALAT MUSIK = HIU : …",
+    "text": "SEISMOGRAF : GETARAN GEMPA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "panjang"
+      "text": "Suhu : Termometer"
      },
      {
       "key": "B",
-      "text": "ikan"
+      "text": "Merpati : Burung"
      },
      {
       "key": "C",
-      "text": "mangga"
+      "text": "Nelayan : Jala"
      },
      {
       "key": "D",
-      "text": "pena"
+      "text": "Termometer : Suhu"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: anggota dan golongannya. Biola → alat musik, maka hiu → ikan.",
+    "answer": "D",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, sama seperti termometer → suhu. Perhatikan urutannya: Suhu : Termometer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1059,
-    "text": "MERPATI : BURUNG = MERKURIUS : …",
+    "text": "SPEEDOMETER : KECEPATAN KENDARAAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "roti"
+      "text": "Hakim : Pengadilan"
      },
      {
       "key": "B",
-      "text": "planet"
+      "text": "Termometer : Suhu"
      },
      {
       "key": "C",
-      "text": "stetoskop"
+      "text": "Suhu : Termometer"
      },
      {
       "key": "D",
-      "text": "mangga"
+      "text": "Montir : Bengkel"
      }
     ],
     "answer": "B",
-    "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka merkurius → planet.",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Speedometer → kecepatan kendaraan, sama seperti termometer → suhu. Perhatikan urutannya: Suhu : Termometer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1060,
-    "text": "HIU : IKAN = MERPATI : …",
+    "text": "TERMOMETER : SUHU = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mangga"
+      "text": "Merpati : Burung"
      },
      {
       "key": "B",
-      "text": "tempe"
+      "text": "Kecepatan kendaraan : Speedometer"
      },
      {
       "key": "C",
-      "text": "burung"
+      "text": "Speedometer : Kecepatan kendaraan"
      },
      {
       "key": "D",
-      "text": "bengkel"
+      "text": "Gerbong : Kereta"
      }
     ],
     "answer": "C",
-    "explain": "Hubungannya: anggota dan golongannya. Hiu → ikan, maka merpati → burung.",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Termometer → suhu, sama seperti speedometer → kecepatan kendaraan. Perhatikan urutannya: Kecepatan kendaraan : Speedometer terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1061,
-    "text": "MERPATI : BURUNG = KOBRA : …",
+    "text": "ANEMOMETER : KECEPATAN ANGIN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kelembapan"
+      "text": "Fotografer : Kamera"
      },
      {
       "key": "B",
-      "text": "rumah"
+      "text": "Berat : Timbangan"
      },
      {
       "key": "C",
-      "text": "bayam"
+      "text": "Tanah liat : Gerabah"
      },
      {
       "key": "D",
-      "text": "ular"
+      "text": "Timbangan : Berat"
      }
     ],
     "answer": "D",
-    "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka kobra → ular.",
+    "explain": "Hubungannya: alat ukur dan besaran yang diukur. Anemometer → kecepatan angin, sama seperti timbangan → berat. Perhatikan urutannya: Berat : Timbangan terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1062,
-    "text": "BAYAM : SAYURAN = MERKURIUS : …",
+    "text": "BAYAM : SAYURAN = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mawar"
+      "text": "Pilot : Kokpit"
      },
      {
       "key": "B",
-      "text": "planet"
+      "text": "Ikan : Hiu"
      },
      {
       "key": "C",
-      "text": "pena"
+      "text": "Termometer : Suhu"
      },
      {
       "key": "D",
-      "text": "mobil"
+      "text": "Hiu : Ikan"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka merkurius → planet.",
+    "answer": "D",
+    "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, sama seperti hiu → ikan. Perhatikan urutannya: Ikan : Hiu terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1063,
-    "text": "SIANG : MALAM = LEBAR : …",
+    "text": "MAWAR : BUNGA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "rumah"
+      "text": "Hiu : Ikan"
      },
      {
       "key": "B",
-      "text": "burung"
+      "text": "Ikan : Hiu"
      },
      {
       "key": "C",
-      "text": "sempit"
+      "text": "Kaya : Miskin"
      },
      {
       "key": "D",
-      "text": "kaya"
+      "text": "Guru : Sekolah"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: kata dan lawan katanya. Siang → malam, maka lebar → sempit.",
+    "answer": "A",
+    "explain": "Hubungannya: anggota dan golongannya. Mawar → bunga, sama seperti hiu → ikan. Perhatikan urutannya: Ikan : Hiu terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1064,
-    "text": "KAYA : MISKIN = MAJU : …",
+    "text": "MERKURIUS : PLANET = … : …",
     "options": [
      {
       "key": "A",
-      "text": "rumah"
+      "text": "Merpati : Burung"
      },
      {
       "key": "B",
-      "text": "mundur"
+      "text": "Fotografer : Kamera"
      },
      {
       "key": "C",
-      "text": "terang"
+      "text": "Burung : Merpati"
      },
      {
       "key": "D",
-      "text": "benang"
+      "text": "Maju : Mundur"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka maju → mundur.",
+    "answer": "A",
+    "explain": "Hubungannya: anggota dan golongannya. Merkurius → planet, sama seperti merpati → burung. Perhatikan urutannya: Burung : Merpati terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1065,
-    "text": "TERANG : GELAP = LEBAR : …",
+    "text": "MAWAR : BUNGA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "kaca"
+      "text": "Tanah liat : Gerabah"
      },
      {
       "key": "B",
-      "text": "mengantuk"
+      "text": "Mangga : Buah"
      },
      {
       "key": "C",
-      "text": "sempit"
+      "text": "Buah : Mangga"
      },
      {
       "key": "D",
-      "text": "maju"
+      "text": "Jari : Tangan"
      }
     ],
-    "answer": "C",
-    "explain": "Hubungannya: kata dan lawan katanya. Terang → gelap, maka lebar → sempit.",
+    "answer": "B",
+    "explain": "Hubungannya: anggota dan golongannya. Mawar → bunga, sama seperti mangga → buah. Perhatikan urutannya: Buah : Mangga terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1066,
-    "text": "TINGGI : RENDAH = LEBAR : …",
+    "text": "MANGGA : BUAH = … : …",
     "options": [
      {
       "key": "A",
-      "text": "sempit"
+      "text": "Kata : Kalimat"
      },
      {
       "key": "B",
-      "text": "stetoskop"
+      "text": "Maju : Mundur"
      },
      {
       "key": "C",
-      "text": "kaya"
+      "text": "Mawar : Bunga"
      },
      {
       "key": "D",
-      "text": "mobil"
+      "text": "Bunga : Mawar"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka lebar → sempit.",
+    "answer": "C",
+    "explain": "Hubungannya: anggota dan golongannya. Mangga → buah, sama seperti mawar → bunga. Perhatikan urutannya: Bunga : Mawar terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1067,
-    "text": "KAYA : MISKIN = PANAS : …",
+    "text": "MANGGA : BUAH = … : …",
     "options": [
      {
       "key": "A",
-      "text": "lebar"
+      "text": "Kedelai : Tempe"
      },
      {
       "key": "B",
-      "text": "dingin"
+      "text": "Planet : Merkurius"
      },
      {
       "key": "C",
-      "text": "buku"
+      "text": "Merkurius : Planet"
      },
      {
       "key": "D",
-      "text": "kelembapan"
+      "text": "Anemometer : Kecepatan angin"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka panas → dingin.",
+    "answer": "C",
+    "explain": "Hubungannya: anggota dan golongannya. Mangga → buah, sama seperti merkurius → planet. Perhatikan urutannya: Planet : Merkurius terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1068,
-    "text": "TINGGI : RENDAH = MAJU : …",
+    "text": "MAWAR : BUNGA = … : …",
     "options": [
      {
       "key": "A",
-      "text": "mundur"
+      "text": "Dokter : Stetoskop"
      },
      {
       "key": "B",
-      "text": "ular"
+      "text": "Kobra : Ular"
      },
      {
       "key": "C",
-      "text": "kekeringan"
+      "text": "Ular : Kobra"
      },
      {
       "key": "D",
-      "text": "panas"
+      "text": "Virus : Penyakit"
      }
     ],
-    "answer": "A",
-    "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka maju → mundur.",
+    "answer": "B",
+    "explain": "Hubungannya: anggota dan golongannya. Mawar → bunga, sama seperti kobra → ular. Perhatikan urutannya: Ular : Kobra terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1069,
-    "text": "MAJU : MUNDUR = SIANG : …",
+    "text": "MERKURIUS : PLANET = … : …",
     "options": [
      {
       "key": "A",
-      "text": "suhu"
+      "text": "Hiu : Ikan"
      },
      {
       "key": "B",
-      "text": "malam"
+      "text": "Halaman : Buku"
      },
      {
       "key": "C",
-      "text": "panas"
+      "text": "Ikan : Hiu"
      },
      {
       "key": "D",
-      "text": "ikan"
+      "text": "Tinggi : Rendah"
      }
     ],
-    "answer": "B",
-    "explain": "Hubungannya: kata dan lawan katanya. Maju → mundur, maka siang → malam.",
+    "answer": "A",
+    "explain": "Hubungannya: anggota dan golongannya. Merkurius → planet, sama seperti hiu → ikan. Perhatikan urutannya: Ikan : Hiu terbalik, jadi salah.",
     "kind": "analogi",
     "big": true
    },
    {
     "no": 1070,
+    "text": "KAYA : MISKIN = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dingin : Panas"
+     },
+     {
+      "key": "B",
+      "text": "Panas : Dingin"
+     },
+     {
+      "key": "C",
+      "text": "Tebu : Gula"
+     },
+     {
+      "key": "D",
+      "text": "Kobra : Ular"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, sama seperti panas → dingin. Perhatikan urutannya: Dingin : Panas terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1071,
+    "text": "LEBAR : SEMPIT = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Apoteker : Apotek"
+     },
+     {
+      "key": "B",
+      "text": "Halaman : Buku"
+     },
+     {
+      "key": "C",
+      "text": "Maju : Mundur"
+     },
+     {
+      "key": "D",
+      "text": "Mundur : Maju"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: kata dan lawan katanya. Lebar → sempit, sama seperti maju → mundur. Perhatikan urutannya: Mundur : Maju terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1072,
+    "text": "SIANG : MALAM = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Pasir : Kaca"
+     },
+     {
+      "key": "B",
+      "text": "Tinggi : Rendah"
+     },
+     {
+      "key": "C",
+      "text": "Tukang kayu : Gergaji"
+     },
+     {
+      "key": "D",
+      "text": "Rendah : Tinggi"
+     }
+    ],
+    "answer": "B",
+    "explain": "Hubungannya: kata dan lawan katanya. Siang → malam, sama seperti tinggi → rendah. Perhatikan urutannya: Rendah : Tinggi terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1073,
+    "text": "SIANG : MALAM = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sempit : Lebar"
+     },
+     {
+      "key": "B",
+      "text": "Daun : Pohon"
+     },
+     {
+      "key": "C",
+      "text": "Kedelai : Tempe"
+     },
+     {
+      "key": "D",
+      "text": "Lebar : Sempit"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: kata dan lawan katanya. Siang → malam, sama seperti lebar → sempit. Perhatikan urutannya: Sempit : Lebar terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1074,
+    "text": "PANAS : DINGIN = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Miskin : Kaya"
+     },
+     {
+      "key": "B",
+      "text": "Merkurius : Planet"
+     },
+     {
+      "key": "C",
+      "text": "Mangga : Buah"
+     },
+     {
+      "key": "D",
+      "text": "Kaya : Miskin"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: kata dan lawan katanya. Panas → dingin, sama seperti kaya → miskin. Perhatikan urutannya: Miskin : Kaya terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1075,
+    "text": "PANAS : DINGIN = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Mawar : Bunga"
+     },
+     {
+      "key": "B",
+      "text": "Mundur : Maju"
+     },
+     {
+      "key": "C",
+      "text": "Maju : Mundur"
+     },
+     {
+      "key": "D",
+      "text": "Kobra : Ular"
+     }
+    ],
+    "answer": "C",
+    "explain": "Hubungannya: kata dan lawan katanya. Panas → dingin, sama seperti maju → mundur. Perhatikan urutannya: Mundur : Maju terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1076,
+    "text": "LEBAR : SEMPIT = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rendah : Tinggi"
+     },
+     {
+      "key": "B",
+      "text": "Penggaris : Panjang"
+     },
+     {
+      "key": "C",
+      "text": "Susu : Keju"
+     },
+     {
+      "key": "D",
+      "text": "Tinggi : Rendah"
+     }
+    ],
+    "answer": "D",
+    "explain": "Hubungannya: kata dan lawan katanya. Lebar → sempit, sama seperti tinggi → rendah. Perhatikan urutannya: Rendah : Tinggi terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1077,
+    "text": "TERANG : GELAP = … : …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lebar : Sempit"
+     },
+     {
+      "key": "B",
+      "text": "Sempit : Lebar"
+     },
+     {
+      "key": "C",
+      "text": "Kedelai : Tempe"
+     },
+     {
+      "key": "D",
+      "text": "Roda : Mobil"
+     }
+    ],
+    "answer": "A",
+    "explain": "Hubungannya: kata dan lawan katanya. Terang → gelap, sama seperti lebar → sempit. Perhatikan urutannya: Sempit : Lebar terbalik, jadi salah.",
+    "kind": "analogi",
+    "big": true
+   },
+   {
+    "no": 1078,
     "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Tidak ada pelamar yang lulus tes tertulis yang termasuk pelamar yang gugur di seleksi berkas.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31232,11 +31440,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Semua pelamar yang gugur di seleksi berkas adalah peserta tahap wawancara."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua pelamar yang gugur di seleksi berkas adalah peserta tahap wawancara."
      }
     ],
     "answer": "A",
@@ -31244,82 +31452,82 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1071,
-    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Sari adalah salah satu peserta tahap wawancara.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1079,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Nia adalah salah satu peserta tahap wawancara.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Nia adalah pelamar yang lulus tes tertulis."
      },
      {
       "key": "B",
-      "text": "Semua pelamar yang lulus tes tertulis adalah Sari."
+      "text": "Semua pelamar yang lulus tes tertulis adalah Nia."
      },
      {
       "key": "C",
-      "text": "Sari adalah pelamar yang lulus tes tertulis."
-     },
-     {
-      "key": "D",
-      "text": "Sari bukan pelamar yang lulus tes tertulis."
-     }
-    ],
-    "answer": "C",
-    "explain": "Sari termasuk peserta tahap wawancara, dan semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Jadi Sari pasti pelamar yang lulus tes tertulis.",
-    "kind": "logika"
-   },
-   {
-    "no": 1072,
-    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Hendra bukan pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Hendra adalah pelamar yang gugur di seleksi berkas."
-     },
-     {
-      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "C",
-      "text": "Hendra adalah peserta tahap wawancara."
-     },
-     {
       "key": "D",
-      "text": "Hendra bukan peserta tahap wawancara."
-     }
-    ],
-    "answer": "D",
-    "explain": "Setiap peserta tahap wawancara pasti pelamar yang lulus tes tertulis. Karena Hendra bukan pelamar yang lulus tes tertulis, Hendra pasti bukan peserta tahap wawancara. Apakah Hendra termasuk pelamar yang gugur di seleksi berkas tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1073,
-    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Sari adalah pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Sari bukan peserta tahap wawancara."
-     },
-     {
-      "key": "C",
-      "text": "Sari adalah pelamar yang gugur di seleksi berkas."
-     },
-     {
-      "key": "D",
-      "text": "Sari adalah peserta tahap wawancara."
+      "text": "Nia bukan pelamar yang lulus tes tertulis."
      }
     ],
     "answer": "A",
-    "explain": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis, tetapi tidak semua pelamar yang lulus tes tertulis pasti peserta tahap wawancara. Jadi status Sari sebagai peserta tahap wawancara tidak bisa dipastikan.",
+    "explain": "Nia termasuk peserta tahap wawancara, dan semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Jadi Nia pasti pelamar yang lulus tes tertulis.",
     "kind": "logika"
    },
    {
-    "no": 1074,
+    "no": 1080,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Rina bukan pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina adalah pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "B",
+      "text": "Rina bukan peserta tahap wawancara."
+     },
+     {
+      "key": "C",
+      "text": "Rina adalah peserta tahap wawancara."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap peserta tahap wawancara pasti pelamar yang lulus tes tertulis. Karena Rina bukan pelamar yang lulus tes tertulis, Rina pasti bukan peserta tahap wawancara. Apakah Rina termasuk pelamar yang gugur di seleksi berkas tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1081,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Budi adalah pelamar yang lulus tes tertulis.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi adalah pelamar yang gugur di seleksi berkas."
+     },
+     {
+      "key": "B",
+      "text": "Budi adalah peserta tahap wawancara."
+     },
+     {
+      "key": "C",
+      "text": "Budi bukan peserta tahap wawancara."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis, tetapi tidak semua pelamar yang lulus tes tertulis pasti peserta tahap wawancara. Jadi status Budi sebagai peserta tahap wawancara tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1082,
     "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Semua pelamar yang lulus tes tertulis wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31332,119 +31540,119 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua peserta tahap wawancara wajib hadir pada apel pagi."
      },
      {
       "key": "D",
-      "text": "Semua peserta tahap wawancara wajib hadir pada apel pagi."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Peserta tahap wawancara termasuk pelamar yang lulus tes tertulis, dan semua pelamar yang lulus tes tertulis wajib hadir. Jadi semua peserta tahap wawancara juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1075,
+    "no": 1083,
     "text": "Semua anggota tim audit adalah karyawan bersertifikat. Tidak ada karyawan bersertifikat yang termasuk karyawan magang.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua karyawan magang adalah anggota tim audit."
-     },
-     {
-      "key": "B",
-      "text": "Tidak ada anggota tim audit yang termasuk karyawan magang."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "Semua karyawan magang adalah anggota tim audit."
+     },
+     {
+      "key": "C",
       "text": "Sebagian anggota tim audit termasuk karyawan magang."
+     },
+     {
+      "key": "D",
+      "text": "Tidak ada anggota tim audit yang termasuk karyawan magang."
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Anggota tim audit pasti termasuk karyawan bersertifikat, dan tidak ada karyawan bersertifikat yang termasuk karyawan magang. Jadi tidak ada anggota tim audit yang termasuk karyawan magang.",
     "kind": "logika"
    },
    {
-    "no": 1076,
-    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Lina adalah salah satu anggota tim audit.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1084,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Yusuf adalah salah satu anggota tim audit.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua karyawan bersertifikat adalah Lina."
+      "text": "Yusuf bukan karyawan bersertifikat."
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Yusuf adalah karyawan bersertifikat."
      },
      {
       "key": "C",
-      "text": "Lina bukan karyawan bersertifikat."
-     },
-     {
-      "key": "D",
-      "text": "Lina adalah karyawan bersertifikat."
-     }
-    ],
-    "answer": "D",
-    "explain": "Lina termasuk anggota tim audit, dan semua anggota tim audit adalah karyawan bersertifikat. Jadi Lina pasti karyawan bersertifikat.",
-    "kind": "logika"
-   },
-   {
-    "no": 1077,
-    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Andi bukan karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Andi adalah karyawan magang."
-     },
-     {
-      "key": "C",
-      "text": "Andi adalah anggota tim audit."
-     },
-     {
-      "key": "D",
-      "text": "Andi bukan anggota tim audit."
-     }
-    ],
-    "answer": "D",
-    "explain": "Setiap anggota tim audit pasti karyawan bersertifikat. Karena Andi bukan karyawan bersertifikat, Andi pasti bukan anggota tim audit. Apakah Andi termasuk karyawan magang tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1078,
-    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Hendra adalah karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Hendra adalah karyawan magang."
-     },
-     {
-      "key": "B",
-      "text": "Hendra bukan anggota tim audit."
-     },
-     {
-      "key": "C",
-      "text": "Hendra adalah anggota tim audit."
+      "text": "Semua karyawan bersertifikat adalah Yusuf."
      },
      {
       "key": "D",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "D",
-    "explain": "Semua anggota tim audit adalah karyawan bersertifikat, tetapi tidak semua karyawan bersertifikat pasti anggota tim audit. Jadi status Hendra sebagai anggota tim audit tidak bisa dipastikan.",
+    "answer": "B",
+    "explain": "Yusuf termasuk anggota tim audit, dan semua anggota tim audit adalah karyawan bersertifikat. Jadi Yusuf pasti karyawan bersertifikat.",
     "kind": "logika"
    },
    {
-    "no": 1079,
+    "no": 1085,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Yusuf bukan karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf adalah karyawan magang."
+     },
+     {
+      "key": "C",
+      "text": "Yusuf adalah anggota tim audit."
+     },
+     {
+      "key": "D",
+      "text": "Yusuf bukan anggota tim audit."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap anggota tim audit pasti karyawan bersertifikat. Karena Yusuf bukan karyawan bersertifikat, Yusuf pasti bukan anggota tim audit. Apakah Yusuf termasuk karyawan magang tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1086,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Sari adalah karyawan bersertifikat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari adalah karyawan magang."
+     },
+     {
+      "key": "B",
+      "text": "Sari bukan anggota tim audit."
+     },
+     {
+      "key": "C",
+      "text": "Sari adalah anggota tim audit."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua anggota tim audit adalah karyawan bersertifikat, tetapi tidak semua karyawan bersertifikat pasti anggota tim audit. Jadi status Sari sebagai anggota tim audit tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1087,
     "text": "Semua anggota tim audit adalah karyawan bersertifikat. Semua karyawan bersertifikat wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31453,111 +31661,111 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua anggota tim audit wajib hadir pada apel pagi."
      },
      {
       "key": "C",
-      "text": "Semua yang wajib hadir pada apel pagi adalah anggota tim audit."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Semua anggota tim audit wajib hadir pada apel pagi."
+      "text": "Semua yang wajib hadir pada apel pagi adalah anggota tim audit."
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Anggota tim audit termasuk karyawan bersertifikat, dan semua karyawan bersertifikat wajib hadir. Jadi semua anggota tim audit juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1080,
+    "no": 1088,
     "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Tidak ada pegawai yang mengikuti pelatihan anti-korupsi yang termasuk tamu kantor.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak ada pegawai divisi keuangan yang termasuk tamu kantor."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
-      "text": "Semua tamu kantor adalah pegawai divisi keuangan."
+      "text": "Tidak ada pegawai divisi keuangan yang termasuk tamu kantor."
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua tamu kantor adalah pegawai divisi keuangan."
      },
      {
       "key": "D",
       "text": "Sebagian pegawai divisi keuangan termasuk tamu kantor."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Pegawai divisi keuangan pasti termasuk pegawai yang mengikuti pelatihan anti-korupsi, dan tidak ada pegawai yang mengikuti pelatihan anti-korupsi yang termasuk tamu kantor. Jadi tidak ada pegawai divisi keuangan yang termasuk tamu kantor.",
     "kind": "logika"
    },
    {
-    "no": 1081,
-    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Yusuf adalah salah satu pegawai divisi keuangan.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1089,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Andi adalah salah satu pegawai divisi keuangan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Andi adalah pegawai yang mengikuti pelatihan anti-korupsi."
      },
      {
       "key": "B",
-      "text": "Yusuf adalah pegawai yang mengikuti pelatihan anti-korupsi."
+      "text": "Andi bukan pegawai yang mengikuti pelatihan anti-korupsi."
      },
      {
       "key": "C",
-      "text": "Semua pegawai yang mengikuti pelatihan anti-korupsi adalah Yusuf."
+      "text": "Semua pegawai yang mengikuti pelatihan anti-korupsi adalah Andi."
      },
      {
       "key": "D",
-      "text": "Yusuf bukan pegawai yang mengikuti pelatihan anti-korupsi."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "B",
-    "explain": "Yusuf termasuk pegawai divisi keuangan, dan semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Jadi Yusuf pasti pegawai yang mengikuti pelatihan anti-korupsi.",
+    "answer": "A",
+    "explain": "Andi termasuk pegawai divisi keuangan, dan semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Jadi Andi pasti pegawai yang mengikuti pelatihan anti-korupsi.",
     "kind": "logika"
    },
    {
-    "no": 1082,
-    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Fajar bukan pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1090,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Yusuf bukan pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Fajar adalah pegawai divisi keuangan."
+      "text": "Yusuf adalah tamu kantor."
      },
      {
       "key": "B",
-      "text": "Fajar adalah tamu kantor."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
-      "text": "Fajar bukan pegawai divisi keuangan."
+      "text": "Yusuf bukan pegawai divisi keuangan."
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Yusuf adalah pegawai divisi keuangan."
      }
     ],
     "answer": "C",
-    "explain": "Setiap pegawai divisi keuangan pasti pegawai yang mengikuti pelatihan anti-korupsi. Karena Fajar bukan pegawai yang mengikuti pelatihan anti-korupsi, Fajar pasti bukan pegawai divisi keuangan. Apakah Fajar termasuk tamu kantor tidak bisa dipastikan.",
+    "explain": "Setiap pegawai divisi keuangan pasti pegawai yang mengikuti pelatihan anti-korupsi. Karena Yusuf bukan pegawai yang mengikuti pelatihan anti-korupsi, Yusuf pasti bukan pegawai divisi keuangan. Apakah Yusuf termasuk tamu kantor tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1083,
-    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Maya adalah pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1091,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Nia adalah pegawai yang mengikuti pelatihan anti-korupsi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Maya adalah tamu kantor."
+      "text": "Nia adalah pegawai divisi keuangan."
      },
      {
       "key": "B",
-      "text": "Maya adalah pegawai divisi keuangan."
+      "text": "Nia bukan pegawai divisi keuangan."
      },
      {
       "key": "C",
-      "text": "Maya bukan pegawai divisi keuangan."
+      "text": "Nia adalah tamu kantor."
      },
      {
       "key": "D",
@@ -31565,11 +31773,11 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi, tetapi tidak semua pegawai yang mengikuti pelatihan anti-korupsi pasti pegawai divisi keuangan. Jadi status Maya sebagai pegawai divisi keuangan tidak bisa dipastikan.",
+    "explain": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi, tetapi tidak semua pegawai yang mengikuti pelatihan anti-korupsi pasti pegawai divisi keuangan. Jadi status Nia sebagai pegawai divisi keuangan tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1084,
+    "no": 1092,
     "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Semua pegawai yang mengikuti pelatihan anti-korupsi wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31578,98 +31786,98 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Semua yang wajib hadir pada apel pagi adalah pegawai divisi keuangan."
+      "text": "Semua pegawai divisi keuangan wajib hadir pada apel pagi."
      },
      {
       "key": "C",
-      "text": "Sebagian pegawai divisi keuangan tidak wajib hadir pada apel pagi."
+      "text": "Semua yang wajib hadir pada apel pagi adalah pegawai divisi keuangan."
      },
      {
       "key": "D",
-      "text": "Semua pegawai divisi keuangan wajib hadir pada apel pagi."
+      "text": "Sebagian pegawai divisi keuangan tidak wajib hadir pada apel pagi."
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Pegawai divisi keuangan termasuk pegawai yang mengikuti pelatihan anti-korupsi, dan semua pegawai yang mengikuti pelatihan anti-korupsi wajib hadir. Jadi semua pegawai divisi keuangan juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1085,
+    "no": 1093,
     "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Tidak ada mahasiswa dengan IPK di atas 3,5 yang termasuk mahasiswa yang cuti akademik.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua mahasiswa yang cuti akademik adalah mahasiswa penerima beasiswa."
      },
      {
       "key": "B",
-      "text": "Sebagian mahasiswa penerima beasiswa termasuk mahasiswa yang cuti akademik."
-     },
-     {
-      "key": "C",
       "text": "Tidak ada mahasiswa penerima beasiswa yang termasuk mahasiswa yang cuti akademik."
      },
      {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
       "key": "D",
-      "text": "Semua mahasiswa yang cuti akademik adalah mahasiswa penerima beasiswa."
+      "text": "Sebagian mahasiswa penerima beasiswa termasuk mahasiswa yang cuti akademik."
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Mahasiswa penerima beasiswa pasti termasuk mahasiswa dengan IPK di atas 3,5, dan tidak ada mahasiswa dengan IPK di atas 3,5 yang termasuk mahasiswa yang cuti akademik. Jadi tidak ada mahasiswa penerima beasiswa yang termasuk mahasiswa yang cuti akademik.",
     "kind": "logika"
    },
    {
-    "no": 1086,
-    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Fajar adalah salah satu mahasiswa penerima beasiswa.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1094,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Hendra adalah salah satu mahasiswa penerima beasiswa.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua mahasiswa dengan IPK di atas 3,5 adalah Fajar."
-     },
-     {
-      "key": "B",
-      "text": "Fajar adalah mahasiswa dengan IPK di atas 3,5."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
+      "key": "B",
+      "text": "Hendra adalah mahasiswa dengan IPK di atas 3,5."
+     },
+     {
+      "key": "C",
+      "text": "Semua mahasiswa dengan IPK di atas 3,5 adalah Hendra."
+     },
+     {
       "key": "D",
-      "text": "Fajar bukan mahasiswa dengan IPK di atas 3,5."
+      "text": "Hendra bukan mahasiswa dengan IPK di atas 3,5."
      }
     ],
     "answer": "B",
-    "explain": "Fajar termasuk mahasiswa penerima beasiswa, dan semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Jadi Fajar pasti mahasiswa dengan IPK di atas 3,5.",
+    "explain": "Hendra termasuk mahasiswa penerima beasiswa, dan semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Jadi Hendra pasti mahasiswa dengan IPK di atas 3,5.",
     "kind": "logika"
    },
    {
-    "no": 1087,
-    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Maya bukan mahasiswa dengan IPK di atas 3,5.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1095,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Andi bukan mahasiswa dengan IPK di atas 3,5.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Maya adalah mahasiswa yang cuti akademik."
+      "text": "Andi adalah mahasiswa penerima beasiswa."
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Andi adalah mahasiswa yang cuti akademik."
      },
      {
       "key": "C",
-      "text": "Maya bukan mahasiswa penerima beasiswa."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Maya adalah mahasiswa penerima beasiswa."
+      "text": "Andi bukan mahasiswa penerima beasiswa."
      }
     ],
-    "answer": "C",
-    "explain": "Setiap mahasiswa penerima beasiswa pasti mahasiswa dengan IPK di atas 3,5. Karena Maya bukan mahasiswa dengan IPK di atas 3,5, Maya pasti bukan mahasiswa penerima beasiswa. Apakah Maya termasuk mahasiswa yang cuti akademik tidak bisa dipastikan.",
+    "answer": "D",
+    "explain": "Setiap mahasiswa penerima beasiswa pasti mahasiswa dengan IPK di atas 3,5. Karena Andi bukan mahasiswa dengan IPK di atas 3,5, Andi pasti bukan mahasiswa penerima beasiswa. Apakah Andi termasuk mahasiswa yang cuti akademik tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1088,
+    "no": 1096,
     "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Yusuf adalah mahasiswa dengan IPK di atas 3,5.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31678,7 +31886,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Yusuf adalah mahasiswa yang cuti akademik."
+      "text": "Yusuf adalah mahasiswa penerima beasiswa."
      },
      {
       "key": "C",
@@ -31686,7 +31894,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Yusuf adalah mahasiswa penerima beasiswa."
+      "text": "Yusuf adalah mahasiswa yang cuti akademik."
      }
     ],
     "answer": "A",
@@ -31694,57 +31902,57 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1089,
+    "no": 1097,
     "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Semua mahasiswa dengan IPK di atas 3,5 wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua mahasiswa penerima beasiswa wajib hadir pada apel pagi."
+      "text": "Semua yang wajib hadir pada apel pagi adalah mahasiswa penerima beasiswa."
      },
      {
       "key": "B",
-      "text": "Sebagian mahasiswa penerima beasiswa tidak wajib hadir pada apel pagi."
+      "text": "Semua mahasiswa penerima beasiswa wajib hadir pada apel pagi."
      },
      {
       "key": "C",
-      "text": "Semua yang wajib hadir pada apel pagi adalah mahasiswa penerima beasiswa."
+      "text": "Sebagian mahasiswa penerima beasiswa tidak wajib hadir pada apel pagi."
      },
      {
       "key": "D",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Mahasiswa penerima beasiswa termasuk mahasiswa dengan IPK di atas 3,5, dan semua mahasiswa dengan IPK di atas 3,5 wajib hadir. Jadi semua mahasiswa penerima beasiswa juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1090,
+    "no": 1098,
     "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Tidak ada mesin yang diperiksa setiap bulan yang termasuk mesin yang sudah dihapus dari inventaris.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak ada mesin di gedung A yang termasuk mesin yang sudah dihapus dari inventaris."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
-      "text": "Semua mesin yang sudah dihapus dari inventaris adalah mesin di gedung A."
+      "text": "Tidak ada mesin di gedung A yang termasuk mesin yang sudah dihapus dari inventaris."
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua mesin yang sudah dihapus dari inventaris adalah mesin di gedung A."
      },
      {
       "key": "D",
       "text": "Sebagian mesin di gedung A termasuk mesin yang sudah dihapus dari inventaris."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Mesin di gedung A pasti termasuk mesin yang diperiksa setiap bulan, dan tidak ada mesin yang diperiksa setiap bulan yang termasuk mesin yang sudah dihapus dari inventaris. Jadi tidak ada mesin di gedung A yang termasuk mesin yang sudah dihapus dari inventaris.",
     "kind": "logika"
    },
    {
-    "no": 1091,
+    "no": 1099,
     "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-07 adalah salah satu mesin di gedung A.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -31769,120 +31977,20 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1092,
+    "no": 1100,
     "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-07 bukan mesin yang diperiksa setiap bulan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Mesin M-07 bukan mesin di gedung A."
      },
      {
       "key": "B",
-      "text": "Mesin M-07 adalah mesin di gedung A."
-     },
-     {
-      "key": "C",
       "text": "Mesin M-07 adalah mesin yang sudah dihapus dari inventaris."
      },
      {
-      "key": "D",
-      "text": "Mesin M-07 bukan mesin di gedung A."
-     }
-    ],
-    "answer": "D",
-    "explain": "Setiap mesin di gedung A pasti mesin yang diperiksa setiap bulan. Karena Mesin M-07 bukan mesin yang diperiksa setiap bulan, Mesin M-07 pasti bukan mesin di gedung A. Apakah Mesin M-07 termasuk mesin yang sudah dihapus dari inventaris tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1093,
-    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-12 adalah mesin yang diperiksa setiap bulan.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Mesin M-12 adalah mesin yang sudah dihapus dari inventaris."
-     },
-     {
-      "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
       "key": "C",
-      "text": "Mesin M-12 adalah mesin di gedung A."
-     },
-     {
-      "key": "D",
-      "text": "Mesin M-12 bukan mesin di gedung A."
-     }
-    ],
-    "answer": "B",
-    "explain": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan, tetapi tidak semua mesin yang diperiksa setiap bulan pasti mesin di gedung A. Jadi status Mesin M-12 sebagai mesin di gedung A tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1094,
-    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Semua mesin yang diperiksa setiap bulan wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Semua yang wajib hadir pada apel pagi adalah mesin di gedung A."
-     },
-     {
-      "key": "C",
-      "text": "Sebagian mesin di gedung A tidak wajib hadir pada apel pagi."
-     },
-     {
-      "key": "D",
-      "text": "Semua mesin di gedung A wajib hadir pada apel pagi."
-     }
-    ],
-    "answer": "D",
-    "explain": "Mesin di gedung A termasuk mesin yang diperiksa setiap bulan, dan semua mesin yang diperiksa setiap bulan wajib hadir. Jadi semua mesin di gedung A juga wajib hadir.",
-    "kind": "logika"
-   },
-   {
-    "no": 1095,
-    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Tidak ada produk yang lolos uji mutu yang termasuk produk cacat.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Sebagian produk ekspor termasuk produk cacat."
-     },
-     {
-      "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "C",
-      "text": "Semua produk cacat adalah produk ekspor."
-     },
-     {
-      "key": "D",
-      "text": "Tidak ada produk ekspor yang termasuk produk cacat."
-     }
-    ],
-    "answer": "D",
-    "explain": "Produk ekspor pasti termasuk produk yang lolos uji mutu, dan tidak ada produk yang lolos uji mutu yang termasuk produk cacat. Jadi tidak ada produk ekspor yang termasuk produk cacat.",
-    "kind": "logika"
-   },
-   {
-    "no": 1096,
-    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-21 adalah salah satu produk ekspor.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Produk K-21 adalah produk yang lolos uji mutu."
-     },
-     {
-      "key": "B",
-      "text": "Produk K-21 bukan produk yang lolos uji mutu."
-     },
-     {
-      "key": "C",
-      "text": "Semua produk yang lolos uji mutu adalah Produk K-21."
+      "text": "Mesin M-07 adalah mesin di gedung A."
      },
      {
       "key": "D",
@@ -31890,24 +31998,149 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Produk K-21 termasuk produk ekspor, dan semua produk ekspor adalah produk yang lolos uji mutu. Jadi Produk K-21 pasti produk yang lolos uji mutu.",
+    "explain": "Setiap mesin di gedung A pasti mesin yang diperiksa setiap bulan. Karena Mesin M-07 bukan mesin yang diperiksa setiap bulan, Mesin M-07 pasti bukan mesin di gedung A. Apakah Mesin M-07 termasuk mesin yang sudah dihapus dari inventaris tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1097,
-    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-21 bukan produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1101,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Mesin M-12 adalah mesin yang diperiksa setiap bulan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Mesin M-12 bukan mesin di gedung A."
      },
      {
       "key": "B",
-      "text": "Produk K-21 bukan produk ekspor."
+      "text": "Mesin M-12 adalah mesin di gedung A."
      },
      {
       "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Mesin M-12 adalah mesin yang sudah dihapus dari inventaris."
+     }
+    ],
+    "answer": "C",
+    "explain": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan, tetapi tidak semua mesin yang diperiksa setiap bulan pasti mesin di gedung A. Jadi status Mesin M-12 sebagai mesin di gedung A tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1102,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Semua mesin yang diperiksa setiap bulan wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua yang wajib hadir pada apel pagi adalah mesin di gedung A."
+     },
+     {
+      "key": "B",
+      "text": "Semua mesin di gedung A wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian mesin di gedung A tidak wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "B",
+    "explain": "Mesin di gedung A termasuk mesin yang diperiksa setiap bulan, dan semua mesin yang diperiksa setiap bulan wajib hadir. Jadi semua mesin di gedung A juga wajib hadir.",
+    "kind": "logika"
+   },
+   {
+    "no": 1103,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Tidak ada produk yang lolos uji mutu yang termasuk produk cacat.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak ada produk ekspor yang termasuk produk cacat."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sebagian produk ekspor termasuk produk cacat."
+     },
+     {
+      "key": "D",
+      "text": "Semua produk cacat adalah produk ekspor."
+     }
+    ],
+    "answer": "A",
+    "explain": "Produk ekspor pasti termasuk produk yang lolos uji mutu, dan tidak ada produk yang lolos uji mutu yang termasuk produk cacat. Jadi tidak ada produk ekspor yang termasuk produk cacat.",
+    "kind": "logika"
+   },
+   {
+    "no": 1104,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-35 adalah salah satu produk ekspor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Produk K-35 bukan produk yang lolos uji mutu."
+     },
+     {
+      "key": "B",
+      "text": "Produk K-35 adalah produk yang lolos uji mutu."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Semua produk yang lolos uji mutu adalah Produk K-35."
+     }
+    ],
+    "answer": "B",
+    "explain": "Produk K-35 termasuk produk ekspor, dan semua produk ekspor adalah produk yang lolos uji mutu. Jadi Produk K-35 pasti produk yang lolos uji mutu.",
+    "kind": "logika"
+   },
+   {
+    "no": 1105,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-35 bukan produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Produk K-35 adalah produk cacat."
+     },
+     {
+      "key": "B",
+      "text": "Produk K-35 bukan produk ekspor."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Produk K-35 adalah produk ekspor."
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap produk ekspor pasti produk yang lolos uji mutu. Karena Produk K-35 bukan produk yang lolos uji mutu, Produk K-35 pasti bukan produk ekspor. Apakah Produk K-35 termasuk produk cacat tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1106,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-21 adalah produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
       "text": "Produk K-21 adalah produk ekspor."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Produk K-21 bukan produk ekspor."
      },
      {
       "key": "D",
@@ -31915,70 +32148,45 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Setiap produk ekspor pasti produk yang lolos uji mutu. Karena Produk K-21 bukan produk yang lolos uji mutu, Produk K-21 pasti bukan produk ekspor. Apakah Produk K-21 termasuk produk cacat tidak bisa dipastikan.",
+    "explain": "Semua produk ekspor adalah produk yang lolos uji mutu, tetapi tidak semua produk yang lolos uji mutu pasti produk ekspor. Jadi status Produk K-21 sebagai produk ekspor tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1098,
-    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Produk K-35 adalah produk yang lolos uji mutu.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Produk K-35 adalah produk cacat."
-     },
-     {
-      "key": "C",
-      "text": "Produk K-35 bukan produk ekspor."
-     },
-     {
-      "key": "D",
-      "text": "Produk K-35 adalah produk ekspor."
-     }
-    ],
-    "answer": "A",
-    "explain": "Semua produk ekspor adalah produk yang lolos uji mutu, tetapi tidak semua produk yang lolos uji mutu pasti produk ekspor. Jadi status Produk K-35 sebagai produk ekspor tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1099,
+    "no": 1107,
     "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Semua produk yang lolos uji mutu wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sebagian produk ekspor tidak wajib hadir pada apel pagi."
-     },
-     {
-      "key": "B",
       "text": "Semua produk ekspor wajib hadir pada apel pagi."
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Semua yang wajib hadir pada apel pagi adalah produk ekspor."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Sebagian produk ekspor tidak wajib hadir pada apel pagi."
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Produk ekspor termasuk produk yang lolos uji mutu, dan semua produk yang lolos uji mutu wajib hadir. Jadi semua produk ekspor juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1100,
+    "no": 1108,
     "text": "Semua pengemudi bus kota adalah pemegang SIM B. Tidak ada pemegang SIM B yang termasuk penumpang.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak ada pengemudi bus kota yang termasuk penumpang."
+      "text": "Semua penumpang adalah pengemudi bus kota."
      },
      {
       "key": "B",
-      "text": "Semua penumpang adalah pengemudi bus kota."
+      "text": "Tidak ada pengemudi bus kota yang termasuk penumpang."
      },
      {
       "key": "C",
@@ -31989,12 +32197,12 @@ window.BANK3 = [
       "text": "Sebagian pengemudi bus kota termasuk penumpang."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Pengemudi bus kota pasti termasuk pemegang SIM B, dan tidak ada pemegang SIM B yang termasuk penumpang. Jadi tidak ada pengemudi bus kota yang termasuk penumpang.",
     "kind": "logika"
    },
    {
-    "no": 1101,
+    "no": 1109,
     "text": "Semua pengemudi bus kota adalah pemegang SIM B. Maya adalah salah satu pengemudi bus kota.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -32019,12 +32227,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1102,
+    "no": 1110,
     "text": "Semua pengemudi bus kota adalah pemegang SIM B. Sari bukan pemegang SIM B.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sari bukan pengemudi bus kota."
+      "text": "Sari adalah penumpang."
      },
      {
       "key": "B",
@@ -32032,53 +32240,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Sari adalah penumpang."
+      "text": "Sari adalah pengemudi bus kota."
      },
      {
       "key": "D",
-      "text": "Sari adalah pengemudi bus kota."
+      "text": "Sari bukan pengemudi bus kota."
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Setiap pengemudi bus kota pasti pemegang SIM B. Karena Sari bukan pemegang SIM B, Sari pasti bukan pengemudi bus kota. Apakah Sari termasuk penumpang tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1103,
-    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Rina adalah pemegang SIM B.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1111,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Maya adalah pemegang SIM B.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Rina adalah penumpang."
-     },
-     {
-      "key": "B",
-      "text": "Rina adalah pengemudi bus kota."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
+      "key": "B",
+      "text": "Maya adalah pengemudi bus kota."
+     },
+     {
+      "key": "C",
+      "text": "Maya bukan pengemudi bus kota."
+     },
+     {
       "key": "D",
-      "text": "Rina bukan pengemudi bus kota."
+      "text": "Maya adalah penumpang."
      }
     ],
-    "answer": "C",
-    "explain": "Semua pengemudi bus kota adalah pemegang SIM B, tetapi tidak semua pemegang SIM B pasti pengemudi bus kota. Jadi status Rina sebagai pengemudi bus kota tidak bisa dipastikan.",
+    "answer": "A",
+    "explain": "Semua pengemudi bus kota adalah pemegang SIM B, tetapi tidak semua pemegang SIM B pasti pengemudi bus kota. Jadi status Maya sebagai pengemudi bus kota tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1104,
+    "no": 1112,
     "text": "Semua pengemudi bus kota adalah pemegang SIM B. Semua pemegang SIM B wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Sebagian pengemudi bus kota tidak wajib hadir pada apel pagi."
      },
      {
       "key": "B",
-      "text": "Sebagian pengemudi bus kota tidak wajib hadir pada apel pagi."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
@@ -32094,16 +32302,16 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1105,
+    "no": 1113,
     "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Tidak ada atlet yang lolos tes kebugaran yang termasuk atlet yang cedera berat.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sebagian atlet tim nasional termasuk atlet yang cedera berat."
+      "text": "Semua atlet yang cedera berat adalah atlet tim nasional."
      },
      {
       "key": "B",
-      "text": "Semua atlet yang cedera berat adalah atlet tim nasional."
+      "text": "Tidak ada atlet tim nasional yang termasuk atlet yang cedera berat."
      },
      {
       "key": "C",
@@ -32111,24 +32319,24 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Tidak ada atlet tim nasional yang termasuk atlet yang cedera berat."
+      "text": "Sebagian atlet tim nasional termasuk atlet yang cedera berat."
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Atlet tim nasional pasti termasuk atlet yang lolos tes kebugaran, dan tidak ada atlet yang lolos tes kebugaran yang termasuk atlet yang cedera berat. Jadi tidak ada atlet tim nasional yang termasuk atlet yang cedera berat.",
     "kind": "logika"
    },
    {
-    "no": 1106,
+    "no": 1114,
     "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Sari adalah salah satu atlet tim nasional.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua atlet yang lolos tes kebugaran adalah Sari."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua atlet yang lolos tes kebugaran adalah Sari."
      },
      {
       "key": "C",
@@ -32144,66 +32352,66 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1107,
-    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Budi bukan atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1115,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Tono bukan atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Budi adalah atlet yang cedera berat."
+      "text": "Tono adalah atlet tim nasional."
      },
      {
       "key": "B",
-      "text": "Budi adalah atlet tim nasional."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "D",
-      "text": "Budi bukan atlet tim nasional."
-     }
-    ],
-    "answer": "D",
-    "explain": "Setiap atlet tim nasional pasti atlet yang lolos tes kebugaran. Karena Budi bukan atlet yang lolos tes kebugaran, Budi pasti bukan atlet tim nasional. Apakah Budi termasuk atlet yang cedera berat tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1108,
-    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Hendra adalah atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Hendra adalah atlet tim nasional."
-     },
-     {
-      "key": "B",
-      "text": "Hendra bukan atlet tim nasional."
-     },
-     {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Tono bukan atlet tim nasional."
      },
      {
       "key": "D",
-      "text": "Hendra adalah atlet yang cedera berat."
+      "text": "Tono adalah atlet yang cedera berat."
      }
     ],
     "answer": "C",
-    "explain": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran, tetapi tidak semua atlet yang lolos tes kebugaran pasti atlet tim nasional. Jadi status Hendra sebagai atlet tim nasional tidak bisa dipastikan.",
+    "explain": "Setiap atlet tim nasional pasti atlet yang lolos tes kebugaran. Karena Tono bukan atlet yang lolos tes kebugaran, Tono pasti bukan atlet tim nasional. Apakah Tono termasuk atlet yang cedera berat tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1109,
+    "no": 1116,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Fajar adalah atlet yang lolos tes kebugaran.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar adalah atlet tim nasional."
+     },
+     {
+      "key": "B",
+      "text": "Fajar adalah atlet yang cedera berat."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Fajar bukan atlet tim nasional."
+     }
+    ],
+    "answer": "C",
+    "explain": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran, tetapi tidak semua atlet yang lolos tes kebugaran pasti atlet tim nasional. Jadi status Fajar sebagai atlet tim nasional tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1117,
     "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Semua atlet yang lolos tes kebugaran wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua atlet tim nasional wajib hadir pada apel pagi."
+      "text": "Sebagian atlet tim nasional tidak wajib hadir pada apel pagi."
      },
      {
       "key": "B",
-      "text": "Sebagian atlet tim nasional tidak wajib hadir pada apel pagi."
+      "text": "Semua atlet tim nasional wajib hadir pada apel pagi."
      },
      {
       "key": "C",
@@ -32214,46 +32422,46 @@ window.BANK3 = [
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Atlet tim nasional termasuk atlet yang lolos tes kebugaran, dan semua atlet yang lolos tes kebugaran wajib hadir. Jadi semua atlet tim nasional juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1110,
+    "no": 1118,
     "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Tidak ada dokumen yang disimpan di brankas yang termasuk dokumen yang dipajang di papan pengumuman.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sebagian dokumen rahasia termasuk dokumen yang dipajang di papan pengumuman."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
-      "text": "Tidak ada dokumen rahasia yang termasuk dokumen yang dipajang di papan pengumuman."
-     },
-     {
-      "key": "C",
       "text": "Semua dokumen yang dipajang di papan pengumuman adalah dokumen rahasia."
      },
      {
+      "key": "C",
+      "text": "Sebagian dokumen rahasia termasuk dokumen yang dipajang di papan pengumuman."
+     },
+     {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Tidak ada dokumen rahasia yang termasuk dokumen yang dipajang di papan pengumuman."
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Dokumen rahasia pasti termasuk dokumen yang disimpan di brankas, dan tidak ada dokumen yang disimpan di brankas yang termasuk dokumen yang dipajang di papan pengumuman. Jadi tidak ada dokumen rahasia yang termasuk dokumen yang dipajang di papan pengumuman.",
     "kind": "logika"
    },
    {
-    "no": 1111,
+    "no": 1119,
     "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-9 adalah salah satu dokumen rahasia.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Dokumen D-9 adalah dokumen yang disimpan di brankas."
+      "text": "Semua dokumen yang disimpan di brankas adalah Dokumen D-9."
      },
      {
       "key": "B",
-      "text": "Semua dokumen yang disimpan di brankas adalah Dokumen D-9."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
@@ -32261,45 +32469,45 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Dokumen D-9 adalah dokumen yang disimpan di brankas."
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Dokumen D-9 termasuk dokumen rahasia, dan semua dokumen rahasia adalah dokumen yang disimpan di brankas. Jadi Dokumen D-9 pasti dokumen yang disimpan di brankas.",
     "kind": "logika"
    },
    {
-    "no": 1112,
-    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-9 bukan dokumen yang disimpan di brankas.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1120,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-4 bukan dokumen yang disimpan di brankas.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Dokumen D-9 bukan dokumen rahasia."
+      "text": "Dokumen D-4 adalah dokumen rahasia."
      },
      {
       "key": "B",
-      "text": "Dokumen D-9 adalah dokumen yang dipajang di papan pengumuman."
+      "text": "Dokumen D-4 adalah dokumen yang dipajang di papan pengumuman."
      },
      {
       "key": "C",
-      "text": "Dokumen D-9 adalah dokumen rahasia."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Dokumen D-4 bukan dokumen rahasia."
      }
     ],
-    "answer": "A",
-    "explain": "Setiap dokumen rahasia pasti dokumen yang disimpan di brankas. Karena Dokumen D-9 bukan dokumen yang disimpan di brankas, Dokumen D-9 pasti bukan dokumen rahasia. Apakah Dokumen D-9 termasuk dokumen yang dipajang di papan pengumuman tidak bisa dipastikan.",
+    "answer": "D",
+    "explain": "Setiap dokumen rahasia pasti dokumen yang disimpan di brankas. Karena Dokumen D-4 bukan dokumen yang disimpan di brankas, Dokumen D-4 pasti bukan dokumen rahasia. Apakah Dokumen D-4 termasuk dokumen yang dipajang di papan pengumuman tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1113,
+    "no": 1121,
     "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Dokumen D-4 adalah dokumen yang disimpan di brankas.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Dokumen D-4 bukan dokumen rahasia."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
@@ -32307,44 +32515,44 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Dokumen D-4 adalah dokumen yang dipajang di papan pengumuman."
+      "text": "Dokumen D-4 bukan dokumen rahasia."
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Dokumen D-4 adalah dokumen yang dipajang di papan pengumuman."
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas, tetapi tidak semua dokumen yang disimpan di brankas pasti dokumen rahasia. Jadi status Dokumen D-4 sebagai dokumen rahasia tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1114,
+    "no": 1122,
     "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Semua dokumen yang disimpan di brankas wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
       "text": "Sebagian dokumen rahasia tidak wajib hadir pada apel pagi."
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Semua yang wajib hadir pada apel pagi adalah dokumen rahasia."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Semua dokumen rahasia wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Dokumen rahasia termasuk dokumen yang disimpan di brankas, dan semua dokumen yang disimpan di brankas wajib hadir. Jadi semua dokumen rahasia juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1115,
+    "no": 1123,
     "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Tidak ada karyawan yang wajib memakai helm yang termasuk karyawan yang bekerja dari rumah.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -32353,111 +32561,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "C",
       "text": "Sebagian staf gudang termasuk karyawan yang bekerja dari rumah."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Tidak ada staf gudang yang termasuk karyawan yang bekerja dari rumah."
-     }
-    ],
-    "answer": "D",
-    "explain": "Staf gudang pasti termasuk karyawan yang wajib memakai helm, dan tidak ada karyawan yang wajib memakai helm yang termasuk karyawan yang bekerja dari rumah. Jadi tidak ada staf gudang yang termasuk karyawan yang bekerja dari rumah.",
-    "kind": "logika"
-   },
-   {
-    "no": 1116,
-    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Dewi adalah salah satu staf gudang.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Dewi adalah karyawan yang wajib memakai helm."
-     },
-     {
-      "key": "B",
-      "text": "Semua karyawan yang wajib memakai helm adalah Dewi."
-     },
-     {
-      "key": "C",
-      "text": "Dewi bukan karyawan yang wajib memakai helm."
-     },
-     {
-      "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     }
-    ],
-    "answer": "A",
-    "explain": "Dewi termasuk staf gudang, dan semua staf gudang adalah karyawan yang wajib memakai helm. Jadi Dewi pasti karyawan yang wajib memakai helm.",
-    "kind": "logika"
-   },
-   {
-    "no": 1117,
-    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Rina bukan karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Rina bukan staf gudang."
-     },
-     {
-      "key": "C",
-      "text": "Rina adalah karyawan yang bekerja dari rumah."
-     },
-     {
-      "key": "D",
-      "text": "Rina adalah staf gudang."
-     }
-    ],
-    "answer": "B",
-    "explain": "Setiap staf gudang pasti karyawan yang wajib memakai helm. Karena Rina bukan karyawan yang wajib memakai helm, Rina pasti bukan staf gudang. Apakah Rina termasuk karyawan yang bekerja dari rumah tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1118,
-    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Rina adalah karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Rina adalah staf gudang."
-     },
-     {
-      "key": "B",
-      "text": "Rina adalah karyawan yang bekerja dari rumah."
-     },
-     {
-      "key": "C",
-      "text": "Rina bukan staf gudang."
-     },
-     {
-      "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     }
-    ],
-    "answer": "D",
-    "explain": "Semua staf gudang adalah karyawan yang wajib memakai helm, tetapi tidak semua karyawan yang wajib memakai helm pasti staf gudang. Jadi status Rina sebagai staf gudang tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1119,
-    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Semua karyawan yang wajib memakai helm wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Semua yang wajib hadir pada apel pagi adalah staf gudang."
-     },
-     {
-      "key": "B",
-      "text": "Sebagian staf gudang tidak wajib hadir pada apel pagi."
-     },
-     {
-      "key": "C",
-      "text": "Semua staf gudang wajib hadir pada apel pagi."
      },
      {
       "key": "D",
@@ -32465,11 +32573,111 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
+    "explain": "Staf gudang pasti termasuk karyawan yang wajib memakai helm, dan tidak ada karyawan yang wajib memakai helm yang termasuk karyawan yang bekerja dari rumah. Jadi tidak ada staf gudang yang termasuk karyawan yang bekerja dari rumah.",
+    "kind": "logika"
+   },
+   {
+    "no": 1124,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Fajar adalah salah satu staf gudang.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar adalah karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Fajar bukan karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "D",
+      "text": "Semua karyawan yang wajib memakai helm adalah Fajar."
+     }
+    ],
+    "answer": "A",
+    "explain": "Fajar termasuk staf gudang, dan semua staf gudang adalah karyawan yang wajib memakai helm. Jadi Fajar pasti karyawan yang wajib memakai helm.",
+    "kind": "logika"
+   },
+   {
+    "no": 1125,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Nia bukan karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia adalah staf gudang."
+     },
+     {
+      "key": "B",
+      "text": "Nia adalah karyawan yang bekerja dari rumah."
+     },
+     {
+      "key": "C",
+      "text": "Nia bukan staf gudang."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap staf gudang pasti karyawan yang wajib memakai helm. Karena Nia bukan karyawan yang wajib memakai helm, Nia pasti bukan staf gudang. Apakah Nia termasuk karyawan yang bekerja dari rumah tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1126,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Lina adalah karyawan yang wajib memakai helm.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina bukan staf gudang."
+     },
+     {
+      "key": "B",
+      "text": "Lina adalah staf gudang."
+     },
+     {
+      "key": "C",
+      "text": "Lina adalah karyawan yang bekerja dari rumah."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "D",
+    "explain": "Semua staf gudang adalah karyawan yang wajib memakai helm, tetapi tidak semua karyawan yang wajib memakai helm pasti staf gudang. Jadi status Lina sebagai staf gudang tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1127,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Semua karyawan yang wajib memakai helm wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Semua staf gudang wajib hadir pada apel pagi."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang wajib hadir pada apel pagi adalah staf gudang."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian staf gudang tidak wajib hadir pada apel pagi."
+     }
+    ],
+    "answer": "A",
     "explain": "Staf gudang termasuk karyawan yang wajib memakai helm, dan semua karyawan yang wajib memakai helm wajib hadir. Jadi semua staf gudang juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1120,
+    "no": 1128,
     "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Tidak ada kendaraan yang diasuransikan yang termasuk kendaraan pribadi tamu.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -32482,11 +32690,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Semua kendaraan pribadi tamu adalah kendaraan dinas."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Semua kendaraan pribadi tamu adalah kendaraan dinas."
      }
     ],
     "answer": "B",
@@ -32494,7 +32702,7 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1121,
+    "no": 1129,
     "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 5678 AB adalah salah satu kendaraan dinas.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -32507,28 +32715,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Semua kendaraan yang diasuransikan adalah Mobil B 5678 AB."
+      "text": "Mobil B 5678 AB adalah kendaraan yang diasuransikan."
      },
      {
       "key": "D",
-      "text": "Mobil B 5678 AB adalah kendaraan yang diasuransikan."
+      "text": "Semua kendaraan yang diasuransikan adalah Mobil B 5678 AB."
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Mobil B 5678 AB termasuk kendaraan dinas, dan semua kendaraan dinas adalah kendaraan yang diasuransikan. Jadi Mobil B 5678 AB pasti kendaraan yang diasuransikan.",
     "kind": "logika"
    },
    {
-    "no": 1122,
-    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 1234 XY bukan kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1130,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 5678 AB bukan kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Mobil B 1234 XY bukan kendaraan dinas."
+      "text": "Mobil B 5678 AB adalah kendaraan pribadi tamu."
      },
      {
       "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Mobil B 5678 AB bukan kendaraan dinas."
+     },
+     {
+      "key": "D",
+      "text": "Mobil B 5678 AB adalah kendaraan dinas."
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap kendaraan dinas pasti kendaraan yang diasuransikan. Karena Mobil B 5678 AB bukan kendaraan yang diasuransikan, Mobil B 5678 AB pasti bukan kendaraan dinas. Apakah Mobil B 5678 AB termasuk kendaraan pribadi tamu tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1131,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 1234 XY adalah kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
       "text": "Mobil B 1234 XY adalah kendaraan dinas."
+     },
+     {
+      "key": "B",
+      "text": "Mobil B 1234 XY bukan kendaraan dinas."
      },
      {
       "key": "C",
@@ -32539,67 +32772,42 @@ window.BANK3 = [
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "A",
-    "explain": "Setiap kendaraan dinas pasti kendaraan yang diasuransikan. Karena Mobil B 1234 XY bukan kendaraan yang diasuransikan, Mobil B 1234 XY pasti bukan kendaraan dinas. Apakah Mobil B 1234 XY termasuk kendaraan pribadi tamu tidak bisa dipastikan.",
+    "answer": "D",
+    "explain": "Semua kendaraan dinas adalah kendaraan yang diasuransikan, tetapi tidak semua kendaraan yang diasuransikan pasti kendaraan dinas. Jadi status Mobil B 1234 XY sebagai kendaraan dinas tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1123,
-    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Mobil B 5678 AB adalah kendaraan yang diasuransikan.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Mobil B 5678 AB adalah kendaraan dinas."
-     },
-     {
-      "key": "B",
-      "text": "Mobil B 5678 AB bukan kendaraan dinas."
-     },
-     {
-      "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "D",
-      "text": "Mobil B 5678 AB adalah kendaraan pribadi tamu."
-     }
-    ],
-    "answer": "C",
-    "explain": "Semua kendaraan dinas adalah kendaraan yang diasuransikan, tetapi tidak semua kendaraan yang diasuransikan pasti kendaraan dinas. Jadi status Mobil B 5678 AB sebagai kendaraan dinas tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1124,
+    "no": 1132,
     "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Semua kendaraan yang diasuransikan wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua yang wajib hadir pada apel pagi adalah kendaraan dinas."
-     },
-     {
-      "key": "B",
-      "text": "Semua kendaraan dinas wajib hadir pada apel pagi."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "Sebagian kendaraan dinas tidak wajib hadir pada apel pagi."
+     },
+     {
+      "key": "C",
+      "text": "Semua kendaraan dinas wajib hadir pada apel pagi."
+     },
+     {
+      "key": "D",
+      "text": "Semua yang wajib hadir pada apel pagi adalah kendaraan dinas."
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Kendaraan dinas termasuk kendaraan yang diasuransikan, dan semua kendaraan yang diasuransikan wajib hadir. Jadi semua kendaraan dinas juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1125,
+    "no": 1133,
     "text": "Semua peserta lomba adalah siswa kelas 12. Tidak ada siswa kelas 12 yang termasuk alumni.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Tidak ada peserta lomba yang termasuk alumni."
      },
      {
       "key": "B",
@@ -32611,41 +32819,66 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Tidak ada peserta lomba yang termasuk alumni."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Peserta lomba pasti termasuk siswa kelas 12, dan tidak ada siswa kelas 12 yang termasuk alumni. Jadi tidak ada peserta lomba yang termasuk alumni.",
     "kind": "logika"
    },
    {
-    "no": 1126,
-    "text": "Semua peserta lomba adalah siswa kelas 12. Andi adalah salah satu peserta lomba.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1134,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Sari adalah salah satu peserta lomba.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Sari bukan siswa kelas 12."
      },
      {
       "key": "B",
-      "text": "Andi bukan siswa kelas 12."
+      "text": "Semua siswa kelas 12 adalah Sari."
      },
      {
       "key": "C",
-      "text": "Semua siswa kelas 12 adalah Andi."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Andi adalah siswa kelas 12."
+      "text": "Sari adalah siswa kelas 12."
      }
     ],
     "answer": "D",
-    "explain": "Andi termasuk peserta lomba, dan semua peserta lomba adalah siswa kelas 12. Jadi Andi pasti siswa kelas 12.",
+    "explain": "Sari termasuk peserta lomba, dan semua peserta lomba adalah siswa kelas 12. Jadi Sari pasti siswa kelas 12.",
     "kind": "logika"
    },
    {
-    "no": 1127,
-    "text": "Semua peserta lomba adalah siswa kelas 12. Maya bukan siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
+    "no": 1135,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Tono bukan siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono adalah peserta lomba."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Tono adalah alumni."
+     },
+     {
+      "key": "D",
+      "text": "Tono bukan peserta lomba."
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap peserta lomba pasti siswa kelas 12. Karena Tono bukan siswa kelas 12, Tono pasti bukan peserta lomba. Apakah Tono termasuk alumni tidak bisa dipastikan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1136,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Maya adalah siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
@@ -32653,11 +32886,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Maya bukan peserta lomba."
      },
      {
       "key": "C",
-      "text": "Maya bukan peserta lomba."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
@@ -32665,124 +32898,99 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Setiap peserta lomba pasti siswa kelas 12. Karena Maya bukan siswa kelas 12, Maya pasti bukan peserta lomba. Apakah Maya termasuk alumni tidak bisa dipastikan.",
+    "explain": "Semua peserta lomba adalah siswa kelas 12, tetapi tidak semua siswa kelas 12 pasti peserta lomba. Jadi status Maya sebagai peserta lomba tidak bisa dipastikan.",
     "kind": "logika"
    },
    {
-    "no": 1128,
-    "text": "Semua peserta lomba adalah siswa kelas 12. Fajar adalah siswa kelas 12.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Fajar bukan peserta lomba."
-     },
-     {
-      "key": "B",
-      "text": "Fajar adalah peserta lomba."
-     },
-     {
-      "key": "C",
-      "text": "Fajar adalah alumni."
-     },
-     {
-      "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     }
-    ],
-    "answer": "D",
-    "explain": "Semua peserta lomba adalah siswa kelas 12, tetapi tidak semua siswa kelas 12 pasti peserta lomba. Jadi status Fajar sebagai peserta lomba tidak bisa dipastikan.",
-    "kind": "logika"
-   },
-   {
-    "no": 1129,
+    "no": 1137,
     "text": "Semua peserta lomba adalah siswa kelas 12. Semua siswa kelas 12 wajib hadir pada apel pagi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Semua peserta lomba wajib hadir pada apel pagi."
-     },
-     {
-      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Semua yang wajib hadir pada apel pagi adalah peserta lomba."
+     },
+     {
+      "key": "C",
+      "text": "Semua peserta lomba wajib hadir pada apel pagi."
      },
      {
       "key": "D",
       "text": "Sebagian peserta lomba tidak wajib hadir pada apel pagi."
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Peserta lomba termasuk siswa kelas 12, dan semua siswa kelas 12 wajib hadir. Jadi semua peserta lomba juga wajib hadir.",
     "kind": "logika"
    },
    {
-    "no": 1130,
+    "no": 1138,
     "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata hari ini hujan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Rapat diadakan secara daring."
-     },
-     {
-      "key": "B",
-      "text": "Rapat tidak diadakan secara daring."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "Hari ini tidak hujan."
+     },
+     {
+      "key": "C",
+      "text": "Rapat tidak diadakan secara daring."
+     },
+     {
+      "key": "D",
+      "text": "Rapat diadakan secara daring."
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Syaratnya (hari ini hujan) terpenuhi, maka akibatnya pasti terjadi: rapat diadakan secara daring (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1131,
+    "no": 1139,
     "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata rapat tidak diadakan secara daring.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Hari ini hujan."
-     },
-     {
-      "key": "B",
-      "text": "Rapat diadakan secara daring."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "Hari ini hujan."
+     },
+     {
+      "key": "C",
       "text": "Hari ini tidak hujan."
+     },
+     {
+      "key": "D",
+      "text": "Rapat diadakan secara daring."
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Akibatnya tidak terjadi (rapat tidak diadakan secara daring), maka syaratnya pasti tidak terjadi: hari ini tidak hujan (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1132,
+    "no": 1140,
     "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Jika rapat diadakan secara daring, maka karyawan bekerja dari rumah.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika karyawan bekerja dari rumah, maka hari ini hujan."
-     },
-     {
-      "key": "B",
       "text": "Jika rapat diadakan secara daring, maka hari ini hujan."
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Jika hari ini tidak hujan, maka karyawan tidak bekerja dari rumah."
+     },
+     {
+      "key": "C",
+      "text": "Jika karyawan bekerja dari rumah, maka hari ini hujan."
      },
      {
       "key": "D",
@@ -32794,20 +33002,20 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1133,
+    "no": 1141,
     "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata hari ini tidak hujan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Rapat tidak diadakan secara daring."
+      "text": "Hari ini hujan."
      },
      {
       "key": "B",
-      "text": "Rapat diadakan secara daring."
+      "text": "Rapat tidak diadakan secara daring."
      },
      {
       "key": "C",
-      "text": "Hari ini hujan."
+      "text": "Rapat diadakan secara daring."
      },
      {
       "key": "D",
@@ -32819,107 +33027,107 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1134,
+    "no": 1142,
     "text": "Jika hari ini hujan, maka rapat diadakan secara daring. Ternyata rapat diadakan secara daring.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Hari ini hujan."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
-      "text": "Karyawan tidak bekerja dari rumah."
-     },
-     {
-      "key": "C",
       "text": "Hari ini tidak hujan."
      },
      {
+      "key": "C",
+      "text": "Karyawan tidak bekerja dari rumah."
+     },
+     {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Hari ini hujan."
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Rapat diadakan secara daring bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa hari ini hujan.",
     "kind": "logika"
    },
    {
-    "no": 1135,
+    "no": 1143,
     "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata target penjualan tercapai.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Karyawan tidak mendapat bonus."
-     },
-     {
-      "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "C",
       "text": "Karyawan mendapat bonus."
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "Target penjualan tidak tercapai."
+     },
+     {
+      "key": "C",
+      "text": "Karyawan tidak mendapat bonus."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Syaratnya (target penjualan tercapai) terpenuhi, maka akibatnya pasti terjadi: karyawan mendapat bonus (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1136,
+    "no": 1144,
     "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata karyawan tidak mendapat bonus.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Target penjualan tidak tercapai."
-     },
-     {
-      "key": "C",
       "text": "Target penjualan tercapai."
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
       "text": "Karyawan mendapat bonus."
+     },
+     {
+      "key": "D",
+      "text": "Target penjualan tidak tercapai."
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Akibatnya tidak terjadi (karyawan tidak mendapat bonus), maka syaratnya pasti tidak terjadi: target penjualan tidak tercapai (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1137,
+    "no": 1145,
     "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Jika karyawan mendapat bonus, maka semangat kerja meningkat.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika semangat kerja meningkat, maka target penjualan tercapai."
-     },
-     {
-      "key": "B",
-      "text": "Jika target penjualan tercapai, maka semangat kerja meningkat."
-     },
-     {
-      "key": "C",
       "text": "Jika karyawan mendapat bonus, maka target penjualan tercapai."
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "Jika target penjualan tidak tercapai, maka semangat kerja tidak meningkat."
+     },
+     {
+      "key": "C",
+      "text": "Jika semangat kerja meningkat, maka target penjualan tercapai."
+     },
+     {
+      "key": "D",
+      "text": "Jika target penjualan tercapai, maka semangat kerja meningkat."
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Rantai jika-maka: target penjualan tercapai → karyawan mendapat bonus → semangat kerja meningkat. Jadi jika target penjualan tercapai, maka semangat kerja meningkat (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1138,
+    "no": 1146,
     "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata target penjualan tidak tercapai.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -32928,11 +33136,36 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Target penjualan tercapai."
+      "text": "Karyawan mendapat bonus."
      },
      {
       "key": "C",
-      "text": "Karyawan mendapat bonus."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Target penjualan tercapai."
+     }
+    ],
+    "answer": "C",
+    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila target penjualan tidak tercapai, karyawan mendapat bonus bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
+    "kind": "logika"
+   },
+   {
+    "no": 1147,
+    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata karyawan mendapat bonus.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Target penjualan tidak tercapai."
+     },
+     {
+      "key": "B",
+      "text": "Semangat kerja tidak meningkat."
+     },
+     {
+      "key": "C",
+      "text": "Target penjualan tercapai."
      },
      {
       "key": "D",
@@ -32940,61 +33173,36 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila target penjualan tidak tercapai, karyawan mendapat bonus bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
-    "kind": "logika"
-   },
-   {
-    "no": 1139,
-    "text": "Jika target penjualan tercapai, maka karyawan mendapat bonus. Ternyata karyawan mendapat bonus.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
-      "text": "Target penjualan tercapai."
-     },
-     {
-      "key": "C",
-      "text": "Semangat kerja tidak meningkat."
-     },
-     {
-      "key": "D",
-      "text": "Target penjualan tidak tercapai."
-     }
-    ],
-    "answer": "A",
     "explain": "Karyawan mendapat bonus bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa target penjualan tercapai.",
     "kind": "logika"
    },
    {
-    "no": 1140,
+    "no": 1148,
     "text": "Jika listrik padam, maka generator dinyalakan. Ternyata listrik padam.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Generator dinyalakan."
+      "text": "Generator tidak dinyalakan."
      },
      {
       "key": "B",
-      "text": "Listrik tidak padam."
-     },
-     {
-      "key": "C",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
+      "key": "C",
+      "text": "Listrik tidak padam."
+     },
+     {
       "key": "D",
-      "text": "Generator tidak dinyalakan."
+      "text": "Generator dinyalakan."
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Syaratnya (listrik padam) terpenuhi, maka akibatnya pasti terjadi: generator dinyalakan (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1141,
+    "no": 1149,
     "text": "Jika listrik padam, maka generator dinyalakan. Ternyata generator tidak dinyalakan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33019,12 +33227,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1142,
+    "no": 1150,
     "text": "Jika listrik padam, maka generator dinyalakan. Jika generator dinyalakan, maka produksi tetap berjalan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika produksi tetap berjalan, maka listrik padam."
+      "text": "Jika generator dinyalakan, maka listrik padam."
      },
      {
       "key": "B",
@@ -33032,11 +33240,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Jika generator dinyalakan, maka listrik padam."
+      "text": "Jika listrik tidak padam, maka produksi terhenti."
      },
      {
       "key": "D",
-      "text": "Jika listrik tidak padam, maka produksi terhenti."
+      "text": "Jika produksi tetap berjalan, maka listrik padam."
      }
     ],
     "answer": "B",
@@ -33044,7 +33252,7 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1143,
+    "no": 1151,
     "text": "Jika listrik padam, maka generator dinyalakan. Ternyata listrik tidak padam.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33069,32 +33277,32 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1144,
+    "no": 1152,
     "text": "Jika listrik padam, maka generator dinyalakan. Ternyata generator dinyalakan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Produksi terhenti."
      },
      {
       "key": "B",
-      "text": "Listrik padam."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
-      "text": "Produksi terhenti."
+      "text": "Listrik padam."
      },
      {
       "key": "D",
       "text": "Listrik tidak padam."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Generator dinyalakan bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa listrik padam.",
     "kind": "logika"
    },
    {
-    "no": 1145,
+    "no": 1153,
     "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi belajar dengan tekun.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33103,32 +33311,32 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Andi tidak lulus ujian."
-     },
-     {
-      "key": "C",
       "text": "Andi lulus ujian."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Andi tidak belajar dengan tekun."
+     },
+     {
+      "key": "D",
+      "text": "Andi tidak lulus ujian."
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Syaratnya (Andi belajar dengan tekun) terpenuhi, maka akibatnya pasti terjadi: Andi lulus ujian (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1146,
+    "no": 1154,
     "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi tidak lulus ujian.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Andi lulus ujian."
+      "text": "Andi belajar dengan tekun."
      },
      {
       "key": "B",
-      "text": "Andi belajar dengan tekun."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
@@ -33136,7 +33344,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Andi lulus ujian."
      }
     ],
     "answer": "C",
@@ -33144,32 +33352,32 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1147,
+    "no": 1155,
     "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Jika Andi lulus ujian, maka Andi diterima bekerja.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika Andi tidak belajar dengan tekun, maka Andi tidak diterima bekerja."
+      "text": "Jika Andi diterima bekerja, maka Andi belajar dengan tekun."
      },
      {
       "key": "B",
-      "text": "Jika Andi belajar dengan tekun, maka Andi diterima bekerja."
-     },
-     {
-      "key": "C",
       "text": "Jika Andi lulus ujian, maka Andi belajar dengan tekun."
      },
      {
+      "key": "C",
+      "text": "Jika Andi tidak belajar dengan tekun, maka Andi tidak diterima bekerja."
+     },
+     {
       "key": "D",
-      "text": "Jika Andi diterima bekerja, maka Andi belajar dengan tekun."
+      "text": "Jika Andi belajar dengan tekun, maka Andi diterima bekerja."
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Rantai jika-maka: Andi belajar dengan tekun → Andi lulus ujian → Andi diterima bekerja. Jadi jika Andi belajar dengan tekun, maka Andi diterima bekerja (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1148,
+    "no": 1156,
     "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi tidak belajar dengan tekun.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33182,24 +33390,24 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Andi belajar dengan tekun."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Andi belajar dengan tekun."
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila Andi tidak belajar dengan tekun, Andi lulus ujian bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1149,
+    "no": 1157,
     "text": "Jika Andi belajar dengan tekun, maka Andi lulus ujian. Ternyata Andi lulus ujian.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Andi tidak diterima bekerja."
+      "text": "Andi tidak belajar dengan tekun."
      },
      {
       "key": "B",
@@ -33207,11 +33415,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Andi belajar dengan tekun."
+      "text": "Andi tidak diterima bekerja."
      },
      {
       "key": "D",
-      "text": "Andi tidak belajar dengan tekun."
+      "text": "Andi belajar dengan tekun."
      }
     ],
     "answer": "B",
@@ -33219,8 +33427,33 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1150,
+    "no": 1158,
     "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata jalan tol macet.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Bus tidak terlambat tiba."
+     },
+     {
+      "key": "B",
+      "text": "Bus terlambat tiba."
+     },
+     {
+      "key": "C",
+      "text": "Jalan tol tidak macet."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya (jalan tol macet) terpenuhi, maka akibatnya pasti terjadi: bus terlambat tiba (modus ponens).",
+    "kind": "logika"
+   },
+   {
+    "no": 1159,
+    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata bus tidak terlambat tiba.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
@@ -33229,31 +33462,6 @@ window.BANK3 = [
      {
       "key": "B",
       "text": "Jalan tol tidak macet."
-     },
-     {
-      "key": "C",
-      "text": "Bus tidak terlambat tiba."
-     },
-     {
-      "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     }
-    ],
-    "answer": "A",
-    "explain": "Syaratnya (jalan tol macet) terpenuhi, maka akibatnya pasti terjadi: bus terlambat tiba (modus ponens).",
-    "kind": "logika"
-   },
-   {
-    "no": 1151,
-    "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata bus tidak terlambat tiba.\n\nKesimpulan yang paling tepat adalah …",
-    "options": [
-     {
-      "key": "A",
-      "text": "Jalan tol tidak macet."
-     },
-     {
-      "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
@@ -33261,24 +33469,24 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Bus terlambat tiba."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Akibatnya tidak terjadi (bus tidak terlambat tiba), maka syaratnya pasti tidak terjadi: jalan tol tidak macet (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1152,
+    "no": 1160,
     "text": "Jika jalan tol macet, maka bus terlambat tiba. Jika bus terlambat tiba, maka acara dimulai terlambat.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika bus terlambat tiba, maka jalan tol macet."
+      "text": "Jika acara dimulai terlambat, maka jalan tol macet."
      },
      {
       "key": "B",
-      "text": "Jika acara dimulai terlambat, maka jalan tol macet."
+      "text": "Jika jalan tol tidak macet, maka acara tidak dimulai terlambat."
      },
      {
       "key": "C",
@@ -33286,7 +33494,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Jika jalan tol tidak macet, maka acara tidak dimulai terlambat."
+      "text": "Jika bus terlambat tiba, maka jalan tol macet."
      }
     ],
     "answer": "C",
@@ -33294,12 +33502,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1153,
+    "no": 1161,
     "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata jalan tol tidak macet.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jalan tol macet."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
@@ -33307,44 +33515,44 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Bus tidak terlambat tiba."
      },
      {
       "key": "D",
-      "text": "Bus tidak terlambat tiba."
+      "text": "Jalan tol macet."
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila jalan tol tidak macet, bus terlambat tiba bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1154,
+    "no": 1162,
     "text": "Jika jalan tol macet, maka bus terlambat tiba. Ternyata bus terlambat tiba.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
       "text": "Jalan tol macet."
      },
      {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
       "key": "C",
-      "text": "Jalan tol tidak macet."
+      "text": "Acara tidak dimulai terlambat."
      },
      {
       "key": "D",
-      "text": "Acara tidak dimulai terlambat."
+      "text": "Jalan tol tidak macet."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Bus terlambat tiba bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa jalan tol macet.",
     "kind": "logika"
    },
    {
-    "no": 1155,
+    "no": 1163,
     "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata harga bahan baku naik.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33353,73 +33561,73 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Biaya produksi naik."
+      "text": "Biaya produksi tidak naik."
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Biaya produksi naik."
      },
      {
       "key": "D",
-      "text": "Biaya produksi tidak naik."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Syaratnya (harga bahan baku naik) terpenuhi, maka akibatnya pasti terjadi: biaya produksi naik (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1156,
+    "no": 1164,
     "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata biaya produksi tidak naik.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Harga bahan baku naik."
-     },
-     {
-      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Harga bahan baku tidak naik."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Biaya produksi naik."
+     },
+     {
+      "key": "D",
+      "text": "Harga bahan baku naik."
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Akibatnya tidak terjadi (biaya produksi tidak naik), maka syaratnya pasti tidak terjadi: harga bahan baku tidak naik (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1157,
+    "no": 1165,
     "text": "Jika harga bahan baku naik, maka biaya produksi naik. Jika biaya produksi naik, maka harga jual dinaikkan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika harga jual dinaikkan, maka harga bahan baku naik."
-     },
-     {
-      "key": "B",
       "text": "Jika biaya produksi naik, maka harga bahan baku naik."
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Jika harga bahan baku naik, maka harga jual dinaikkan."
+     },
+     {
+      "key": "C",
+      "text": "Jika harga jual dinaikkan, maka harga bahan baku naik."
      },
      {
       "key": "D",
       "text": "Jika harga bahan baku tidak naik, maka harga jual tidak dinaikkan."
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Rantai jika-maka: harga bahan baku naik → biaya produksi naik → harga jual dinaikkan. Jadi jika harga bahan baku naik, maka harga jual dinaikkan (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1158,
+    "no": 1166,
     "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata harga bahan baku tidak naik.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33428,48 +33636,48 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Harga bahan baku naik."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
-      "text": "Biaya produksi tidak naik."
+      "text": "Harga bahan baku naik."
      },
      {
       "key": "D",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Biaya produksi tidak naik."
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila harga bahan baku tidak naik, biaya produksi naik bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1159,
+    "no": 1167,
     "text": "Jika harga bahan baku naik, maka biaya produksi naik. Ternyata biaya produksi naik.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Harga jual tidak dinaikkan."
+      "text": "Harga bahan baku tidak naik."
      },
      {
       "key": "B",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "C",
       "text": "Harga bahan baku naik."
      },
      {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
       "key": "D",
-      "text": "Harga bahan baku tidak naik."
+      "text": "Harga jual tidak dinaikkan."
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Biaya produksi naik bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa harga bahan baku naik.",
     "kind": "logika"
    },
    {
-    "no": 1160,
+    "no": 1168,
     "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata server diperbarui.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33482,19 +33690,19 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Aplikasi berhenti sementara."
      },
      {
       "key": "D",
-      "text": "Aplikasi berhenti sementara."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Syaratnya (server diperbarui) terpenuhi, maka akibatnya pasti terjadi: aplikasi berhenti sementara (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1161,
+    "no": 1169,
     "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata aplikasi tidak berhenti sementara.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33503,103 +33711,103 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "Server diperbarui."
+      "text": "Server tidak diperbarui."
      },
      {
       "key": "C",
-      "text": "Server tidak diperbarui."
+      "text": "Server diperbarui."
      },
      {
       "key": "D",
       "text": "Aplikasi berhenti sementara."
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Akibatnya tidak terjadi (aplikasi tidak berhenti sementara), maka syaratnya pasti tidak terjadi: server tidak diperbarui (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1162,
+    "no": 1170,
     "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Jika aplikasi berhenti sementara, maka pengguna menerima pemberitahuan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika server diperbarui, maka pengguna menerima pemberitahuan."
-     },
-     {
-      "key": "B",
-      "text": "Jika pengguna menerima pemberitahuan, maka server diperbarui."
-     },
-     {
-      "key": "C",
       "text": "Jika aplikasi berhenti sementara, maka server diperbarui."
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "Jika server diperbarui, maka pengguna menerima pemberitahuan."
+     },
+     {
+      "key": "C",
       "text": "Jika server tidak diperbarui, maka pengguna tidak menerima pemberitahuan."
+     },
+     {
+      "key": "D",
+      "text": "Jika pengguna menerima pemberitahuan, maka server diperbarui."
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Rantai jika-maka: server diperbarui → aplikasi berhenti sementara → pengguna menerima pemberitahuan. Jadi jika server diperbarui, maka pengguna menerima pemberitahuan (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1163,
+    "no": 1171,
     "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata server tidak diperbarui.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Aplikasi berhenti sementara."
-     },
-     {
-      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "Server diperbarui."
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "Aplikasi tidak berhenti sementara."
+     },
+     {
+      "key": "D",
+      "text": "Aplikasi berhenti sementara."
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila server tidak diperbarui, aplikasi berhenti sementara bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1164,
+    "no": 1172,
     "text": "Jika server diperbarui, maka aplikasi berhenti sementara. Ternyata aplikasi berhenti sementara.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Server tidak diperbarui."
-     },
-     {
-      "key": "B",
       "text": "Pengguna tidak menerima pemberitahuan."
      },
      {
+      "key": "B",
+      "text": "Server tidak diperbarui."
+     },
+     {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Server diperbarui."
      },
      {
       "key": "D",
-      "text": "Server diperbarui."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Aplikasi berhenti sementara bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa server diperbarui.",
     "kind": "logika"
    },
    {
-    "no": 1165,
+    "no": 1173,
     "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata Sari berolahraga rutin.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Tubuh Sari bugar."
      },
      {
       "key": "B",
@@ -33607,49 +33815,49 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Tubuh Sari bugar."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
       "text": "Sari tidak berolahraga rutin."
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Syaratnya (Sari berolahraga rutin) terpenuhi, maka akibatnya pasti terjadi: tubuh Sari bugar (modus ponens).",
     "kind": "logika"
    },
    {
-    "no": 1166,
+    "no": 1174,
     "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata tubuh Sari tidak bugar.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sari berolahraga rutin."
-     },
-     {
-      "key": "B",
-      "text": "Tubuh Sari bugar."
-     },
-     {
-      "key": "C",
       "text": "Sari tidak berolahraga rutin."
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sari berolahraga rutin."
+     },
+     {
+      "key": "D",
+      "text": "Tubuh Sari bugar."
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Akibatnya tidak terjadi (tubuh Sari tidak bugar), maka syaratnya pasti tidak terjadi: Sari tidak berolahraga rutin (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1167,
+    "no": 1175,
     "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Jika tubuh Sari bugar, maka Sari jarang sakit.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Jika Sari jarang sakit, maka Sari berolahraga rutin."
+      "text": "Jika Sari tidak berolahraga rutin, maka Sari tidak jarang sakit."
      },
      {
       "key": "B",
@@ -33657,53 +33865,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Jika Sari berolahraga rutin, maka Sari jarang sakit."
+      "text": "Jika Sari jarang sakit, maka Sari berolahraga rutin."
      },
      {
       "key": "D",
-      "text": "Jika Sari tidak berolahraga rutin, maka Sari tidak jarang sakit."
+      "text": "Jika Sari berolahraga rutin, maka Sari jarang sakit."
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Rantai jika-maka: Sari berolahraga rutin → tubuh Sari bugar → Sari jarang sakit. Jadi jika Sari berolahraga rutin, maka Sari jarang sakit (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1168,
+    "no": 1176,
     "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata Sari tidak berolahraga rutin.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tubuh Sari bugar."
-     },
-     {
-      "key": "B",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
+      "key": "B",
+      "text": "Tubuh Sari bugar."
+     },
+     {
       "key": "C",
-      "text": "Sari berolahraga rutin."
+      "text": "Tubuh Sari tidak bugar."
      },
      {
       "key": "D",
-      "text": "Tubuh Sari tidak bugar."
+      "text": "Sari berolahraga rutin."
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila Sari tidak berolahraga rutin, tubuh Sari bugar bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1169,
+    "no": 1177,
     "text": "Jika Sari berolahraga rutin, maka tubuh Sari bugar. Ternyata tubuh Sari bugar.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Sari berolahraga rutin."
+      "text": "Sari tidak berolahraga rutin."
      },
      {
       "key": "B",
-      "text": "Sari tidak berolahraga rutin."
+      "text": "Sari tidak jarang sakit."
      },
      {
       "key": "C",
@@ -33711,7 +33919,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Sari tidak jarang sakit."
+      "text": "Sari berolahraga rutin."
      }
     ],
     "answer": "C",
@@ -33719,7 +33927,7 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1170,
+    "no": 1178,
     "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata stok barang habis.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33744,16 +33952,16 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1171,
+    "no": 1179,
     "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata pesanan tidak ditunda.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Pesanan ditunda."
      },
      {
       "key": "B",
-      "text": "Pesanan ditunda."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "C",
@@ -33769,7 +33977,7 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1172,
+    "no": 1180,
     "text": "Jika stok barang habis, maka pesanan ditunda. Jika pesanan ditunda, maka pelanggan diberi kompensasi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33782,44 +33990,44 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Jika pelanggan diberi kompensasi, maka stok barang habis."
+      "text": "Jika stok barang habis, maka pelanggan diberi kompensasi."
      },
      {
       "key": "D",
-      "text": "Jika stok barang habis, maka pelanggan diberi kompensasi."
+      "text": "Jika pelanggan diberi kompensasi, maka stok barang habis."
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Rantai jika-maka: stok barang habis → pesanan ditunda → pelanggan diberi kompensasi. Jadi jika stok barang habis, maka pelanggan diberi kompensasi (silogisme hipotetis).",
     "kind": "logika"
    },
    {
-    "no": 1173,
+    "no": 1181,
     "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata stok barang tidak habis.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
-     },
-     {
-      "key": "B",
       "text": "Pesanan tidak ditunda."
      },
      {
+      "key": "B",
+      "text": "Pesanan ditunda."
+     },
+     {
       "key": "C",
-      "text": "Stok barang habis."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "D",
-      "text": "Pesanan ditunda."
+      "text": "Stok barang habis."
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila stok barang tidak habis, pesanan ditunda bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1174,
+    "no": 1182,
     "text": "Jika stok barang habis, maka pesanan ditunda. Ternyata pesanan ditunda.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33832,11 +34040,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Stok barang tidak habis."
+      "text": "Stok barang habis."
      },
      {
       "key": "D",
-      "text": "Stok barang habis."
+      "text": "Stok barang tidak habis."
      }
     ],
     "answer": "B",
@@ -33844,12 +34052,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1175,
+    "no": 1183,
     "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata cuaca cerah.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Upacara tidak diadakan di lapangan."
+      "text": "Cuaca tidak cerah."
      },
      {
       "key": "B",
@@ -33861,7 +34069,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Cuaca tidak cerah."
+      "text": "Upacara tidak diadakan di lapangan."
      }
     ],
     "answer": "B",
@@ -33869,12 +34077,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1176,
+    "no": 1184,
     "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata upacara tidak diadakan di lapangan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Cuaca cerah."
+      "text": "Cuaca tidak cerah."
      },
      {
       "key": "B",
@@ -33882,19 +34090,19 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Cuaca tidak cerah."
+      "text": "Cuaca cerah."
      },
      {
       "key": "D",
       "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Akibatnya tidak terjadi (upacara tidak diadakan di lapangan), maka syaratnya pasti tidak terjadi: cuaca tidak cerah (modus tollens).",
     "kind": "logika"
    },
    {
-    "no": 1177,
+    "no": 1185,
     "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Jika upacara diadakan di lapangan, maka peserta memakai topi.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
@@ -33919,12 +34127,12 @@ window.BANK3 = [
     "kind": "logika"
    },
    {
-    "no": 1178,
+    "no": 1186,
     "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata cuaca tidak cerah.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Cuaca cerah."
+      "text": "Upacara diadakan di lapangan."
      },
      {
       "key": "B",
@@ -33932,28 +34140,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+      "text": "Cuaca cerah."
      },
      {
       "key": "D",
-      "text": "Upacara diadakan di lapangan."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Pernyataan hanya menjamin akibat bila syarat terpenuhi. Bila cuaca tidak cerah, upacara diadakan di lapangan bisa terjadi atau tidak, jadi tidak ada kesimpulan pasti.",
     "kind": "logika"
    },
    {
-    "no": 1179,
+    "no": 1187,
     "text": "Jika cuaca cerah, maka upacara diadakan di lapangan. Ternyata upacara diadakan di lapangan.\n\nKesimpulan yang paling tepat adalah …",
     "options": [
      {
       "key": "A",
-      "text": "Peserta tidak memakai topi."
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
      },
      {
       "key": "B",
+      "text": "Peserta tidak memakai topi."
+     },
+     {
+      "key": "C",
+      "text": "Cuaca tidak cerah."
+     },
+     {
+      "key": "D",
       "text": "Cuaca cerah."
+     }
+    ],
+    "answer": "A",
+    "explain": "Upacara diadakan di lapangan bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa cuaca cerah.",
+    "kind": "logika"
+   },
+   {
+    "no": 1188,
+    "text": "Semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Sebagian yang tercatat di daftar hari ini adalah peserta tahap wawancara.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan pelamar yang lulus tes tertulis."
+     },
+     {
+      "key": "B",
+      "text": "Semua yang tercatat di daftar hari ini adalah pelamar yang lulus tes tertulis."
      },
      {
       "key": "C",
@@ -33961,25 +34194,2105 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "Cuaca tidak cerah."
+      "text": "Sebagian yang tercatat di daftar hari ini adalah pelamar yang lulus tes tertulis."
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk peserta tahap wawancara, dan semua peserta tahap wawancara adalah pelamar yang lulus tes tertulis. Jadi sebagian yang tercatat di daftar hari ini pasti pelamar yang lulus tes tertulis. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1189,
+    "text": "Semua anggota tim audit adalah karyawan bersertifikat. Sebagian yang tercatat di daftar hari ini adalah anggota tim audit.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua yang tercatat di daftar hari ini adalah karyawan bersertifikat."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan karyawan bersertifikat."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah karyawan bersertifikat."
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk anggota tim audit, dan semua anggota tim audit adalah karyawan bersertifikat. Jadi sebagian yang tercatat di daftar hari ini pasti karyawan bersertifikat. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1190,
+    "text": "Semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Sebagian yang tercatat di daftar hari ini adalah pegawai divisi keuangan.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua yang tercatat di daftar hari ini adalah pegawai yang mengikuti pelatihan anti-korupsi."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan pegawai yang mengikuti pelatihan anti-korupsi."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah pegawai yang mengikuti pelatihan anti-korupsi."
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk pegawai divisi keuangan, dan semua pegawai divisi keuangan adalah pegawai yang mengikuti pelatihan anti-korupsi. Jadi sebagian yang tercatat di daftar hari ini pasti pegawai yang mengikuti pelatihan anti-korupsi. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1191,
+    "text": "Semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Sebagian yang tercatat di daftar hari ini adalah mahasiswa penerima beasiswa.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah mahasiswa dengan IPK di atas 3,5."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang tercatat di daftar hari ini adalah mahasiswa dengan IPK di atas 3,5."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan mahasiswa dengan IPK di atas 3,5."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk mahasiswa penerima beasiswa, dan semua mahasiswa penerima beasiswa adalah mahasiswa dengan IPK di atas 3,5. Jadi sebagian yang tercatat di daftar hari ini pasti mahasiswa dengan IPK di atas 3,5. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1192,
+    "text": "Semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Sebagian yang tercatat di daftar hari ini adalah mesin di gedung A.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan mesin yang diperiksa setiap bulan."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah mesin yang diperiksa setiap bulan."
+     },
+     {
+      "key": "D",
+      "text": "Semua yang tercatat di daftar hari ini adalah mesin yang diperiksa setiap bulan."
      }
     ],
     "answer": "C",
-    "explain": "Upacara diadakan di lapangan bisa terjadi karena sebab lain, jadi tidak bisa dipastikan bahwa cuaca cerah.",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk mesin di gedung A, dan semua mesin di gedung A adalah mesin yang diperiksa setiap bulan. Jadi sebagian yang tercatat di daftar hari ini pasti mesin yang diperiksa setiap bulan. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1193,
+    "text": "Semua produk ekspor adalah produk yang lolos uji mutu. Sebagian yang tercatat di daftar hari ini adalah produk ekspor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah produk yang lolos uji mutu."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan produk yang lolos uji mutu."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Semua yang tercatat di daftar hari ini adalah produk yang lolos uji mutu."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk produk ekspor, dan semua produk ekspor adalah produk yang lolos uji mutu. Jadi sebagian yang tercatat di daftar hari ini pasti produk yang lolos uji mutu. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1194,
+    "text": "Semua pengemudi bus kota adalah pemegang SIM B. Sebagian yang tercatat di daftar hari ini adalah pengemudi bus kota.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah pemegang SIM B."
+     },
+     {
+      "key": "B",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan pemegang SIM B."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Semua yang tercatat di daftar hari ini adalah pemegang SIM B."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk pengemudi bus kota, dan semua pengemudi bus kota adalah pemegang SIM B. Jadi sebagian yang tercatat di daftar hari ini pasti pemegang SIM B. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1195,
+    "text": "Semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Sebagian yang tercatat di daftar hari ini adalah atlet tim nasional.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah atlet yang lolos tes kebugaran."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan atlet yang lolos tes kebugaran."
+     },
+     {
+      "key": "D",
+      "text": "Semua yang tercatat di daftar hari ini adalah atlet yang lolos tes kebugaran."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk atlet tim nasional, dan semua atlet tim nasional adalah atlet yang lolos tes kebugaran. Jadi sebagian yang tercatat di daftar hari ini pasti atlet yang lolos tes kebugaran. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1196,
+    "text": "Semua dokumen rahasia adalah dokumen yang disimpan di brankas. Sebagian yang tercatat di daftar hari ini adalah dokumen rahasia.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah dokumen yang disimpan di brankas."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang tercatat di daftar hari ini adalah dokumen yang disimpan di brankas."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan dokumen yang disimpan di brankas."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk dokumen rahasia, dan semua dokumen rahasia adalah dokumen yang disimpan di brankas. Jadi sebagian yang tercatat di daftar hari ini pasti dokumen yang disimpan di brankas. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1197,
+    "text": "Semua staf gudang adalah karyawan yang wajib memakai helm. Sebagian yang tercatat di daftar hari ini adalah staf gudang.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan karyawan yang wajib memakai helm."
+     },
+     {
+      "key": "D",
+      "text": "Semua yang tercatat di daftar hari ini adalah karyawan yang wajib memakai helm."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk staf gudang, dan semua staf gudang adalah karyawan yang wajib memakai helm. Jadi sebagian yang tercatat di daftar hari ini pasti karyawan yang wajib memakai helm. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1198,
+    "text": "Semua kendaraan dinas adalah kendaraan yang diasuransikan. Sebagian yang tercatat di daftar hari ini adalah kendaraan dinas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah kendaraan yang diasuransikan."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Semua yang tercatat di daftar hari ini adalah kendaraan yang diasuransikan."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan kendaraan yang diasuransikan."
+     }
+    ],
+    "answer": "A",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk kendaraan dinas, dan semua kendaraan dinas adalah kendaraan yang diasuransikan. Jadi sebagian yang tercatat di daftar hari ini pasti kendaraan yang diasuransikan. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1199,
+    "text": "Semua peserta lomba adalah siswa kelas 12. Sebagian yang tercatat di daftar hari ini adalah peserta lomba.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Semua yang tercatat di daftar hari ini adalah siswa kelas 12."
+     },
+     {
+      "key": "C",
+      "text": "Sebagian yang tercatat di daftar hari ini bukan siswa kelas 12."
+     },
+     {
+      "key": "D",
+      "text": "Sebagian yang tercatat di daftar hari ini adalah siswa kelas 12."
+     }
+    ],
+    "answer": "D",
+    "explain": "Ada sebagian yang tercatat di daftar hari ini yang termasuk peserta lomba, dan semua peserta lomba adalah siswa kelas 12. Jadi sebagian yang tercatat di daftar hari ini pasti siswa kelas 12. Sisanya tidak diketahui.",
+    "kind": "logika"
+   },
+   {
+    "no": 1200,
+    "text": "Setiap teknisi lapangan wajib memiliki sertifikat K3 atau surat izin kerja khusus. Tono adalah teknisi lapangan yang tidak memiliki sertifikat K3.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono bukan teknisi lapangan."
+     },
+     {
+      "key": "B",
+      "text": "Tono tidak memiliki surat izin kerja khusus."
+     },
+     {
+      "key": "C",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "D",
+      "text": "Tono memiliki surat izin kerja khusus."
+     }
+    ],
+    "answer": "D",
+    "explain": "Syaratnya salah satu dari dua. Karena Tono tidak memiliki sertifikat K3, Tono pasti memiliki surat izin kerja khusus.",
+    "kind": "logika"
+   },
+   {
+    "no": 1201,
+    "text": "Setiap tamu gedung wajib memiliki kartu akses atau surat undangan. Rina adalah tamu gedung yang tidak memiliki kartu akses.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina memiliki surat undangan."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Rina tidak memiliki surat undangan."
+     },
+     {
+      "key": "D",
+      "text": "Rina bukan tamu gedung."
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya salah satu dari dua. Karena Rina tidak memiliki kartu akses, Rina pasti memiliki surat undangan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1202,
+    "text": "Setiap pelamar posisi analis wajib memiliki ijazah statistika atau sertifikat analisis data. Maya adalah pelamar posisi analis yang tidak memiliki ijazah statistika.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya memiliki sertifikat analisis data."
+     },
+     {
+      "key": "B",
+      "text": "Maya bukan pelamar posisi analis."
+     },
+     {
+      "key": "C",
+      "text": "Maya tidak memiliki sertifikat analisis data."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya salah satu dari dua. Karena Maya tidak memiliki ijazah statistika, Maya pasti memiliki sertifikat analisis data.",
+    "kind": "logika"
+   },
+   {
+    "no": 1203,
+    "text": "Setiap pengemudi operasional wajib memiliki SIM B1 atau SIM B2. Hendra adalah pengemudi operasional yang tidak memiliki SIM B1.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Hendra tidak memiliki SIM B2."
+     },
+     {
+      "key": "C",
+      "text": "Hendra bukan pengemudi operasional."
+     },
+     {
+      "key": "D",
+      "text": "Hendra memiliki SIM B2."
+     }
+    ],
+    "answer": "D",
+    "explain": "Syaratnya salah satu dari dua. Karena Hendra tidak memiliki SIM B1, Hendra pasti memiliki SIM B2.",
+    "kind": "logika"
+   },
+   {
+    "no": 1204,
+    "text": "Setiap peserta pelatihan wajib memiliki laptop pribadi atau laptop pinjaman kantor. Lina adalah peserta pelatihan yang tidak memiliki laptop pribadi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Lina memiliki laptop pinjaman kantor."
+     },
+     {
+      "key": "C",
+      "text": "Lina tidak memiliki laptop pinjaman kantor."
+     },
+     {
+      "key": "D",
+      "text": "Lina bukan peserta pelatihan."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya salah satu dari dua. Karena Lina tidak memiliki laptop pribadi, Lina pasti memiliki laptop pinjaman kantor.",
+    "kind": "logika"
+   },
+   {
+    "no": 1205,
+    "text": "Setiap anggota tim audit wajib memiliki sertifikat auditor atau pengalaman audit tiga tahun. Tono adalah anggota tim audit yang tidak memiliki sertifikat auditor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono bukan anggota tim audit."
+     },
+     {
+      "key": "B",
+      "text": "Tono tidak memiliki pengalaman audit tiga tahun."
+     },
+     {
+      "key": "C",
+      "text": "Tono memiliki pengalaman audit tiga tahun."
+     },
+     {
+      "key": "D",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     }
+    ],
+    "answer": "C",
+    "explain": "Syaratnya salah satu dari dua. Karena Tono tidak memiliki sertifikat auditor, Tono pasti memiliki pengalaman audit tiga tahun.",
+    "kind": "logika"
+   },
+   {
+    "no": 1206,
+    "text": "Setiap petugas gudang wajib memiliki rompi reflektor atau seragam lapangan. Tono adalah petugas gudang yang tidak memiliki rompi reflektor.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Tono bukan petugas gudang."
+     },
+     {
+      "key": "C",
+      "text": "Tono memiliki seragam lapangan."
+     },
+     {
+      "key": "D",
+      "text": "Tono tidak memiliki seragam lapangan."
+     }
+    ],
+    "answer": "C",
+    "explain": "Syaratnya salah satu dari dua. Karena Tono tidak memiliki rompi reflektor, Tono pasti memiliki seragam lapangan.",
+    "kind": "logika"
+   },
+   {
+    "no": 1207,
+    "text": "Setiap karyawan yang dinas luar kota wajib memiliki surat tugas atau izin atasan langsung. Budi adalah karyawan yang dinas luar kota yang tidak memiliki surat tugas.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Budi memiliki izin atasan langsung."
+     },
+     {
+      "key": "C",
+      "text": "Budi bukan karyawan yang dinas luar kota."
+     },
+     {
+      "key": "D",
+      "text": "Budi tidak memiliki izin atasan langsung."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya salah satu dari dua. Karena Budi tidak memiliki surat tugas, Budi pasti memiliki izin atasan langsung.",
+    "kind": "logika"
+   },
+   {
+    "no": 1208,
+    "text": "Setiap operator mesin cetak wajib memiliki sertifikat operator atau surat rekomendasi supervisor. Dewi adalah operator mesin cetak yang tidak memiliki sertifikat operator.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Dewi memiliki surat rekomendasi supervisor."
+     },
+     {
+      "key": "C",
+      "text": "Dewi bukan operator mesin cetak."
+     },
+     {
+      "key": "D",
+      "text": "Dewi tidak memiliki surat rekomendasi supervisor."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya salah satu dari dua. Karena Dewi tidak memiliki sertifikat operator, Dewi pasti memiliki surat rekomendasi supervisor.",
+    "kind": "logika"
+   },
+   {
+    "no": 1209,
+    "text": "Setiap pegawai baru wajib memiliki NPWP atau surat keterangan pengurusan NPWP. Andi adalah pegawai baru yang tidak memiliki NPWP.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi tidak memiliki surat keterangan pengurusan NPWP."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Andi bukan pegawai baru."
+     },
+     {
+      "key": "D",
+      "text": "Andi memiliki surat keterangan pengurusan NPWP."
+     }
+    ],
+    "answer": "D",
+    "explain": "Syaratnya salah satu dari dua. Karena Andi tidak memiliki NPWP, Andi pasti memiliki surat keterangan pengurusan NPWP.",
+    "kind": "logika"
+   },
+   {
+    "no": 1210,
+    "text": "Setiap pembicara seminar wajib memiliki materi presentasi atau makalah tertulis. Fajar adalah pembicara seminar yang tidak memiliki materi presentasi.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "B",
+      "text": "Fajar memiliki makalah tertulis."
+     },
+     {
+      "key": "C",
+      "text": "Fajar tidak memiliki makalah tertulis."
+     },
+     {
+      "key": "D",
+      "text": "Fajar bukan pembicara seminar."
+     }
+    ],
+    "answer": "B",
+    "explain": "Syaratnya salah satu dari dua. Karena Fajar tidak memiliki materi presentasi, Fajar pasti memiliki makalah tertulis.",
+    "kind": "logika"
+   },
+   {
+    "no": 1211,
+    "text": "Setiap petugas keamanan wajib memiliki radio panggil atau telepon dinas. Fajar adalah petugas keamanan yang tidak memiliki radio panggil.\n\nKesimpulan yang paling tepat adalah …",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar memiliki telepon dinas."
+     },
+     {
+      "key": "B",
+      "text": "Tidak dapat ditarik kesimpulan yang pasti"
+     },
+     {
+      "key": "C",
+      "text": "Fajar tidak memiliki telepon dinas."
+     },
+     {
+      "key": "D",
+      "text": "Fajar bukan petugas keamanan."
+     }
+    ],
+    "answer": "A",
+    "explain": "Syaratnya salah satu dari dua. Karena Fajar tidak memiliki radio panggil, Fajar pasti memiliki telepon dinas.",
+    "kind": "logika"
+   },
+   {
+    "no": 1212,
+    "text": "Tono datang lebih lambat daripada Sari. Nia datang lebih lambat daripada Tono. Sari datang lebih lambat daripada Yusuf.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Nia"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Yusuf > Sari > Tono > Nia. Jadi jawabannya Sari.",
+    "kind": "logika"
+   },
+   {
+    "no": 1213,
+    "text": "Tono nilainya lebih tinggi daripada Lina. Lina nilainya lebih tinggi daripada Yusuf. Hendra nilainya lebih tinggi daripada Tono.\n\nSiapa yang nilainya paling rendah?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf"
+     },
+     {
+      "key": "C",
+      "text": "Tono"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Hendra > Tono > Lina > Yusuf. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1214,
+    "text": "Lina masa kerjanya lebih singkat daripada Yusuf. Lina masa kerjanya lebih lama daripada Maya. Tono masa kerjanya lebih lama daripada Yusuf.\n\nSiapa yang masa kerjanya paling singkat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Tono > Yusuf > Lina > Maya. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1215,
+    "text": "Tono lebih tinggi daripada Yusuf. Maya lebih tinggi daripada Hendra. Hendra lebih tinggi daripada Tono.\n\nSiapa yang paling pendek?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Maya > Hendra > Tono > Yusuf. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1216,
+    "text": "Budi menyelesaikan laporan lebih lambat daripada Nia. Rina menyelesaikan laporan lebih lambat daripada Budi. Nia menyelesaikan laporan lebih lambat daripada Sari.\n\nSiapa yang menyelesaikan laporan paling cepat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Nia"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Sari > Nia > Budi > Rina. Jadi jawabannya Sari.",
+    "kind": "logika"
+   },
+   {
+    "no": 1217,
+    "text": "Tono menyelesaikan laporan lebih cepat daripada Budi. Fajar menyelesaikan laporan lebih cepat daripada Hendra. Tono menyelesaikan laporan lebih lambat daripada Hendra. Fajar menyelesaikan laporan lebih lambat daripada Rina.\n\nSiapa yang menyelesaikan laporan paling cepat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Fajar"
+     },
+     {
+      "key": "C",
+      "text": "Tono"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Rina > Fajar > Hendra > Tono > Budi. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1218,
+    "text": "Budi masa kerjanya lebih lama daripada Rina. Tono masa kerjanya lebih singkat daripada Andi. Rina masa kerjanya lebih lama daripada Andi. Sari masa kerjanya lebih singkat daripada Tono.\n\nSiapa yang masa kerjanya paling singkat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina"
+     },
+     {
+      "key": "B",
+      "text": "Tono"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Sari"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Budi > Rina > Andi > Tono > Sari. Jadi jawabannya Sari.",
+    "kind": "logika"
+   },
+   {
+    "no": 1219,
+    "text": "Hendra menyelesaikan laporan lebih lambat daripada Budi. Budi menyelesaikan laporan lebih lambat daripada Lina. Hendra menyelesaikan laporan lebih cepat daripada Dewi.\n\nSiapa yang menyelesaikan laporan paling lambat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Lina"
+     },
+     {
+      "key": "D",
+      "text": "Dewi"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Lina > Budi > Hendra > Dewi. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1220,
+    "text": "Lina nilainya lebih rendah daripada Yusuf. Nia nilainya lebih tinggi daripada Fajar. Fajar nilainya lebih tinggi daripada Yusuf.\n\nSiapa yang nilainya paling rendah?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina"
+     },
+     {
+      "key": "B",
+      "text": "Nia"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Nia > Fajar > Yusuf > Lina. Jadi jawabannya Lina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1221,
+    "text": "Lina datang lebih lambat daripada Budi. Lina datang lebih awal daripada Andi. Andi datang lebih awal daripada Nia.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Nia"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Budi > Lina > Andi > Nia. Jadi jawabannya Budi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1222,
+    "text": "Fajar lebih pendek daripada Hendra. Budi lebih pendek daripada Nia. Hendra lebih pendek daripada Budi.\n\nSiapa yang paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Nia"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Nia > Budi > Hendra > Fajar. Jadi jawabannya Nia.",
+    "kind": "logika"
+   },
+   {
+    "no": 1223,
+    "text": "Andi datang lebih lambat daripada Lina. Sari datang lebih lambat daripada Hendra. Lina datang lebih lambat daripada Sari.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi"
+     },
+     {
+      "key": "B",
+      "text": "Sari"
+     },
+     {
+      "key": "C",
+      "text": "Lina"
+     },
+     {
+      "key": "D",
+      "text": "Hendra"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Hendra > Sari > Lina > Andi. Jadi jawabannya Hendra.",
+    "kind": "logika"
+   },
+   {
+    "no": 1224,
+    "text": "Sari nilainya lebih rendah daripada Maya. Yusuf nilainya lebih tinggi daripada Fajar. Andi nilainya lebih tinggi daripada Yusuf. Maya nilainya lebih rendah daripada Fajar.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Sari"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Andi > Yusuf > Fajar > Maya > Sari. Jadi jawabannya Andi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1225,
+    "text": "Budi lebih pendek daripada Yusuf. Yusuf lebih pendek daripada Fajar. Fajar lebih pendek daripada Maya.\n\nSiapa yang tertinggi kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Fajar"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Maya > Fajar > Yusuf > Budi. Jadi jawabannya Fajar.",
+    "kind": "logika"
+   },
+   {
+    "no": 1226,
+    "text": "Sari datang lebih lambat daripada Fajar. Nia datang lebih lambat daripada Maya. Maya datang lebih lambat daripada Sari.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Fajar > Sari > Maya > Nia. Jadi jawabannya Fajar.",
+    "kind": "logika"
+   },
+   {
+    "no": 1227,
+    "text": "Andi menyelesaikan laporan lebih cepat daripada Sari. Sari menyelesaikan laporan lebih cepat daripada Lina. Lina menyelesaikan laporan lebih cepat daripada Maya.\n\nSiapa yang menyelesaikan laporan paling cepat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Andi > Sari > Lina > Maya. Jadi jawabannya Andi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1228,
+    "text": "Andi masa kerjanya lebih singkat daripada Lina. Lina masa kerjanya lebih singkat daripada Sari. Dewi masa kerjanya lebih singkat daripada Andi.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi"
+     },
+     {
+      "key": "B",
+      "text": "Andi"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Sari > Lina > Andi > Dewi. Jadi jawabannya Lina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1229,
+    "text": "Yusuf menyelesaikan laporan lebih cepat daripada Hendra. Lina menyelesaikan laporan lebih cepat daripada Budi. Lina menyelesaikan laporan lebih lambat daripada Hendra. Budi menyelesaikan laporan lebih cepat daripada Tono.\n\nSiapa yang menyelesaikan laporan tercepat kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Budi"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Yusuf > Hendra > Lina > Budi > Tono. Jadi jawabannya Hendra.",
+    "kind": "logika"
+   },
+   {
+    "no": 1230,
+    "text": "Yusuf datang lebih lambat daripada Maya. Yusuf datang lebih awal daripada Hendra. Fajar datang lebih lambat daripada Budi. Fajar datang lebih awal daripada Maya.\n\nSiapa yang datang paling akhir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yusuf"
+     },
+     {
+      "key": "B",
+      "text": "Hendra"
+     },
+     {
+      "key": "C",
+      "text": "Budi"
+     },
+     {
+      "key": "D",
+      "text": "Maya"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Budi > Fajar > Maya > Yusuf > Hendra. Jadi jawabannya Hendra.",
+    "kind": "logika"
+   },
+   {
+    "no": 1231,
+    "text": "Dewi datang lebih awal daripada Maya. Tono datang lebih awal daripada Andi. Tono datang lebih lambat daripada Maya. Sari datang lebih awal daripada Dewi.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi"
+     },
+     {
+      "key": "B",
+      "text": "Tono"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Sari"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Sari > Dewi > Maya > Tono > Andi. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1232,
+    "text": "Maya datang lebih lambat daripada Lina. Sari datang lebih awal daripada Rina. Rina datang lebih awal daripada Lina.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Maya"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Sari > Rina > Lina > Maya. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1233,
+    "text": "Rina datang lebih lambat daripada Dewi. Nia datang lebih awal daripada Budi. Sari datang lebih lambat daripada Rina. Budi datang lebih awal daripada Dewi.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Nia"
+     },
+     {
+      "key": "D",
+      "text": "Dewi"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Nia > Budi > Dewi > Rina > Sari. Jadi jawabannya Nia.",
+    "kind": "logika"
+   },
+   {
+    "no": 1234,
+    "text": "Lina masa kerjanya lebih lama daripada Tono. Dewi masa kerjanya lebih lama daripada Sari. Lina masa kerjanya lebih singkat daripada Sari. Dewi masa kerjanya lebih singkat daripada Yusuf.\n\nSiapa yang masa kerjanya paling singkat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari"
+     },
+     {
+      "key": "B",
+      "text": "Dewi"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Tono"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Yusuf > Dewi > Sari > Lina > Tono. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1235,
+    "text": "Nia masa kerjanya lebih lama daripada Maya. Hendra masa kerjanya lebih lama daripada Dewi. Nia masa kerjanya lebih singkat daripada Dewi. Tono masa kerjanya lebih lama daripada Hendra.\n\nSiapa yang masa kerjanya paling singkat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi"
+     },
+     {
+      "key": "B",
+      "text": "Hendra"
+     },
+     {
+      "key": "C",
+      "text": "Maya"
+     },
+     {
+      "key": "D",
+      "text": "Tono"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Tono > Hendra > Dewi > Nia > Maya. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1236,
+    "text": "Nia datang lebih lambat daripada Lina. Lina datang lebih lambat daripada Maya. Fajar datang lebih lambat daripada Nia.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Lina"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Fajar"
+     },
+     {
+      "key": "D",
+      "text": "Nia"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Maya > Lina > Nia > Fajar. Jadi jawabannya Lina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1237,
+    "text": "Rina menyelesaikan laporan lebih cepat daripada Dewi. Fajar menyelesaikan laporan lebih cepat daripada Nia. Rina menyelesaikan laporan lebih lambat daripada Nia.\n\nSiapa yang menyelesaikan laporan paling lambat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Dewi"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Fajar > Nia > Rina > Dewi. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1238,
+    "text": "Hendra lebih pendek daripada Nia. Nia lebih pendek daripada Rina. Dewi lebih tinggi daripada Rina.\n\nSiapa yang paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina"
+     },
+     {
+      "key": "B",
+      "text": "Nia"
+     },
+     {
+      "key": "C",
+      "text": "Dewi"
+     },
+     {
+      "key": "D",
+      "text": "Hendra"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Dewi > Rina > Nia > Hendra. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1239,
+    "text": "Fajar nilainya lebih rendah daripada Lina. Nia nilainya lebih rendah daripada Rina. Fajar nilainya lebih tinggi daripada Rina.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar"
+     },
+     {
+      "key": "B",
+      "text": "Lina"
+     },
+     {
+      "key": "C",
+      "text": "Nia"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Lina > Fajar > Rina > Nia. Jadi jawabannya Lina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1240,
+    "text": "Fajar menyelesaikan laporan lebih cepat daripada Yusuf. Andi menyelesaikan laporan lebih cepat daripada Fajar. Andi menyelesaikan laporan lebih lambat daripada Dewi.\n\nSiapa yang menyelesaikan laporan paling lambat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Dewi > Andi > Fajar > Yusuf. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1241,
+    "text": "Rina datang lebih awal daripada Dewi. Nia datang lebih awal daripada Rina. Dewi datang lebih awal daripada Tono. Nia datang lebih lambat daripada Sari.\n\nSiapa yang datang paling akhir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina"
+     },
+     {
+      "key": "B",
+      "text": "Sari"
+     },
+     {
+      "key": "C",
+      "text": "Tono"
+     },
+     {
+      "key": "D",
+      "text": "Nia"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Sari > Nia > Rina > Dewi > Tono. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1242,
+    "text": "Rina menyelesaikan laporan lebih cepat daripada Nia. Tono menyelesaikan laporan lebih lambat daripada Yusuf. Nia menyelesaikan laporan lebih cepat daripada Yusuf.\n\nSiapa yang menyelesaikan laporan tercepat kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia"
+     },
+     {
+      "key": "B",
+      "text": "Tono"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Rina > Nia > Yusuf > Tono. Jadi jawabannya Nia.",
+    "kind": "logika"
+   },
+   {
+    "no": 1243,
+    "text": "Maya masa kerjanya lebih singkat daripada Rina. Maya masa kerjanya lebih lama daripada Sari. Rina masa kerjanya lebih singkat daripada Tono. Andi masa kerjanya lebih lama daripada Tono.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Tono"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Andi > Tono > Rina > Maya > Sari. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1244,
+    "text": "Tono nilainya lebih rendah daripada Maya. Tono nilainya lebih tinggi daripada Hendra. Hendra nilainya lebih tinggi daripada Rina.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Maya > Tono > Hendra > Rina. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1245,
+    "text": "Yusuf menyelesaikan laporan lebih cepat daripada Dewi. Lina menyelesaikan laporan lebih lambat daripada Dewi. Budi menyelesaikan laporan lebih lambat daripada Lina.\n\nSiapa yang menyelesaikan laporan paling cepat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Lina"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Dewi"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Yusuf > Dewi > Lina > Budi. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1246,
+    "text": "Andi nilainya lebih tinggi daripada Fajar. Hendra nilainya lebih tinggi daripada Andi. Sari nilainya lebih tinggi daripada Hendra.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Andi"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Sari > Hendra > Andi > Fajar. Jadi jawabannya Sari.",
+    "kind": "logika"
+   },
+   {
+    "no": 1247,
+    "text": "Dewi masa kerjanya lebih lama daripada Nia. Budi masa kerjanya lebih lama daripada Rina. Andi masa kerjanya lebih lama daripada Budi. Andi masa kerjanya lebih singkat daripada Nia.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina"
+     },
+     {
+      "key": "B",
+      "text": "Nia"
+     },
+     {
+      "key": "C",
+      "text": "Budi"
+     },
+     {
+      "key": "D",
+      "text": "Andi"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Dewi > Nia > Andi > Budi > Rina. Jadi jawabannya Nia.",
+    "kind": "logika"
+   },
+   {
+    "no": 1248,
+    "text": "Nia menyelesaikan laporan lebih lambat daripada Maya. Maya menyelesaikan laporan lebih lambat daripada Budi. Lina menyelesaikan laporan lebih lambat daripada Andi. Nia menyelesaikan laporan lebih cepat daripada Andi.\n\nSiapa yang menyelesaikan laporan tercepat kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Maya"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Budi > Maya > Nia > Andi > Lina. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1249,
+    "text": "Rina nilainya lebih tinggi daripada Lina. Hendra nilainya lebih rendah daripada Lina. Fajar nilainya lebih tinggi daripada Rina. Fajar nilainya lebih rendah daripada Andi.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Rina"
+     },
+     {
+      "key": "B",
+      "text": "Fajar"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Lina"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Andi > Fajar > Rina > Lina > Hendra. Jadi jawabannya Andi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1250,
+    "text": "Sari menyelesaikan laporan lebih cepat daripada Budi. Maya menyelesaikan laporan lebih cepat daripada Tono. Sari menyelesaikan laporan lebih lambat daripada Tono. Andi menyelesaikan laporan lebih cepat daripada Maya.\n\nSiapa yang menyelesaikan laporan paling lambat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Andi"
+     },
+     {
+      "key": "B",
+      "text": "Tono"
+     },
+     {
+      "key": "C",
+      "text": "Maya"
+     },
+     {
+      "key": "D",
+      "text": "Budi"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Andi > Maya > Tono > Sari > Budi. Jadi jawabannya Budi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1251,
+    "text": "Hendra masa kerjanya lebih singkat daripada Andi. Fajar masa kerjanya lebih singkat daripada Hendra. Yusuf masa kerjanya lebih singkat daripada Fajar.\n\nSiapa yang masa kerjanya paling singkat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar"
+     },
+     {
+      "key": "B",
+      "text": "Yusuf"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Hendra"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Andi > Hendra > Fajar > Yusuf. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1252,
+    "text": "Nia nilainya lebih tinggi daripada Andi. Maya nilainya lebih tinggi daripada Nia. Yusuf nilainya lebih rendah daripada Dewi. Andi nilainya lebih tinggi daripada Dewi.\n\nSiapa yang nilainya tertinggi kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yusuf"
+     },
+     {
+      "key": "B",
+      "text": "Maya"
+     },
+     {
+      "key": "C",
+      "text": "Nia"
+     },
+     {
+      "key": "D",
+      "text": "Andi"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Maya > Nia > Andi > Dewi > Yusuf. Jadi jawabannya Nia.",
+    "kind": "logika"
+   },
+   {
+    "no": 1253,
+    "text": "Budi datang lebih awal daripada Hendra. Tono datang lebih awal daripada Dewi. Hendra datang lebih awal daripada Tono.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Tono"
+     },
+     {
+      "key": "C",
+      "text": "Dewi"
+     },
+     {
+      "key": "D",
+      "text": "Hendra"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Budi > Hendra > Tono > Dewi. Jadi jawabannya Budi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1254,
+    "text": "Yusuf masa kerjanya lebih lama daripada Hendra. Hendra masa kerjanya lebih lama daripada Tono. Rina masa kerjanya lebih singkat daripada Tono.\n\nSiapa yang masa kerjanya paling lama?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Hendra"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Tono"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Yusuf > Hendra > Tono > Rina. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1255,
+    "text": "Sari datang lebih awal daripada Yusuf. Yusuf datang lebih awal daripada Lina. Lina datang lebih awal daripada Andi. Sari datang lebih lambat daripada Tono.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yusuf"
+     },
+     {
+      "key": "B",
+      "text": "Lina"
+     },
+     {
+      "key": "C",
+      "text": "Andi"
+     },
+     {
+      "key": "D",
+      "text": "Tono"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Tono > Sari > Yusuf > Lina > Andi. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1256,
+    "text": "Rina masa kerjanya lebih singkat daripada Dewi. Hendra masa kerjanya lebih singkat daripada Rina. Tono masa kerjanya lebih lama daripada Dewi. Tono masa kerjanya lebih singkat daripada Nia.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Dewi"
+     },
+     {
+      "key": "B",
+      "text": "Nia"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Tono"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Nia > Tono > Dewi > Rina > Hendra. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1257,
+    "text": "Nia datang lebih awal daripada Fajar. Rina datang lebih awal daripada Sari. Hendra datang lebih lambat daripada Sari. Nia datang lebih lambat daripada Hendra.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia"
+     },
+     {
+      "key": "B",
+      "text": "Sari"
+     },
+     {
+      "key": "C",
+      "text": "Rina"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Rina > Sari > Hendra > Nia > Fajar. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1258,
+    "text": "Maya menyelesaikan laporan lebih lambat daripada Yusuf. Yusuf menyelesaikan laporan lebih lambat daripada Fajar. Fajar menyelesaikan laporan lebih lambat daripada Sari.\n\nSiapa yang menyelesaikan laporan paling cepat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar"
+     },
+     {
+      "key": "B",
+      "text": "Sari"
+     },
+     {
+      "key": "C",
+      "text": "Maya"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Sari > Fajar > Yusuf > Maya. Jadi jawabannya Sari.",
+    "kind": "logika"
+   },
+   {
+    "no": 1259,
+    "text": "Budi menyelesaikan laporan lebih lambat daripada Andi. Tono menyelesaikan laporan lebih lambat daripada Budi. Hendra menyelesaikan laporan lebih cepat daripada Andi.\n\nSiapa yang menyelesaikan laporan paling lambat?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Andi"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Budi"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Hendra > Andi > Budi > Tono. Jadi jawabannya Tono.",
+    "kind": "logika"
+   },
+   {
+    "no": 1260,
+    "text": "Maya menyelesaikan laporan lebih cepat daripada Sari. Rina menyelesaikan laporan lebih lambat daripada Sari. Maya menyelesaikan laporan lebih lambat daripada Andi.\n\nSiapa yang menyelesaikan laporan tercepat kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Andi"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Andi > Maya > Sari > Rina. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1261,
+    "text": "Maya datang lebih lambat daripada Lina. Sari datang lebih lambat daripada Yusuf. Tono datang lebih lambat daripada Sari. Lina datang lebih lambat daripada Tono.\n\nSiapa yang datang paling akhir?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Maya"
+     },
+     {
+      "key": "B",
+      "text": "Lina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Yusuf > Sari > Tono > Lina > Maya. Jadi jawabannya Maya.",
+    "kind": "logika"
+   },
+   {
+    "no": 1262,
+    "text": "Dewi masa kerjanya lebih singkat daripada Yusuf. Dewi masa kerjanya lebih lama daripada Sari. Budi masa kerjanya lebih lama daripada Yusuf.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Dewi"
+     },
+     {
+      "key": "D",
+      "text": "Yusuf"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Budi > Yusuf > Dewi > Sari. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1263,
+    "text": "Rina menyelesaikan laporan lebih cepat daripada Tono. Maya menyelesaikan laporan lebih cepat daripada Dewi. Rina menyelesaikan laporan lebih lambat daripada Dewi.\n\nSiapa yang menyelesaikan laporan tercepat kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Dewi"
+     },
+     {
+      "key": "C",
+      "text": "Maya"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Maya > Dewi > Rina > Tono. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1264,
+    "text": "Rina datang lebih awal daripada Hendra. Budi datang lebih awal daripada Rina. Hendra datang lebih awal daripada Maya.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Hendra"
+     },
+     {
+      "key": "D",
+      "text": "Maya"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Budi > Rina > Hendra > Maya. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1265,
+    "text": "Nia datang lebih awal daripada Andi. Rina datang lebih lambat daripada Fajar. Rina datang lebih awal daripada Nia.\n\nSiapa yang datang kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Nia"
+     },
+     {
+      "key": "B",
+      "text": "Andi"
+     },
+     {
+      "key": "C",
+      "text": "Fajar"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Fajar > Rina > Nia > Andi. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1266,
+    "text": "Rina lebih tinggi daripada Maya. Maya lebih tinggi daripada Nia. Yusuf lebih pendek daripada Nia.\n\nSiapa yang paling pendek?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Yusuf"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Nia"
+     },
+     {
+      "key": "D",
+      "text": "Maya"
+     }
+    ],
+    "answer": "A",
+    "explain": "Urutan dari yang paling atas: Rina > Maya > Nia > Yusuf. Jadi jawabannya Yusuf.",
+    "kind": "logika"
+   },
+   {
+    "no": 1267,
+    "text": "Rina nilainya lebih rendah daripada Dewi. Tono nilainya lebih rendah daripada Sari. Rina nilainya lebih tinggi daripada Sari.\n\nSiapa yang nilainya paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Sari"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Tono"
+     },
+     {
+      "key": "D",
+      "text": "Dewi"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Dewi > Rina > Sari > Tono. Jadi jawabannya Dewi.",
+    "kind": "logika"
+   },
+   {
+    "no": 1268,
+    "text": "Rina masa kerjanya lebih singkat daripada Sari. Fajar masa kerjanya lebih lama daripada Lina. Rina masa kerjanya lebih lama daripada Fajar.\n\nSiapa yang masa kerjanya terlama kedua?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar"
+     },
+     {
+      "key": "B",
+      "text": "Sari"
+     },
+     {
+      "key": "C",
+      "text": "Lina"
+     },
+     {
+      "key": "D",
+      "text": "Rina"
+     }
+    ],
+    "answer": "D",
+    "explain": "Urutan dari yang paling atas: Sari > Rina > Fajar > Lina. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1269,
+    "text": "Sari lebih tinggi daripada Tono. Lina lebih tinggi daripada Andi. Sari lebih pendek daripada Andi. Budi lebih pendek daripada Tono.\n\nSiapa yang paling tinggi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Tono"
+     },
+     {
+      "key": "B",
+      "text": "Lina"
+     },
+     {
+      "key": "C",
+      "text": "Sari"
+     },
+     {
+      "key": "D",
+      "text": "Budi"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Lina > Andi > Sari > Tono > Budi. Jadi jawabannya Lina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1270,
+    "text": "Fajar masa kerjanya lebih singkat daripada Yusuf. Yusuf masa kerjanya lebih singkat daripada Rina. Fajar masa kerjanya lebih lama daripada Budi.\n\nSiapa yang masa kerjanya paling lama?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Budi"
+     },
+     {
+      "key": "B",
+      "text": "Rina"
+     },
+     {
+      "key": "C",
+      "text": "Yusuf"
+     },
+     {
+      "key": "D",
+      "text": "Fajar"
+     }
+    ],
+    "answer": "B",
+    "explain": "Urutan dari yang paling atas: Rina > Yusuf > Fajar > Budi. Jadi jawabannya Rina.",
+    "kind": "logika"
+   },
+   {
+    "no": 1271,
+    "text": "Budi datang lebih lambat daripada Rina. Andi datang lebih lambat daripada Budi. Andi datang lebih awal daripada Fajar.\n\nSiapa yang datang paling awal?",
+    "options": [
+     {
+      "key": "A",
+      "text": "Fajar"
+     },
+     {
+      "key": "B",
+      "text": "Budi"
+     },
+     {
+      "key": "C",
+      "text": "Rina"
+     },
+     {
+      "key": "D",
+      "text": "Andi"
+     }
+    ],
+    "answer": "C",
+    "explain": "Urutan dari yang paling atas: Rina > Budi > Andi > Fajar. Jadi jawabannya Rina.",
     "kind": "logika"
    }
   ]
  },
  {
   "no": 6,
-  "title": "Deret Angka",
-  "subtitle": "Tes Penalaran Numerik (Number Series)",
+  "title": "Deret Angka & Huruf",
+  "subtitle": "Penalaran Numerik-Logika",
   "minutes": 8,
   "draw": 20,
-  "instruction": "Temukan pola pada deret angka, lalu tentukan angka yang menggantikan tanda titik-titik (…). Titik-titik bisa berada di akhir deret (angka berikutnya) atau di tengah (angka yang hilang). Pola bisa berupa penjumlahan, perkalian, selisih yang bertingkat, bilangan kuadrat, atau dua deret yang berselang-seling.",
+  "mix": {
+   "angka": 14,
+   "huruf": 6
+  },
+  "instruction": "Temukan pola pada deret angka atau huruf, lalu tentukan angka yang menggantikan tanda titik-titik (…). Titik-titik bisa berada di akhir deret (angka berikutnya) atau di tengah (angka yang hilang). Pola bisa berupa penjumlahan, perkalian, selisih yang bertingkat, bilangan kuadrat, atau dua deret yang berselang-seling. Untuk deret huruf, hitung langkah maju/mundur pada abjad (A=1, B=2, …, Z=26).",
   "questions": [
    {
-    "no": 1180,
+    "no": 1272,
+    "kind": "angka",
     "text": "1, 2, 4, 8, 10, 20, …",
     "big": true,
     "options": [
@@ -34004,7 +36317,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +2, dan seterusnya. Jadi angka berikutnya adalah 22."
    },
    {
-    "no": 1181,
+    "no": 1273,
+    "kind": "angka",
     "text": "127, 124, 121, 118, 115, 112, …",
     "big": true,
     "options": [
@@ -34029,7 +36343,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 3. Jadi angka berikutnya adalah 109."
    },
    {
-    "no": 1182,
+    "no": 1274,
+    "kind": "angka",
     "text": "4, 59, 9, 57, 14, …, 19, 53",
     "big": true,
     "options": [
@@ -34054,7 +36369,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (4, 9, …) +5, suku genap (59, 57, …) −2. Jadi angka yang hilang adalah 55."
    },
    {
-    "no": 1183,
+    "no": 1275,
+    "kind": "angka",
     "text": "4, 6, 10, 18, 34, …, 130",
     "big": true,
     "options": [
@@ -34079,7 +36395,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 66."
    },
    {
-    "no": 1184,
+    "no": 1276,
+    "kind": "angka",
     "text": "2, 6, 18, 54, …",
     "big": true,
     "options": [
@@ -34104,7 +36421,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 162."
    },
    {
-    "no": 1185,
+    "no": 1277,
+    "kind": "angka",
     "text": "16, 25, 36, 49, 64, …",
     "big": true,
     "options": [
@@ -34129,7 +36447,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 4², 5², 6², … Jadi angka berikutnya adalah 81."
    },
    {
-    "no": 1186,
+    "no": 1278,
+    "kind": "angka",
     "text": "2, 4, …, 48, 240, 1440",
     "big": true,
     "options": [
@@ -34154,7 +36473,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 12."
    },
    {
-    "no": 1187,
+    "no": 1279,
+    "kind": "angka",
     "text": "2, 1, 3, 4, 7, 11, …",
     "big": true,
     "options": [
@@ -34179,7 +36499,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 18."
    },
    {
-    "no": 1188,
+    "no": 1280,
+    "kind": "angka",
     "text": "15, 54, 17, 52, 19, …, 21, 48",
     "big": true,
     "options": [
@@ -34204,7 +36525,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 17, …) +2, suku genap (54, 52, …) −2. Jadi angka yang hilang adalah 50."
    },
    {
-    "no": 1189,
+    "no": 1281,
+    "kind": "angka",
     "text": "3, 8, …, 27, 41, 58, 78",
     "big": true,
     "options": [
@@ -34229,7 +36551,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka yang hilang adalah 16."
    },
    {
-    "no": 1190,
+    "no": 1282,
+    "kind": "angka",
     "text": "4, 8, 24, 96, 480, …",
     "big": true,
     "options": [
@@ -34254,7 +36577,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 2880."
    },
    {
-    "no": 1191,
+    "no": 1283,
+    "kind": "angka",
     "text": "4, 10, 19, 31, 46, 64, …",
     "big": true,
     "options": [
@@ -34279,7 +36603,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +6, +9, +12, +15, +18, +21. Jadi angka berikutnya adalah 85."
    },
    {
-    "no": 1192,
+    "no": 1284,
+    "kind": "angka",
     "text": "25, 19, 30, 21, 35, 23, …, 25",
     "big": true,
     "options": [
@@ -34304,7 +36629,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (25, 30, …) +5, suku genap (19, 21, …) +2. Jadi angka yang hilang adalah 40."
    },
    {
-    "no": 1193,
+    "no": 1285,
+    "kind": "angka",
     "text": "6, 12, …, 36, 54, 76, 102",
     "big": true,
     "options": [
@@ -34329,7 +36655,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +6, +10, +14, +18, +22, +26. Jadi angka yang hilang adalah 22."
    },
    {
-    "no": 1194,
+    "no": 1286,
+    "kind": "angka",
     "text": "18, 19, 24, 33, 46, 63, …",
     "big": true,
     "options": [
@@ -34354,7 +36681,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +1, +5, +9, +13, +17, +21. Jadi angka berikutnya adalah 84."
    },
    {
-    "no": 1195,
+    "no": 1287,
+    "kind": "angka",
     "text": "3, 6, 18, 72, 360, …",
     "big": true,
     "options": [
@@ -34379,7 +36707,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 2160."
    },
    {
-    "no": 1196,
+    "no": 1288,
+    "kind": "angka",
     "text": "3, 6, 11, 18, 27, …",
     "big": true,
     "options": [
@@ -34404,7 +36733,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 2: 1², 2², 3², … Jadi angka berikutnya adalah 38."
    },
    {
-    "no": 1197,
+    "no": 1289,
+    "kind": "angka",
     "text": "6, 2, 8, 10, 18, 28, …",
     "big": true,
     "options": [
@@ -34429,7 +36759,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 46."
    },
    {
-    "no": 1198,
+    "no": 1290,
+    "kind": "angka",
     "text": "4, 4, 8, 12, 20, 32, …",
     "big": true,
     "options": [
@@ -34454,7 +36785,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 52."
    },
    {
-    "no": 1199,
+    "no": 1291,
+    "kind": "angka",
     "text": "6, 18, …, 57, 58, 174, 175",
     "big": true,
     "options": [
@@ -34479,7 +36811,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +1, dan seterusnya. Jadi angka yang hilang adalah 19."
    },
    {
-    "no": 1200,
+    "no": 1292,
+    "kind": "angka",
     "text": "5, 26, 9, 33, 13, 40, 17, …",
     "big": true,
     "options": [
@@ -34504,7 +36837,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 9, …) +4, suku genap (26, 33, …) +7. Jadi angka berikutnya adalah 47."
    },
    {
-    "no": 1201,
+    "no": 1293,
+    "kind": "angka",
     "text": "18, 24, 32, 42, 54, 68, …",
     "big": true,
     "options": [
@@ -34529,7 +36863,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka berikutnya adalah 84."
    },
    {
-    "no": 1202,
+    "no": 1294,
+    "kind": "angka",
     "text": "24, 32, 40, 48, 56, 64, …",
     "big": true,
     "options": [
@@ -34554,7 +36889,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 72."
    },
    {
-    "no": 1203,
+    "no": 1295,
+    "kind": "angka",
     "text": "50, 59, 68, 77, 86, 95, …",
     "big": true,
     "options": [
@@ -34579,7 +36915,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 9. Jadi angka berikutnya adalah 104."
    },
    {
-    "no": 1204,
+    "no": 1296,
+    "kind": "angka",
     "text": "9, 16, 25, 36, 49, …",
     "big": true,
     "options": [
@@ -34604,7 +36941,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 3², 4², 5², … Jadi angka berikutnya adalah 64."
    },
    {
-    "no": 1205,
+    "no": 1297,
+    "kind": "angka",
     "text": "39, 45, 41, 47, 43, 49, 45, …",
     "big": true,
     "options": [
@@ -34629,7 +36967,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +6, lalu −4. Jadi angka berikutnya adalah 51."
    },
    {
-    "no": 1206,
+    "no": 1298,
+    "kind": "angka",
     "text": "36, 45, 41, 50, 46, 55, …, 60",
     "big": true,
     "options": [
@@ -34654,7 +36993,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +9, lalu −4. Jadi angka yang hilang adalah 51."
    },
    {
-    "no": 1207,
+    "no": 1299,
+    "kind": "angka",
     "text": "29, 9, 35, 11, 41, …, 47, 15",
     "big": true,
     "options": [
@@ -34679,7 +37019,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 35, …) +6, suku genap (9, 11, …) +2. Jadi angka yang hilang adalah 13."
    },
    {
-    "no": 1208,
+    "no": 1300,
+    "kind": "angka",
     "text": "33, 38, 34, 39, 35, 40, 36, …",
     "big": true,
     "options": [
@@ -34704,7 +37045,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +5, lalu −4. Jadi angka berikutnya adalah 41."
    },
    {
-    "no": 1209,
+    "no": 1301,
+    "kind": "angka",
     "text": "5, 15, 20, 60, 65, 195, …",
     "big": true,
     "options": [
@@ -34729,7 +37071,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 200."
    },
    {
-    "no": 1210,
+    "no": 1302,
+    "kind": "angka",
     "text": "17, 27, 22, 32, 27, 37, 32, …",
     "big": true,
     "options": [
@@ -34754,7 +37097,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +10, lalu −5. Jadi angka berikutnya adalah 42."
    },
    {
-    "no": 1211,
+    "no": 1303,
+    "kind": "angka",
     "text": "4, 6, 10, 18, 34, 66, …",
     "big": true,
     "options": [
@@ -34779,7 +37123,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 130."
    },
    {
-    "no": 1212,
+    "no": 1304,
+    "kind": "angka",
     "text": "6, 12, 16, 32, 36, 72, …",
     "big": true,
     "options": [
@@ -34804,7 +37149,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +4, dan seterusnya. Jadi angka berikutnya adalah 76."
    },
    {
-    "no": 1213,
+    "no": 1305,
+    "kind": "angka",
     "text": "3, 6, 12, 24, 48, 96, …",
     "big": true,
     "options": [
@@ -34829,7 +37175,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 192."
    },
    {
-    "no": 1214,
+    "no": 1306,
+    "kind": "angka",
     "text": "25, 37, 35, 47, 45, 57, 55, …",
     "big": true,
     "options": [
@@ -34854,7 +37201,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +12, lalu −2. Jadi angka berikutnya adalah 67."
    },
    {
-    "no": 1215,
+    "no": 1307,
+    "kind": "angka",
     "text": "36, 49, 64, 81, 100, …",
     "big": true,
     "options": [
@@ -34879,7 +37227,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 6², 7², 8², … Jadi angka berikutnya adalah 121."
    },
    {
-    "no": 1216,
+    "no": 1308,
+    "kind": "angka",
     "text": "14, 16, 20, 26, 34, 44, …",
     "big": true,
     "options": [
@@ -34904,7 +37253,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 56."
    },
    {
-    "no": 1217,
+    "no": 1309,
+    "kind": "angka",
     "text": "25, 37, 31, 43, 37, 49, 43, …",
     "big": true,
     "options": [
@@ -34929,7 +37279,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +12, lalu −6. Jadi angka berikutnya adalah 55."
    },
    {
-    "no": 1218,
+    "no": 1310,
+    "kind": "angka",
     "text": "15, 18, 24, 36, 60, 108, …",
     "big": true,
     "options": [
@@ -34954,7 +37305,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 204."
    },
    {
-    "no": 1219,
+    "no": 1311,
+    "kind": "angka",
     "text": "16, 21, 29, 40, 54, 71, …",
     "big": true,
     "options": [
@@ -34979,7 +37331,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka berikutnya adalah 91."
    },
    {
-    "no": 1220,
+    "no": 1312,
+    "kind": "angka",
     "text": "24, 35, 48, 63, 80, …",
     "big": true,
     "options": [
@@ -35004,7 +37357,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan dikurangi 1: 5², 6², 7², … Jadi angka berikutnya adalah 99."
    },
    {
-    "no": 1221,
+    "no": 1313,
+    "kind": "angka",
     "text": "16, 19, 23, …, 34, 41, 49",
     "big": true,
     "options": [
@@ -35029,7 +37383,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +3, +4, +5, +6, +7, +8. Jadi angka yang hilang adalah 28."
    },
    {
-    "no": 1222,
+    "no": 1314,
+    "kind": "angka",
     "text": "124, 117, 110, 103, 96, 89, …",
     "big": true,
     "options": [
@@ -35054,7 +37409,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 7. Jadi angka berikutnya adalah 82."
    },
    {
-    "no": 1223,
+    "no": 1315,
+    "kind": "angka",
     "text": "7, 11, 9, 18, 11, 25, 13, …",
     "big": true,
     "options": [
@@ -35079,7 +37435,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (7, 9, …) +2, suku genap (11, 18, …) +7. Jadi angka berikutnya adalah 32."
    },
    {
-    "no": 1224,
+    "no": 1316,
+    "kind": "angka",
     "text": "5, 3, …, 8, 13, 13, 17, 18",
     "big": true,
     "options": [
@@ -35104,7 +37461,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 9, …) +4, suku genap (3, 8, …) +5. Jadi angka yang hilang adalah 9."
    },
    {
-    "no": 1225,
+    "no": 1317,
+    "kind": "angka",
     "text": "113, 104, 95, 86, …, 68, 59",
     "big": true,
     "options": [
@@ -35129,7 +37487,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 9. Jadi angka yang hilang adalah 77."
    },
    {
-    "no": 1226,
+    "no": 1318,
+    "kind": "angka",
     "text": "49, 53, 57, 61, 65, 69, …",
     "big": true,
     "options": [
@@ -35154,7 +37513,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 4. Jadi angka berikutnya adalah 73."
    },
    {
-    "no": 1227,
+    "no": 1319,
+    "kind": "angka",
     "text": "9, 11, 15, 23, 39, 71, …",
     "big": true,
     "options": [
@@ -35179,7 +37539,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 135."
    },
    {
-    "no": 1228,
+    "no": 1320,
+    "kind": "angka",
     "text": "15, 27, 39, 51, 63, 75, …",
     "big": true,
     "options": [
@@ -35204,7 +37565,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 12. Jadi angka berikutnya adalah 87."
    },
    {
-    "no": 1229,
+    "no": 1321,
+    "kind": "angka",
     "text": "5, 15, 17, 51, …, 159, 161",
     "big": true,
     "options": [
@@ -35229,7 +37591,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +2, dan seterusnya. Jadi angka yang hilang adalah 53."
    },
    {
-    "no": 1230,
+    "no": 1322,
+    "kind": "angka",
     "text": "13, 17, 24, 34, 47, 63, …",
     "big": true,
     "options": [
@@ -35254,7 +37617,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 82."
    },
    {
-    "no": 1231,
+    "no": 1323,
+    "kind": "angka",
     "text": "2, 4, 12, 48, 240, …",
     "big": true,
     "options": [
@@ -35279,7 +37643,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 1440."
    },
    {
-    "no": 1232,
+    "no": 1324,
+    "kind": "angka",
     "text": "7, 4, 11, 15, 26, 41, …",
     "big": true,
     "options": [
@@ -35304,7 +37669,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 67."
    },
    {
-    "no": 1233,
+    "no": 1325,
+    "kind": "angka",
     "text": "4, 9, 16, 25, 36, …, 64",
     "big": true,
     "options": [
@@ -35329,7 +37695,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 49."
    },
    {
-    "no": 1234,
+    "no": 1326,
+    "kind": "angka",
     "text": "6, 9, 15, 27, 51, 99, …",
     "big": true,
     "options": [
@@ -35354,7 +37721,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 195."
    },
    {
-    "no": 1235,
+    "no": 1327,
+    "kind": "angka",
     "text": "3, 6, 12, 24, 48, …",
     "big": true,
     "options": [
@@ -35379,7 +37747,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 96."
    },
    {
-    "no": 1236,
+    "no": 1328,
+    "kind": "angka",
     "text": "6, 12, 15, 30, 33, 66, …",
     "big": true,
     "options": [
@@ -35404,7 +37773,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +3, dan seterusnya. Jadi angka berikutnya adalah 69."
    },
    {
-    "no": 1237,
+    "no": 1329,
+    "kind": "angka",
     "text": "25, 36, …, 64, 81, 100",
     "big": true,
     "options": [
@@ -35429,7 +37799,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 5², 6², 7², … Jadi angka yang hilang adalah 49."
    },
    {
-    "no": 1238,
+    "no": 1330,
+    "kind": "angka",
     "text": "12, 14, 18, 24, 32, 42, …",
     "big": true,
     "options": [
@@ -35454,7 +37825,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 54."
    },
    {
-    "no": 1239,
+    "no": 1331,
+    "kind": "angka",
     "text": "32, 47, 62, 77, 92, 107, …",
     "big": true,
     "options": [
@@ -35479,7 +37851,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 15. Jadi angka berikutnya adalah 122."
    },
    {
-    "no": 1240,
+    "no": 1332,
+    "kind": "angka",
     "text": "10, 12, 16, 24, 40, 72, …",
     "big": true,
     "options": [
@@ -35504,7 +37877,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 136."
    },
    {
-    "no": 1241,
+    "no": 1333,
+    "kind": "angka",
     "text": "4, 5, 7, 11, 19, 35, …",
     "big": true,
     "options": [
@@ -35529,7 +37903,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 67."
    },
    {
-    "no": 1242,
+    "no": 1334,
+    "kind": "angka",
     "text": "23, 14, 29, 16, 35, 18, 41, …",
     "big": true,
     "options": [
@@ -35554,7 +37929,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (23, 29, …) +6, suku genap (14, 16, …) +2. Jadi angka berikutnya adalah 20."
    },
    {
-    "no": 1243,
+    "no": 1335,
+    "kind": "angka",
     "text": "8, 14, 22, 32, …, 58, 74",
     "big": true,
     "options": [
@@ -35579,7 +37955,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka yang hilang adalah 44."
    },
    {
-    "no": 1244,
+    "no": 1336,
+    "kind": "angka",
     "text": "35, 43, 51, 59, 67, 75, …",
     "big": true,
     "options": [
@@ -35604,7 +37981,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 83."
    },
    {
-    "no": 1245,
+    "no": 1337,
+    "kind": "angka",
     "text": "13, 16, 22, 34, 58, 106, …",
     "big": true,
     "options": [
@@ -35629,7 +38007,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 202."
    },
    {
-    "no": 1246,
+    "no": 1338,
+    "kind": "angka",
     "text": "3, 6, 7, 14, 15, 30, …",
     "big": true,
     "options": [
@@ -35654,7 +38033,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +1, dan seterusnya. Jadi angka berikutnya adalah 31."
    },
    {
-    "no": 1247,
+    "no": 1339,
+    "kind": "angka",
     "text": "32, 39, 46, 53, 60, 67, …",
     "big": true,
     "options": [
@@ -35679,7 +38059,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 7. Jadi angka berikutnya adalah 74."
    },
    {
-    "no": 1248,
+    "no": 1340,
+    "kind": "angka",
     "text": "4, 8, 16, 32, 64, …",
     "big": true,
     "options": [
@@ -35704,7 +38085,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 128."
    },
    {
-    "no": 1249,
+    "no": 1341,
+    "kind": "angka",
     "text": "1, 2, 4, 8, 16, …",
     "big": true,
     "options": [
@@ -35729,7 +38111,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 32."
    },
    {
-    "no": 1250,
+    "no": 1342,
+    "kind": "angka",
     "text": "3, 8, 11, 19, 30, …, 79",
     "big": true,
     "options": [
@@ -35754,7 +38137,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 49."
    },
    {
-    "no": 1251,
+    "no": 1343,
+    "kind": "angka",
     "text": "8, 4, 12, 16, 28, 44, …",
     "big": true,
     "options": [
@@ -35779,7 +38163,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 72."
    },
    {
-    "no": 1252,
+    "no": 1344,
+    "kind": "angka",
     "text": "14, 16, 20, 28, 44, 76, …",
     "big": true,
     "options": [
@@ -35804,7 +38189,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 140."
    },
    {
-    "no": 1253,
+    "no": 1345,
+    "kind": "angka",
     "text": "9, 7, 16, 23, 39, 62, …",
     "big": true,
     "options": [
@@ -35829,7 +38215,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 101."
    },
    {
-    "no": 1254,
+    "no": 1346,
+    "kind": "angka",
     "text": "22, 34, …, 43, 40, 52, 49, 61",
     "big": true,
     "options": [
@@ -35854,7 +38241,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +12, lalu −3. Jadi angka yang hilang adalah 31."
    },
    {
-    "no": 1255,
+    "no": 1347,
+    "kind": "angka",
     "text": "105, 96, 87, 78, 69, 60, …",
     "big": true,
     "options": [
@@ -35879,7 +38267,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 9. Jadi angka berikutnya adalah 51."
    },
    {
-    "no": 1256,
+    "no": 1348,
+    "kind": "angka",
     "text": "15, 15, 21, 17, 27, 19, 33, …",
     "big": true,
     "options": [
@@ -35904,7 +38293,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 21, …) +6, suku genap (15, 17, …) +2. Jadi angka berikutnya adalah 21."
    },
    {
-    "no": 1257,
+    "no": 1349,
+    "kind": "angka",
     "text": "12, 19, …, 39, 52, 67",
     "big": true,
     "options": [
@@ -35929,7 +38319,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 3: 3², 4², 5², … Jadi angka yang hilang adalah 28."
    },
    {
-    "no": 1258,
+    "no": 1350,
+    "kind": "angka",
     "text": "28, 41, 54, 67, 80, 93, …",
     "big": true,
     "options": [
@@ -35954,7 +38345,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 13. Jadi angka berikutnya adalah 106."
    },
    {
-    "no": 1259,
+    "no": 1351,
+    "kind": "angka",
     "text": "3, 1, 4, 5, 9, 14, …",
     "big": true,
     "options": [
@@ -35979,7 +38371,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 23."
    },
    {
-    "no": 1260,
+    "no": 1352,
+    "kind": "angka",
     "text": "103, 96, 89, 82, 75, 68, …",
     "big": true,
     "options": [
@@ -36004,7 +38397,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 7. Jadi angka berikutnya adalah 61."
    },
    {
-    "no": 1261,
+    "no": 1353,
+    "kind": "angka",
     "text": "8, 27, 64, 125, …",
     "big": true,
     "options": [
@@ -36029,7 +38423,8 @@ window.BANK3 = [
     "explain": "Bilangan pangkat tiga berurutan: 2³, 3³, 4³, … Jadi angka berikutnya adalah 216."
    },
    {
-    "no": 1262,
+    "no": 1354,
+    "kind": "angka",
     "text": "15, 69, 18, 67, 21, 65, 24, …",
     "big": true,
     "options": [
@@ -36054,7 +38449,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 18, …) +3, suku genap (69, 67, …) −2. Jadi angka berikutnya adalah 63."
    },
    {
-    "no": 1263,
+    "no": 1355,
+    "kind": "angka",
     "text": "8, 11, 17, 26, 38, 53, …",
     "big": true,
     "options": [
@@ -36079,7 +38475,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +3, +6, +9, +12, +15, +18. Jadi angka berikutnya adalah 71."
    },
    {
-    "no": 1264,
+    "no": 1356,
+    "kind": "angka",
     "text": "6, 18, 21, 63, 66, 198, …",
     "big": true,
     "options": [
@@ -36104,7 +38501,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +3, dan seterusnya. Jadi angka berikutnya adalah 201."
    },
    {
-    "no": 1265,
+    "no": 1357,
+    "kind": "angka",
     "text": "44, 56, …, 80, 92, 104, 116",
     "big": true,
     "options": [
@@ -36129,7 +38527,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 12. Jadi angka yang hilang adalah 68."
    },
    {
-    "no": 1266,
+    "no": 1358,
+    "kind": "angka",
     "text": "20, 26, 24, 30, 28, 34, 32, …",
     "big": true,
     "options": [
@@ -36154,7 +38553,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +6, lalu −2. Jadi angka berikutnya adalah 38."
    },
    {
-    "no": 1267,
+    "no": 1359,
+    "kind": "angka",
     "text": "7, 12, 19, 28, 39, …",
     "big": true,
     "options": [
@@ -36179,7 +38579,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 3: 2², 3², 4², … Jadi angka berikutnya adalah 52."
    },
    {
-    "no": 1268,
+    "no": 1360,
+    "kind": "angka",
     "text": "11, 12, 14, 18, 26, 42, …",
     "big": true,
     "options": [
@@ -36204,7 +38605,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 74."
    },
    {
-    "no": 1269,
+    "no": 1361,
+    "kind": "angka",
     "text": "8, 9, 11, 15, 23, 39, …",
     "big": true,
     "options": [
@@ -36229,7 +38631,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 71."
    },
    {
-    "no": 1270,
+    "no": 1362,
+    "kind": "angka",
     "text": "123, 119, 115, 111, 107, 103, …",
     "big": true,
     "options": [
@@ -36254,7 +38657,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 4. Jadi angka berikutnya adalah 99."
    },
    {
-    "no": 1271,
+    "no": 1363,
+    "kind": "angka",
     "text": "7, 12, …, 28, 39, 52",
     "big": true,
     "options": [
@@ -36279,7 +38683,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 3: 2², 3², 4², … Jadi angka yang hilang adalah 19."
    },
    {
-    "no": 1272,
+    "no": 1364,
+    "kind": "angka",
     "text": "13, 19, 17, 23, 21, 27, 25, …",
     "big": true,
     "options": [
@@ -36304,7 +38709,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +6, lalu −2. Jadi angka berikutnya adalah 31."
    },
    {
-    "no": 1273,
+    "no": 1365,
+    "kind": "angka",
     "text": "14, 19, 20, 26, 26, 33, 32, …",
     "big": true,
     "options": [
@@ -36329,7 +38735,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (14, 20, …) +6, suku genap (19, 26, …) +7. Jadi angka berikutnya adalah 40."
    },
    {
-    "no": 1274,
+    "no": 1366,
+    "kind": "angka",
     "text": "4, 12, 36, 108, …",
     "big": true,
     "options": [
@@ -36354,7 +38761,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 324."
    },
    {
-    "no": 1275,
+    "no": 1367,
+    "kind": "angka",
     "text": "6, 9, 15, 24, 39, 63, …",
     "big": true,
     "options": [
@@ -36379,7 +38787,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 102."
    },
    {
-    "no": 1276,
+    "no": 1368,
+    "kind": "angka",
     "text": "5, 7, 10, 14, 19, 25, …",
     "big": true,
     "options": [
@@ -36404,7 +38813,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +2, +3, +4, +5, +6, +7. Jadi angka berikutnya adalah 32."
    },
    {
-    "no": 1277,
+    "no": 1369,
+    "kind": "angka",
     "text": "7, 8, 12, 19, 29, 42, …",
     "big": true,
     "options": [
@@ -36429,7 +38839,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +1, +4, +7, +10, +13, +16. Jadi angka berikutnya adalah 58."
    },
    {
-    "no": 1278,
+    "no": 1370,
+    "kind": "angka",
     "text": "7, 9, 16, 25, 41, 66, …",
     "big": true,
     "options": [
@@ -36454,7 +38865,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 107."
    },
    {
-    "no": 1279,
+    "no": 1371,
+    "kind": "angka",
     "text": "6, 12, 24, 48, 96, …",
     "big": true,
     "options": [
@@ -36479,7 +38891,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 192."
    },
    {
-    "no": 1280,
+    "no": 1372,
+    "kind": "angka",
     "text": "14, 15, 17, 20, 24, 29, …",
     "big": true,
     "options": [
@@ -36504,7 +38917,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +1, +2, +3, +4, +5, +6. Jadi angka berikutnya adalah 35."
    },
    {
-    "no": 1281,
+    "no": 1373,
+    "kind": "angka",
     "text": "5, 4, 9, 13, …, 35, 57",
     "big": true,
     "options": [
@@ -36529,7 +38943,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 22."
    },
    {
-    "no": 1282,
+    "no": 1374,
+    "kind": "angka",
     "text": "13, 15, 19, …, 43, 75, 139",
     "big": true,
     "options": [
@@ -36554,7 +38969,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 27."
    },
    {
-    "no": 1283,
+    "no": 1375,
+    "kind": "angka",
     "text": "1, 3, 9, 27, …",
     "big": true,
     "options": [
@@ -36579,7 +38995,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 81."
    },
    {
-    "no": 1284,
+    "no": 1376,
+    "kind": "angka",
     "text": "111, 108, 105, 102, 99, 96, …",
     "big": true,
     "options": [
@@ -36604,7 +39021,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 3. Jadi angka berikutnya adalah 93."
    },
    {
-    "no": 1285,
+    "no": 1377,
+    "kind": "angka",
     "text": "37, 50, 65, …, 101, 122",
     "big": true,
     "options": [
@@ -36629,7 +39047,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 1: 6², 7², 8², … Jadi angka yang hilang adalah 82."
    },
    {
-    "no": 1286,
+    "no": 1378,
+    "kind": "angka",
     "text": "19, 23, 30, 40, 53, 69, …",
     "big": true,
     "options": [
@@ -36654,7 +39073,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 88."
    },
    {
-    "no": 1287,
+    "no": 1379,
+    "kind": "angka",
     "text": "2, 7, 7, 12, 12, 17, 17, …",
     "big": true,
     "options": [
@@ -36679,7 +39099,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 7, …) +5, suku genap (7, 12, …) +5. Jadi angka berikutnya adalah 22."
    },
    {
-    "no": 1288,
+    "no": 1380,
+    "kind": "angka",
     "text": "15, 27, 17, 29, 19, 31, 21, …",
     "big": true,
     "options": [
@@ -36704,7 +39125,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (15, 17, …) +2, suku genap (27, 29, …) +2. Jadi angka berikutnya adalah 33."
    },
    {
-    "no": 1289,
+    "no": 1381,
+    "kind": "angka",
     "text": "47, 55, 63, 71, 79, 87, …",
     "big": true,
     "options": [
@@ -36729,7 +39151,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 95."
    },
    {
-    "no": 1290,
+    "no": 1382,
+    "kind": "angka",
     "text": "6, 12, 17, 34, 39, 78, …",
     "big": true,
     "options": [
@@ -36754,7 +39177,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 83."
    },
    {
-    "no": 1291,
+    "no": 1383,
+    "kind": "angka",
     "text": "28, 39, 52, 67, 84, …",
     "big": true,
     "options": [
@@ -36779,7 +39203,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 3: 5², 6², 7², … Jadi angka berikutnya adalah 103."
    },
    {
-    "no": 1292,
+    "no": 1384,
+    "kind": "angka",
     "text": "31, 40, 37, 46, …, 52, 49, 58",
     "big": true,
     "options": [
@@ -36804,7 +39229,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +9, lalu −3. Jadi angka yang hilang adalah 43."
    },
    {
-    "no": 1293,
+    "no": 1385,
+    "kind": "angka",
     "text": "2, 5, 10, 17, 26, 37, …",
     "big": true,
     "options": [
@@ -36829,7 +39255,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +3, +5, +7, +9, +11, +13. Jadi angka berikutnya adalah 50."
    },
    {
-    "no": 1294,
+    "no": 1386,
+    "kind": "angka",
     "text": "12, 53, 17, 50, 22, 47, 27, …",
     "big": true,
     "options": [
@@ -36854,7 +39281,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (12, 17, …) +5, suku genap (53, 50, …) −3. Jadi angka berikutnya adalah 44."
    },
    {
-    "no": 1295,
+    "no": 1387,
+    "kind": "angka",
     "text": "11, 13, 16, 20, 25, 31, …",
     "big": true,
     "options": [
@@ -36879,7 +39307,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +2, +3, +4, +5, +6, +7. Jadi angka berikutnya adalah 38."
    },
    {
-    "no": 1296,
+    "no": 1388,
+    "kind": "angka",
     "text": "103, 97, 91, 85, 79, 73, …",
     "big": true,
     "options": [
@@ -36904,7 +39333,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 67."
    },
    {
-    "no": 1297,
+    "no": 1389,
+    "kind": "angka",
     "text": "39, 51, 49, 61, 59, 71, 69, …",
     "big": true,
     "options": [
@@ -36929,7 +39359,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +12, lalu −2. Jadi angka berikutnya adalah 81."
    },
    {
-    "no": 1298,
+    "no": 1390,
+    "kind": "angka",
     "text": "53, 66, 79, 92, 105, …, 131",
     "big": true,
     "options": [
@@ -36954,7 +39385,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 13. Jadi angka yang hilang adalah 118."
    },
    {
-    "no": 1299,
+    "no": 1391,
+    "kind": "angka",
     "text": "5, 3, 8, 11, 19, 30, …",
     "big": true,
     "options": [
@@ -36979,7 +39411,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 49."
    },
    {
-    "no": 1300,
+    "no": 1392,
+    "kind": "angka",
     "text": "3, 5, …, 17, 33, 65, 129",
     "big": true,
     "options": [
@@ -37004,7 +39437,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka yang hilang adalah 9."
    },
    {
-    "no": 1301,
+    "no": 1393,
+    "kind": "angka",
     "text": "13, 14, 16, 20, 28, 44, …",
     "big": true,
     "options": [
@@ -37029,7 +39463,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 76."
    },
    {
-    "no": 1302,
+    "no": 1394,
+    "kind": "angka",
     "text": "2, 7, 4, 9, 6, …, 8, 13",
     "big": true,
     "options": [
@@ -37054,7 +39489,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 4, …) +2, suku genap (7, 9, …) +2. Jadi angka yang hilang adalah 11."
    },
    {
-    "no": 1303,
+    "no": 1395,
+    "kind": "angka",
     "text": "114, 111, 108, 105, 102, …, 96",
     "big": true,
     "options": [
@@ -37079,7 +39515,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 3. Jadi angka yang hilang adalah 99."
    },
    {
-    "no": 1304,
+    "no": 1396,
+    "kind": "angka",
     "text": "18, 19, …, 27, 34, 43, 54",
     "big": true,
     "options": [
@@ -37104,7 +39541,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka yang hilang adalah 22."
    },
    {
-    "no": 1305,
+    "no": 1397,
+    "kind": "angka",
     "text": "32, 40, 37, 45, 42, 50, 47, …",
     "big": true,
     "options": [
@@ -37129,7 +39567,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +8, lalu −3. Jadi angka berikutnya adalah 55."
    },
    {
-    "no": 1306,
+    "no": 1398,
+    "kind": "angka",
     "text": "18, 23, 30, …, 50, 63, 78",
     "big": true,
     "options": [
@@ -37154,7 +39593,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 39."
    },
    {
-    "no": 1307,
+    "no": 1399,
+    "kind": "angka",
     "text": "19, 13, 24, 20, 29, 27, 34, …",
     "big": true,
     "options": [
@@ -37179,7 +39619,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (19, 24, …) +5, suku genap (13, 20, …) +7. Jadi angka berikutnya adalah 34."
    },
    {
-    "no": 1308,
+    "no": 1400,
+    "kind": "angka",
     "text": "1, 4, 5, 9, 14, …, 37",
     "big": true,
     "options": [
@@ -37204,7 +39645,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 23."
    },
    {
-    "no": 1309,
+    "no": 1401,
+    "kind": "angka",
     "text": "3, 4, 6, 10, 18, 34, …",
     "big": true,
     "options": [
@@ -37229,7 +39671,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 66."
    },
    {
-    "no": 1310,
+    "no": 1402,
+    "kind": "angka",
     "text": "6, 8, …, 24, 38, 56, 78",
     "big": true,
     "options": [
@@ -37254,7 +39697,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka yang hilang adalah 14."
    },
    {
-    "no": 1311,
+    "no": 1403,
+    "kind": "angka",
     "text": "25, 32, 26, 33, 27, 34, …, 35",
     "big": true,
     "options": [
@@ -37279,7 +39723,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +7, lalu −6. Jadi angka yang hilang adalah 28."
    },
    {
-    "no": 1312,
+    "no": 1404,
+    "kind": "angka",
     "text": "5, 2, 7, …, 16, 25, 41",
     "big": true,
     "options": [
@@ -37304,7 +39749,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 9."
    },
    {
-    "no": 1313,
+    "no": 1405,
+    "kind": "angka",
     "text": "15, 17, 21, 27, 35, 45, …",
     "big": true,
     "options": [
@@ -37329,7 +39775,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +2, +4, +6, +8, +10, +12. Jadi angka berikutnya adalah 57."
    },
    {
-    "no": 1314,
+    "no": 1406,
+    "kind": "angka",
     "text": "10, 15, 24, 37, 54, 75, …",
     "big": true,
     "options": [
@@ -37354,7 +39801,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka berikutnya adalah 100."
    },
    {
-    "no": 1315,
+    "no": 1407,
+    "kind": "angka",
     "text": "5, 3, 8, 11, 19, …, 49",
     "big": true,
     "options": [
@@ -37379,7 +39827,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 30."
    },
    {
-    "no": 1316,
+    "no": 1408,
+    "kind": "angka",
     "text": "64, 125, 216, 343, …",
     "big": true,
     "options": [
@@ -37404,7 +39853,8 @@ window.BANK3 = [
     "explain": "Bilangan pangkat tiga berurutan: 4³, 5³, 6³, … Jadi angka berikutnya adalah 512."
    },
    {
-    "no": 1317,
+    "no": 1409,
+    "kind": "angka",
     "text": "4, 7, 13, 25, 49, …, 193",
     "big": true,
     "options": [
@@ -37429,7 +39879,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 97."
    },
    {
-    "no": 1318,
+    "no": 1410,
+    "kind": "angka",
     "text": "29, 40, 35, 46, 41, 52, …, 58",
     "big": true,
     "options": [
@@ -37454,7 +39905,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +11, lalu −5. Jadi angka yang hilang adalah 47."
    },
    {
-    "no": 1319,
+    "no": 1411,
+    "kind": "angka",
     "text": "12, 13, 17, 24, …, 47, 63",
     "big": true,
     "options": [
@@ -37479,7 +39931,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +1, +4, +7, +10, +13, +16. Jadi angka yang hilang adalah 34."
    },
    {
-    "no": 1320,
+    "no": 1412,
+    "kind": "angka",
     "text": "2, 6, 11, …, 38, 114, 119",
     "big": true,
     "options": [
@@ -37504,7 +39957,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +5, dan seterusnya. Jadi angka yang hilang adalah 33."
    },
    {
-    "no": 1321,
+    "no": 1413,
+    "kind": "angka",
     "text": "15, 18, …, 36, 60, 108, 204",
     "big": true,
     "options": [
@@ -37529,7 +39983,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 24."
    },
    {
-    "no": 1322,
+    "no": 1414,
+    "kind": "angka",
     "text": "2, 3, 5, 8, 12, 17, …",
     "big": true,
     "options": [
@@ -37554,7 +40009,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +1, +2, +3, +4, +5, +6. Jadi angka berikutnya adalah 23."
    },
    {
-    "no": 1323,
+    "no": 1415,
+    "kind": "angka",
     "text": "10, 11, 13, 17, 25, 41, …",
     "big": true,
     "options": [
@@ -37579,7 +40035,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 73."
    },
    {
-    "no": 1324,
+    "no": 1416,
+    "kind": "angka",
     "text": "17, 21, 28, 38, 51, 67, …",
     "big": true,
     "options": [
@@ -37604,7 +40061,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +4, +7, +10, +13, +16, +19. Jadi angka berikutnya adalah 86."
    },
    {
-    "no": 1325,
+    "no": 1417,
+    "kind": "angka",
     "text": "18, 46, 21, 44, 24, 42, …, 40",
     "big": true,
     "options": [
@@ -37629,7 +40087,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (18, 21, …) +3, suku genap (46, 44, …) −2. Jadi angka yang hilang adalah 27."
    },
    {
-    "no": 1326,
+    "no": 1418,
+    "kind": "angka",
     "text": "5, 10, 20, 40, 80, …",
     "big": true,
     "options": [
@@ -37654,7 +40113,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka berikutnya adalah 160."
    },
    {
-    "no": 1327,
+    "no": 1419,
+    "kind": "angka",
     "text": "94, 90, 86, 82, 78, 74, …",
     "big": true,
     "options": [
@@ -37679,7 +40139,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 4. Jadi angka berikutnya adalah 70."
    },
    {
-    "no": 1328,
+    "no": 1420,
+    "kind": "angka",
     "text": "10, 17, 26, 37, 50, …",
     "big": true,
     "options": [
@@ -37704,7 +40165,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 1: 3², 4², 5², … Jadi angka berikutnya adalah 65."
    },
    {
-    "no": 1329,
+    "no": 1421,
+    "kind": "angka",
     "text": "4, 8, 13, 26, 31, 62, …",
     "big": true,
     "options": [
@@ -37729,7 +40191,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +5, dan seterusnya. Jadi angka berikutnya adalah 67."
    },
    {
-    "no": 1330,
+    "no": 1422,
+    "kind": "angka",
     "text": "27, 64, 125, 216, …",
     "big": true,
     "options": [
@@ -37754,7 +40217,8 @@ window.BANK3 = [
     "explain": "Bilangan pangkat tiga berurutan: 3³, 4³, 5³, … Jadi angka berikutnya adalah 343."
    },
    {
-    "no": 1331,
+    "no": 1423,
+    "kind": "angka",
     "text": "11, 13, 19, 29, 43, 61, …",
     "big": true,
     "options": [
@@ -37779,7 +40243,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka berikutnya adalah 83."
    },
    {
-    "no": 1332,
+    "no": 1424,
+    "kind": "angka",
     "text": "9, 5, 14, 19, 33, 52, …",
     "big": true,
     "options": [
@@ -37804,7 +40269,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 85."
    },
    {
-    "no": 1333,
+    "no": 1425,
+    "kind": "angka",
     "text": "4, 8, 16, 32, …, 128",
     "big": true,
     "options": [
@@ -37829,7 +40295,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 64."
    },
    {
-    "no": 1334,
+    "no": 1426,
+    "kind": "angka",
     "text": "18, 23, 32, 45, 62, …, 108",
     "big": true,
     "options": [
@@ -37854,7 +40321,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka yang hilang adalah 83."
    },
    {
-    "no": 1335,
+    "no": 1427,
+    "kind": "angka",
     "text": "1, 2, 6, 24, 120, …",
     "big": true,
     "options": [
@@ -37879,7 +40347,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka berikutnya adalah 720."
    },
    {
-    "no": 1336,
+    "no": 1428,
+    "kind": "angka",
     "text": "20, 22, 27, 35, 46, 60, …",
     "big": true,
     "options": [
@@ -37904,7 +40373,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +2, +5, +8, +11, +14, +17. Jadi angka berikutnya adalah 77."
    },
    {
-    "no": 1337,
+    "no": 1429,
+    "kind": "angka",
     "text": "29, 37, 35, 43, 41, 49, 47, …",
     "big": true,
     "options": [
@@ -37929,7 +40399,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +8, lalu −2. Jadi angka berikutnya adalah 55."
    },
    {
-    "no": 1338,
+    "no": 1430,
+    "kind": "angka",
     "text": "5, 10, 11, 22, 23, 46, …",
     "big": true,
     "options": [
@@ -37954,7 +40425,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×2, lalu +1, dan seterusnya. Jadi angka berikutnya adalah 47."
    },
    {
-    "no": 1339,
+    "no": 1431,
+    "kind": "angka",
     "text": "17, 22, 31, 44, 61, 82, …",
     "big": true,
     "options": [
@@ -37979,7 +40451,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +5, +9, +13, +17, +21, +25. Jadi angka berikutnya adalah 107."
    },
    {
-    "no": 1340,
+    "no": 1432,
+    "kind": "angka",
     "text": "16, 16, 22, 20, 28, 24, 34, …",
     "big": true,
     "options": [
@@ -38004,7 +40477,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (16, 22, …) +6, suku genap (16, 20, …) +4. Jadi angka berikutnya adalah 28."
    },
    {
-    "no": 1341,
+    "no": 1433,
+    "kind": "angka",
     "text": "7, 9, 13, 21, 37, 69, …",
     "big": true,
     "options": [
@@ -38029,7 +40503,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +2, +4, +8, +16, +32, +64. Jadi angka berikutnya adalah 133."
    },
    {
-    "no": 1342,
+    "no": 1434,
+    "kind": "angka",
     "text": "3, 6, 18, …, 360, 2160",
     "big": true,
     "options": [
@@ -38054,7 +40529,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 72."
    },
    {
-    "no": 1343,
+    "no": 1435,
+    "kind": "angka",
     "text": "3, 10, 17, 24, 31, 38, …",
     "big": true,
     "options": [
@@ -38079,7 +40555,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 7. Jadi angka berikutnya adalah 45."
    },
    {
-    "no": 1344,
+    "no": 1436,
+    "kind": "angka",
     "text": "31, 38, 36, 43, 41, 48, …, 53",
     "big": true,
     "options": [
@@ -38104,7 +40581,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +7, lalu −2. Jadi angka yang hilang adalah 46."
    },
    {
-    "no": 1345,
+    "no": 1437,
+    "kind": "angka",
     "text": "8, 3, 11, 14, …, 39, 64",
     "big": true,
     "options": [
@@ -38129,7 +40607,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 25."
    },
    {
-    "no": 1346,
+    "no": 1438,
+    "kind": "angka",
     "text": "126, 120, 114, 108, 102, 96, …",
     "big": true,
     "options": [
@@ -38154,7 +40633,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 90."
    },
    {
-    "no": 1347,
+    "no": 1439,
+    "kind": "angka",
     "text": "13, 24, 20, 31, 27, 38, 34, …",
     "big": true,
     "options": [
@@ -38179,7 +40659,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +11, lalu −4. Jadi angka berikutnya adalah 45."
    },
    {
-    "no": 1348,
+    "no": 1440,
+    "kind": "angka",
     "text": "88, 82, 76, 70, 64, 58, …",
     "big": true,
     "options": [
@@ -38204,7 +40685,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 6. Jadi angka berikutnya adalah 52."
    },
    {
-    "no": 1349,
+    "no": 1441,
+    "kind": "angka",
     "text": "6, 20, 9, 24, 12, 28, 15, …",
     "big": true,
     "options": [
@@ -38229,7 +40711,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (6, 9, …) +3, suku genap (20, 24, …) +4. Jadi angka berikutnya adalah 32."
    },
    {
-    "no": 1350,
+    "no": 1442,
+    "kind": "angka",
     "text": "29, 8, 33, 12, 37, 16, 41, …",
     "big": true,
     "options": [
@@ -38254,7 +40737,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 33, …) +4, suku genap (8, 12, …) +4. Jadi angka berikutnya adalah 20."
    },
    {
-    "no": 1351,
+    "no": 1443,
+    "kind": "angka",
     "text": "6, 12, 24, …, 96, 192",
     "big": true,
     "options": [
@@ -38279,7 +40763,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 48."
    },
    {
-    "no": 1352,
+    "no": 1444,
+    "kind": "angka",
     "text": "15, 16, 18, 22, 30, 46, …",
     "big": true,
     "options": [
@@ -38304,7 +40789,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +1, +2, +4, +8, +16, +32. Jadi angka berikutnya adalah 78."
    },
    {
-    "no": 1353,
+    "no": 1445,
+    "kind": "angka",
     "text": "2, 6, 8, 9, 14, 12, 20, …",
     "big": true,
     "options": [
@@ -38329,7 +40815,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (2, 8, …) +6, suku genap (6, 9, …) +3. Jadi angka berikutnya adalah 15."
    },
    {
-    "no": 1354,
+    "no": 1446,
+    "kind": "angka",
     "text": "4, 9, 16, 25, 36, …",
     "big": true,
     "options": [
@@ -38354,7 +40841,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 2², 3², 4², … Jadi angka berikutnya adalah 49."
    },
    {
-    "no": 1355,
+    "no": 1447,
+    "kind": "angka",
     "text": "5, 8, 15, 26, 41, 60, …",
     "big": true,
     "options": [
@@ -38379,7 +40867,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +3, +7, +11, +15, +19, +23. Jadi angka berikutnya adalah 83."
    },
    {
-    "no": 1356,
+    "no": 1448,
+    "kind": "angka",
     "text": "12, 43, 17, 41, 22, 39, …, 37",
     "big": true,
     "options": [
@@ -38404,7 +40893,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (12, 17, …) +5, suku genap (43, 41, …) −2. Jadi angka yang hilang adalah 27."
    },
    {
-    "no": 1357,
+    "no": 1449,
+    "kind": "angka",
     "text": "8, 9, 12, 17, 24, 33, …",
     "big": true,
     "options": [
@@ -38429,7 +40919,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka berikutnya adalah 44."
    },
    {
-    "no": 1358,
+    "no": 1450,
+    "kind": "angka",
     "text": "9, 14, 22, 33, 47, 64, …",
     "big": true,
     "options": [
@@ -38454,7 +40945,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 3: +5, +8, +11, +14, +17, +20. Jadi angka berikutnya adalah 84."
    },
    {
-    "no": 1359,
+    "no": 1451,
+    "kind": "angka",
     "text": "4, 12, 14, 42, 44, …, 134",
     "big": true,
     "options": [
@@ -38479,7 +40971,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: ×3, lalu +2, dan seterusnya. Jadi angka yang hilang adalah 132."
    },
    {
-    "no": 1360,
+    "no": 1452,
+    "kind": "angka",
     "text": "19, 25, 33, 43, 55, 69, …",
     "big": true,
     "options": [
@@ -38504,7 +40997,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +6, +8, +10, +12, +14, +16. Jadi angka berikutnya adalah 85."
    },
    {
-    "no": 1361,
+    "no": 1453,
+    "kind": "angka",
     "text": "7, 23, 9, 25, 11, 27, 13, …",
     "big": true,
     "options": [
@@ -38529,7 +41023,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (7, 9, …) +2, suku genap (23, 25, …) +2. Jadi angka berikutnya adalah 29."
    },
    {
-    "no": 1362,
+    "no": 1454,
+    "kind": "angka",
     "text": "4, 9, 13, 22, 35, 57, …",
     "big": true,
     "options": [
@@ -38554,7 +41049,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 92."
    },
    {
-    "no": 1363,
+    "no": 1455,
+    "kind": "angka",
     "text": "4, 8, 16, …, 64, 128",
     "big": true,
     "options": [
@@ -38579,7 +41075,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 2. Jadi angka yang hilang adalah 32."
    },
    {
-    "no": 1364,
+    "no": 1456,
+    "kind": "angka",
     "text": "6, 11, 18, …, 38, 51, 66",
     "big": true,
     "options": [
@@ -38604,7 +41101,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka yang hilang adalah 27."
    },
    {
-    "no": 1365,
+    "no": 1457,
+    "kind": "angka",
     "text": "12, 25, 38, 51, 64, 77, …",
     "big": true,
     "options": [
@@ -38629,7 +41127,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 13. Jadi angka berikutnya adalah 90."
    },
    {
-    "no": 1366,
+    "no": 1458,
+    "kind": "angka",
     "text": "4, 4, 9, 8, 14, 12, …, 16",
     "big": true,
     "options": [
@@ -38654,7 +41153,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (4, 9, …) +5, suku genap (4, 8, …) +4. Jadi angka yang hilang adalah 19."
    },
    {
-    "no": 1367,
+    "no": 1459,
+    "kind": "angka",
     "text": "14, 17, 23, 35, 59, …, 203",
     "big": true,
     "options": [
@@ -38679,7 +41179,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka yang hilang adalah 107."
    },
    {
-    "no": 1368,
+    "no": 1460,
+    "kind": "angka",
     "text": "5, 27, 7, 29, 9, 31, 11, …",
     "big": true,
     "options": [
@@ -38704,7 +41205,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (5, 7, …) +2, suku genap (27, 29, …) +2. Jadi angka berikutnya adalah 33."
    },
    {
-    "no": 1369,
+    "no": 1461,
+    "kind": "angka",
     "text": "4, 16, 28, 40, 52, 64, …",
     "big": true,
     "options": [
@@ -38729,7 +41231,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 12. Jadi angka berikutnya adalah 76."
    },
    {
-    "no": 1370,
+    "no": 1462,
+    "kind": "angka",
     "text": "14, 19, 26, 35, 46, 59, …",
     "big": true,
     "options": [
@@ -38754,7 +41257,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +5, +7, +9, +11, +13, +15. Jadi angka berikutnya adalah 74."
    },
    {
-    "no": 1371,
+    "no": 1463,
+    "kind": "angka",
     "text": "6, 10, 15, 21, 28, 36, …",
     "big": true,
     "options": [
@@ -38779,7 +41283,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +4, +5, +6, +7, +8, +9. Jadi angka berikutnya adalah 45."
    },
    {
-    "no": 1372,
+    "no": 1464,
+    "kind": "angka",
     "text": "6, 7, 13, 20, 33, …, 86",
     "big": true,
     "options": [
@@ -38804,7 +41309,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 53."
    },
    {
-    "no": 1373,
+    "no": 1465,
+    "kind": "angka",
     "text": "29, 9, 33, 14, 37, 19, …, 24",
     "big": true,
     "options": [
@@ -38829,7 +41335,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 33, …) +4, suku genap (9, 14, …) +5. Jadi angka yang hilang adalah 41."
    },
    {
-    "no": 1374,
+    "no": 1466,
+    "kind": "angka",
     "text": "10, 22, 18, 30, 26, 38, 34, …",
     "big": true,
     "options": [
@@ -38854,7 +41361,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +12, lalu −4. Jadi angka berikutnya adalah 46."
    },
    {
-    "no": 1375,
+    "no": 1467,
+    "kind": "angka",
     "text": "2, 4, 6, 10, 16, 26, …",
     "big": true,
     "options": [
@@ -38879,7 +41387,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 42."
    },
    {
-    "no": 1376,
+    "no": 1468,
+    "kind": "angka",
     "text": "9, 10, 13, 18, 25, 34, …",
     "big": true,
     "options": [
@@ -38904,7 +41413,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 2: +1, +3, +5, +7, +9, +11. Jadi angka berikutnya adalah 45."
    },
    {
-    "no": 1377,
+    "no": 1469,
+    "kind": "angka",
     "text": "119, 113, …, 101, 95, 89, 83",
     "big": true,
     "options": [
@@ -38929,7 +41439,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 6. Jadi angka yang hilang adalah 107."
    },
    {
-    "no": 1378,
+    "no": 1470,
+    "kind": "angka",
     "text": "30, 38, 46, 54, 62, 70, …",
     "big": true,
     "options": [
@@ -38954,7 +41465,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 8. Jadi angka berikutnya adalah 78."
    },
    {
-    "no": 1379,
+    "no": 1471,
+    "kind": "angka",
     "text": "3, 41, 6, 38, 9, 35, 12, …",
     "big": true,
     "options": [
@@ -38979,7 +41491,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (3, 6, …) +3, suku genap (41, 38, …) −3. Jadi angka berikutnya adalah 32."
    },
    {
-    "no": 1380,
+    "no": 1472,
+    "kind": "angka",
     "text": "3, 8, 11, 19, 30, 49, …",
     "big": true,
     "options": [
@@ -39004,7 +41517,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka berikutnya adalah 79."
    },
    {
-    "no": 1381,
+    "no": 1473,
+    "kind": "angka",
     "text": "2, 8, 10, 18, 28, …, 74",
     "big": true,
     "options": [
@@ -39029,7 +41543,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 46."
    },
    {
-    "no": 1382,
+    "no": 1474,
+    "kind": "angka",
     "text": "1, 4, 9, 16, 25, …",
     "big": true,
     "options": [
@@ -39054,7 +41569,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan: 1², 2², 3², … Jadi angka berikutnya adalah 36."
    },
    {
-    "no": 1383,
+    "no": 1475,
+    "kind": "angka",
     "text": "5, 15, 45, 135, …",
     "big": true,
     "options": [
@@ -39079,7 +41595,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikali 3. Jadi angka berikutnya adalah 405."
    },
    {
-    "no": 1384,
+    "no": 1476,
+    "kind": "angka",
     "text": "113, 104, …, 86, 77, 68, 59",
     "big": true,
     "options": [
@@ -39104,7 +41621,8 @@ window.BANK3 = [
     "explain": "Setiap suku dikurangi 9. Jadi angka yang hilang adalah 95."
    },
    {
-    "no": 1385,
+    "no": 1477,
+    "kind": "angka",
     "text": "10, 12, 18, 28, 42, 60, …",
     "big": true,
     "options": [
@@ -39129,7 +41647,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 4: +2, +6, +10, +14, +18, +22. Jadi angka berikutnya adalah 82."
    },
    {
-    "no": 1386,
+    "no": 1478,
+    "kind": "angka",
     "text": "47, 53, 59, 65, 71, 77, …",
     "big": true,
     "options": [
@@ -39154,7 +41673,8 @@ window.BANK3 = [
     "explain": "Setiap suku ditambah 6. Jadi angka berikutnya adalah 83."
    },
    {
-    "no": 1387,
+    "no": 1479,
+    "kind": "angka",
     "text": "27, 28, 31, 32, 35, 36, 39, …",
     "big": true,
     "options": [
@@ -39179,7 +41699,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (27, 31, …) +4, suku genap (28, 32, …) +4. Jadi angka berikutnya adalah 40."
    },
    {
-    "no": 1388,
+    "no": 1480,
+    "kind": "angka",
     "text": "3, 3, …, 9, 15, 24, 39",
     "big": true,
     "options": [
@@ -39204,7 +41725,8 @@ window.BANK3 = [
     "explain": "Setiap suku adalah jumlah dua suku sebelumnya. Jadi angka yang hilang adalah 6."
    },
    {
-    "no": 1389,
+    "no": 1481,
+    "kind": "angka",
     "text": "14, 19, 25, 32, …, 49, 59",
     "big": true,
     "options": [
@@ -39229,7 +41751,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +5, +6, +7, +8, +9, +10. Jadi angka yang hilang adalah 40."
    },
    {
-    "no": 1390,
+    "no": 1482,
+    "kind": "angka",
     "text": "29, 22, 31, 29, 33, 36, 35, …",
     "big": true,
     "options": [
@@ -39254,7 +41777,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (29, 31, …) +2, suku genap (22, 29, …) +7. Jadi angka berikutnya adalah 43."
    },
    {
-    "no": 1391,
+    "no": 1483,
+    "kind": "angka",
     "text": "18, 30, 24, 37, 30, 44, 36, …",
     "big": true,
     "options": [
@@ -39279,7 +41803,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (18, 24, …) +6, suku genap (30, 37, …) +7. Jadi angka berikutnya adalah 51."
    },
    {
-    "no": 1392,
+    "no": 1484,
+    "kind": "angka",
     "text": "9, 23, 13, 28, 17, 33, 21, …",
     "big": true,
     "options": [
@@ -39304,7 +41829,8 @@ window.BANK3 = [
     "explain": "Ada dua deret yang berselang-seling: suku ganjil (9, 13, …) +4, suku genap (23, 28, …) +5. Jadi angka berikutnya adalah 38."
    },
    {
-    "no": 1393,
+    "no": 1485,
+    "kind": "angka",
     "text": "10, 13, 19, 31, 55, 103, …",
     "big": true,
     "options": [
@@ -39329,7 +41855,8 @@ window.BANK3 = [
     "explain": "Selisihnya selalu dikali 2: +3, +6, +12, +24, +48, +96. Jadi angka berikutnya adalah 199."
    },
    {
-    "no": 1394,
+    "no": 1486,
+    "kind": "angka",
     "text": "2, 5, …, 17, 26, 37",
     "big": true,
     "options": [
@@ -39354,7 +41881,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 1: 1², 2², 3², … Jadi angka yang hilang adalah 10."
    },
    {
-    "no": 1395,
+    "no": 1487,
+    "kind": "angka",
     "text": "3, 6, …, 72, 360, 2160",
     "big": true,
     "options": [
@@ -39379,7 +41907,8 @@ window.BANK3 = [
     "explain": "Pengali bertambah 1: ×2, ×3, ×4, ×5, … Jadi angka yang hilang adalah 18."
    },
    {
-    "no": 1396,
+    "no": 1488,
+    "kind": "angka",
     "text": "35, 41, 39, 45, 43, …, 47, 53",
     "big": true,
     "options": [
@@ -39404,7 +41933,8 @@ window.BANK3 = [
     "explain": "Operasi bergantian: +6, lalu −2. Jadi angka yang hilang adalah 49."
    },
    {
-    "no": 1397,
+    "no": 1489,
+    "kind": "angka",
     "text": "7, 10, 14, 19, 25, 32, …",
     "big": true,
     "options": [
@@ -39429,7 +41959,8 @@ window.BANK3 = [
     "explain": "Selisihnya bertambah 1: +3, +4, +5, +6, +7, +8. Jadi angka berikutnya adalah 40."
    },
    {
-    "no": 1398,
+    "no": 1490,
+    "kind": "angka",
     "text": "38, 51, 66, 83, 102, …",
     "big": true,
     "options": [
@@ -39454,7 +41985,8 @@ window.BANK3 = [
     "explain": "Bilangan kuadrat berurutan ditambah 2: 6², 7², 8², … Jadi angka berikutnya adalah 123."
    },
    {
-    "no": 1399,
+    "no": 1491,
+    "kind": "angka",
     "text": "132, 128, 124, …, 116, 112, 108",
     "big": true,
     "options": [
@@ -39477,30 +42009,2114 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Setiap suku dikurangi 4. Jadi angka yang hilang adalah 120."
+   },
+   {
+    "no": 1492,
+    "kind": "huruf",
+    "text": "N, P, R, T, V, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Y"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "W"
+     },
+     {
+      "key": "D",
+      "text": "Z"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah X."
+   },
+   {
+    "no": 1493,
+    "kind": "huruf",
+    "text": "C, F, D, G, E, H, F, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "I"
+     },
+     {
+      "key": "B",
+      "text": "K"
+     },
+     {
+      "key": "C",
+      "text": "G"
+     },
+     {
+      "key": "D",
+      "text": "L"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 3 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah I."
+   },
+   {
+    "no": 1494,
+    "kind": "huruf",
+    "text": "H, H, K, I, N, J, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "I"
+     },
+     {
+      "key": "B",
+      "text": "J"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah K."
+   },
+   {
+    "no": 1495,
+    "kind": "huruf",
+    "text": "G, K, I, M, K, O, M, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Q"
+     },
+     {
+      "key": "B",
+      "text": "P"
+     },
+     {
+      "key": "C",
+      "text": "R"
+     },
+     {
+      "key": "D",
+      "text": "S"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 4 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah Q."
+   },
+   {
+    "no": 1496,
+    "kind": "huruf",
+    "text": "Y, W, T, P, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "E"
+     },
+     {
+      "key": "B",
+      "text": "G"
+     },
+     {
+      "key": "C",
+      "text": "C"
+     },
+     {
+      "key": "D",
+      "text": "D"
+     }
+    ],
+    "answer": "A",
+    "explain": "Langkahnya bertambah satu: −2, −3, −4, −5, −6. Jadi huruf berikutnya adalah E."
+   },
+   {
+    "no": 1497,
+    "kind": "huruf",
+    "text": "A, F, K, P, U, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "X"
+     },
+     {
+      "key": "B",
+      "text": "Z"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "Y"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 5 langkah (lewati 4 huruf). Jadi huruf berikutnya adalah Z."
+   },
+   {
+    "no": 1498,
+    "kind": "huruf",
+    "text": "E, J, I, N, M, R, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "V"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "W"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah V."
+   },
+   {
+    "no": 1499,
+    "kind": "huruf",
+    "text": "B, G, E, J, H, M, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 5 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah P."
+   },
+   {
+    "no": 1500,
+    "kind": "huruf",
+    "text": "A, E, C, G, E, I, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "K"
+     },
+     {
+      "key": "B",
+      "text": "L"
+     },
+     {
+      "key": "C",
+      "text": "I"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 4 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah K."
+   },
+   {
+    "no": 1501,
+    "kind": "huruf",
+    "text": "E, F, H, K, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "T"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "W"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "A",
+    "explain": "Langkahnya bertambah satu: +1, +2, +3, +4, +5. Jadi huruf berikutnya adalah T."
+   },
+   {
+    "no": 1502,
+    "kind": "huruf",
+    "text": "C, H, G, L, K, P, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "U"
+     },
+     {
+      "key": "B",
+      "text": "T"
+     },
+     {
+      "key": "C",
+      "text": "R"
+     },
+     {
+      "key": "D",
+      "text": "S"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah T."
+   },
+   {
+    "no": 1503,
+    "kind": "huruf",
+    "text": "P, M, J, G, D, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "B"
+     },
+     {
+      "key": "B",
+      "text": "A"
+     },
+     {
+      "key": "C",
+      "text": "D"
+     },
+     {
+      "key": "D",
+      "text": "C"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf mundur 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah A."
+   },
+   {
+    "no": 1504,
+    "kind": "huruf",
+    "text": "E, E, H, F, K, G, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "H"
+     },
+     {
+      "key": "B",
+      "text": "K"
+     },
+     {
+      "key": "C",
+      "text": "J"
+     },
+     {
+      "key": "D",
+      "text": "G"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah H."
+   },
+   {
+    "no": 1505,
+    "kind": "huruf",
+    "text": "E, I, H, L, K, O, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "U"
+     },
+     {
+      "key": "B",
+      "text": "P"
+     },
+     {
+      "key": "C",
+      "text": "R"
+     },
+     {
+      "key": "D",
+      "text": "S"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 4 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah R."
+   },
+   {
+    "no": 1506,
+    "kind": "huruf",
+    "text": "Z, X, U, Q, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "D"
+     },
+     {
+      "key": "B",
+      "text": "H"
+     },
+     {
+      "key": "C",
+      "text": "I"
+     },
+     {
+      "key": "D",
+      "text": "F"
+     }
+    ],
+    "answer": "D",
+    "explain": "Langkahnya bertambah satu: −2, −3, −4, −5, −6. Jadi huruf berikutnya adalah F."
+   },
+   {
+    "no": 1507,
+    "kind": "huruf",
+    "text": "Y, V, S, P, M, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "I"
+     },
+     {
+      "key": "B",
+      "text": "M"
+     },
+     {
+      "key": "C",
+      "text": "H"
+     },
+     {
+      "key": "D",
+      "text": "J"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf mundur 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah J."
+   },
+   {
+    "no": 1508,
+    "kind": "huruf",
+    "text": "Y, X, V, S, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "J"
+     },
+     {
+      "key": "B",
+      "text": "I"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "H"
+     }
+    ],
+    "answer": "A",
+    "explain": "Langkahnya bertambah satu: −1, −2, −3, −4, −5. Jadi huruf berikutnya adalah J."
+   },
+   {
+    "no": 1509,
+    "kind": "huruf",
+    "text": "B, D, F, H, J, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "K"
+     },
+     {
+      "key": "B",
+      "text": "M"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "L"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1510,
+    "kind": "huruf",
+    "text": "B, Q, E, O, H, M, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "M"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "I"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah K."
+   },
+   {
+    "no": 1511,
+    "kind": "huruf",
+    "text": "V, R, N, J, F, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "D"
+     },
+     {
+      "key": "B",
+      "text": "B"
+     },
+     {
+      "key": "C",
+      "text": "E"
+     },
+     {
+      "key": "D",
+      "text": "C"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf mundur 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah B."
+   },
+   {
+    "no": 1512,
+    "kind": "huruf",
+    "text": "B, K, E, M, H, O, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Q"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 2. Jadi huruf berikutnya adalah Q."
+   },
+   {
+    "no": 1513,
+    "kind": "huruf",
+    "text": "O, Q, S, U, W, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "W"
+     },
+     {
+      "key": "B",
+      "text": "Z"
+     },
+     {
+      "key": "C",
+      "text": "X"
+     },
+     {
+      "key": "D",
+      "text": "Y"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah Y."
+   },
+   {
+    "no": 1514,
+    "kind": "huruf",
+    "text": "H, J, L, N, P, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "R"
+     },
+     {
+      "key": "B",
+      "text": "S"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "U"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah R."
+   },
+   {
+    "no": 1515,
+    "kind": "huruf",
+    "text": "D, I, H, M, L, Q, P, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "W"
+     },
+     {
+      "key": "B",
+      "text": "T"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "S"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah U."
+   },
+   {
+    "no": 1516,
+    "kind": "huruf",
+    "text": "V, S, P, M, J, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "H"
+     },
+     {
+      "key": "B",
+      "text": "I"
+     },
+     {
+      "key": "C",
+      "text": "J"
+     },
+     {
+      "key": "D",
+      "text": "G"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf mundur 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah G."
+   },
+   {
+    "no": 1517,
+    "kind": "huruf",
+    "text": "C, G, K, O, S, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "X"
+     },
+     {
+      "key": "B",
+      "text": "W"
+     },
+     {
+      "key": "C",
+      "text": "Z"
+     },
+     {
+      "key": "D",
+      "text": "Y"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah W."
+   },
+   {
+    "no": 1518,
+    "kind": "huruf",
+    "text": "A, C, F, J, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "W"
+     },
+     {
+      "key": "D",
+      "text": "U"
+     }
+    ],
+    "answer": "D",
+    "explain": "Langkahnya bertambah satu: +2, +3, +4, +5, +6. Jadi huruf berikutnya adalah U."
+   },
+   {
+    "no": 1519,
+    "kind": "huruf",
+    "text": "B, G, F, K, J, O, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "R"
+     },
+     {
+      "key": "D",
+      "text": "Q"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah S."
+   },
+   {
+    "no": 1520,
+    "kind": "huruf",
+    "text": "A, F, D, I, G, L, J, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "N"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "R"
+     },
+     {
+      "key": "D",
+      "text": "Q"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bergantian maju 5 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah O."
+   },
+   {
+    "no": 1521,
+    "kind": "huruf",
+    "text": "Q, P, N, K, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "E"
+     },
+     {
+      "key": "B",
+      "text": "D"
+     },
+     {
+      "key": "C",
+      "text": "C"
+     },
+     {
+      "key": "D",
+      "text": "B"
+     }
+    ],
+    "answer": "D",
+    "explain": "Langkahnya bertambah satu: −1, −2, −3, −4, −5. Jadi huruf berikutnya adalah B."
+   },
+   {
+    "no": 1522,
+    "kind": "huruf",
+    "text": "A, E, I, M, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "U"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "X"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap huruf maju 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah U."
+   },
+   {
+    "no": 1523,
+    "kind": "huruf",
+    "text": "F, I, H, K, J, M, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "P"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 3 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah O."
+   },
+   {
+    "no": 1524,
+    "kind": "huruf",
+    "text": "B, D, G, K, P, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "V"
+     },
+     {
+      "key": "B",
+      "text": "W"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "X"
+     }
+    ],
+    "answer": "A",
+    "explain": "Langkahnya bertambah satu: +2, +3, +4, +5, +6. Jadi huruf berikutnya adalah V."
+   },
+   {
+    "no": 1525,
+    "kind": "huruf",
+    "text": "F, G, H, I, J, K, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "K"
+     },
+     {
+      "key": "B",
+      "text": "P"
+     },
+     {
+      "key": "C",
+      "text": "L"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … maju 2. Jadi huruf berikutnya adalah M."
+   },
+   {
+    "no": 1526,
+    "kind": "huruf",
+    "text": "C, R, E, P, G, N, I, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1527,
+    "kind": "huruf",
+    "text": "E, J, H, M, K, P, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Q"
+     },
+     {
+      "key": "B",
+      "text": "U"
+     },
+     {
+      "key": "C",
+      "text": "S"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 5 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah S."
+   },
+   {
+    "no": 1528,
+    "kind": "huruf",
+    "text": "B, F, E, I, H, L, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "P"
+     },
+     {
+      "key": "B",
+      "text": "N"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 4 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah O."
+   },
+   {
+    "no": 1529,
+    "kind": "huruf",
+    "text": "U, Q, M, I, E, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "D"
+     },
+     {
+      "key": "B",
+      "text": "C"
+     },
+     {
+      "key": "C",
+      "text": "B"
+     },
+     {
+      "key": "D",
+      "text": "A"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf mundur 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah A."
+   },
+   {
+    "no": 1530,
+    "kind": "huruf",
+    "text": "Z, V, R, N, J, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "H"
+     },
+     {
+      "key": "B",
+      "text": "G"
+     },
+     {
+      "key": "C",
+      "text": "F"
+     },
+     {
+      "key": "D",
+      "text": "E"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap huruf mundur 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah F."
+   },
+   {
+    "no": 1531,
+    "kind": "huruf",
+    "text": "H, F, K, H, N, J, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "J"
+     },
+     {
+      "key": "B",
+      "text": "N"
+     },
+     {
+      "key": "C",
+      "text": "L"
+     },
+     {
+      "key": "D",
+      "text": "O"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 2. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1532,
+    "kind": "huruf",
+    "text": "D, F, H, J, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "N"
+     },
+     {
+      "key": "C",
+      "text": "M"
+     },
+     {
+      "key": "D",
+      "text": "Q"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah N."
+   },
+   {
+    "no": 1533,
+    "kind": "huruf",
+    "text": "B, U, D, T, F, S, H, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah R."
+   },
+   {
+    "no": 1534,
+    "kind": "huruf",
+    "text": "H, R, K, P, N, N, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "O"
+     },
+     {
+      "key": "B",
+      "text": "M"
+     },
+     {
+      "key": "C",
+      "text": "L"
+     },
+     {
+      "key": "D",
+      "text": "J"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1535,
+    "kind": "huruf",
+    "text": "O, M, K, I, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "E"
+     },
+     {
+      "key": "B",
+      "text": "F"
+     },
+     {
+      "key": "C",
+      "text": "G"
+     },
+     {
+      "key": "D",
+      "text": "D"
+     }
+    ],
+    "answer": "A",
+    "explain": "Setiap huruf mundur 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah E."
+   },
+   {
+    "no": 1536,
+    "kind": "huruf",
+    "text": "B, F, D, H, F, J, H, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "K"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "L"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 4 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1537,
+    "kind": "huruf",
+    "text": "I, K, M, O, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "T"
+     },
+     {
+      "key": "B",
+      "text": "S"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "V"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah S."
+   },
+   {
+    "no": 1538,
+    "kind": "huruf",
+    "text": "B, V, C, U, D, T, E, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "V"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "S"
+     },
+     {
+      "key": "D",
+      "text": "U"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah S."
+   },
+   {
+    "no": 1539,
+    "kind": "huruf",
+    "text": "P, R, T, V, X, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "V"
+     },
+     {
+      "key": "B",
+      "text": "Y"
+     },
+     {
+      "key": "C",
+      "text": "Z"
+     },
+     {
+      "key": "D",
+      "text": "X"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah Z."
+   },
+   {
+    "no": 1540,
+    "kind": "huruf",
+    "text": "C, W, F, V, I, U, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "U"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "T"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah T."
+   },
+   {
+    "no": 1541,
+    "kind": "huruf",
+    "text": "H, K, N, Q, T, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "X"
+     },
+     {
+      "key": "B",
+      "text": "U"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "W"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah W."
+   },
+   {
+    "no": 1542,
+    "kind": "huruf",
+    "text": "B, F, J, N, R, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "T"
+     },
+     {
+      "key": "B",
+      "text": "Y"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "X"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap huruf maju 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah V."
+   },
+   {
+    "no": 1543,
+    "kind": "huruf",
+    "text": "G, I, K, M, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "P"
+     },
+     {
+      "key": "B",
+      "text": "Q"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf maju 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah Q."
+   },
+   {
+    "no": 1544,
+    "kind": "huruf",
+    "text": "F, J, N, R, V, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Y"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "Z"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah Z."
+   },
+   {
+    "no": 1545,
+    "kind": "huruf",
+    "text": "B, C, E, H, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "T"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "Q"
+     }
+    ],
+    "answer": "D",
+    "explain": "Langkahnya bertambah satu: +1, +2, +3, +4, +5. Jadi huruf berikutnya adalah Q."
+   },
+   {
+    "no": 1546,
+    "kind": "huruf",
+    "text": "W, S, O, K, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "F"
+     },
+     {
+      "key": "B",
+      "text": "C"
+     },
+     {
+      "key": "C",
+      "text": "E"
+     },
+     {
+      "key": "D",
+      "text": "A"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf mundur 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah C."
+   },
+   {
+    "no": 1547,
+    "kind": "huruf",
+    "text": "F, K, G, L, H, M, I, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Q"
+     },
+     {
+      "key": "B",
+      "text": "L"
+     },
+     {
+      "key": "C",
+      "text": "N"
+     },
+     {
+      "key": "D",
+      "text": "P"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah N."
+   },
+   {
+    "no": 1548,
+    "kind": "huruf",
+    "text": "D, H, L, P, T, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Z"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "Y"
+     },
+     {
+      "key": "D",
+      "text": "X"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 4 langkah (lewati 3 huruf). Jadi huruf berikutnya adalah X."
+   },
+   {
+    "no": 1549,
+    "kind": "huruf",
+    "text": "A, F, E, J, I, N, M, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "P"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah R."
+   },
+   {
+    "no": 1550,
+    "kind": "huruf",
+    "text": "A, O, B, N, C, M, D, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "J"
+     },
+     {
+      "key": "B",
+      "text": "L"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1551,
+    "kind": "huruf",
+    "text": "D, J, G, K, J, L, M, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah M."
+   },
+   {
+    "no": 1552,
+    "kind": "huruf",
+    "text": "F, I, L, O, R, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "W"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "C",
+    "explain": "Setiap huruf maju 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah U."
+   },
+   {
+    "no": 1553,
+    "kind": "huruf",
+    "text": "A, L, B, M, C, N, D, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "O"
+     },
+     {
+      "key": "B",
+      "text": "Q"
+     },
+     {
+      "key": "C",
+      "text": "N"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah O."
+   },
+   {
+    "no": 1554,
+    "kind": "huruf",
+    "text": "E, H, K, N, Q, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "W"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "S"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "D",
+    "explain": "Setiap huruf maju 3 langkah (lewati 2 huruf). Jadi huruf berikutnya adalah T."
+   },
+   {
+    "no": 1555,
+    "kind": "huruf",
+    "text": "S, R, P, M, I, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "E"
+     },
+     {
+      "key": "B",
+      "text": "B"
+     },
+     {
+      "key": "C",
+      "text": "G"
+     },
+     {
+      "key": "D",
+      "text": "D"
+     }
+    ],
+    "answer": "D",
+    "explain": "Langkahnya bertambah satu: −1, −2, −3, −4, −5. Jadi huruf berikutnya adalah D."
+   },
+   {
+    "no": 1556,
+    "kind": "huruf",
+    "text": "E, T, H, S, K, R, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "P"
+     },
+     {
+      "key": "B",
+      "text": "Q"
+     },
+     {
+      "key": "C",
+      "text": "T"
+     },
+     {
+      "key": "D",
+      "text": "O"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah Q."
+   },
+   {
+    "no": 1557,
+    "kind": "huruf",
+    "text": "I, O, K, M, M, K, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "I"
+     },
+     {
+      "key": "B",
+      "text": "G"
+     },
+     {
+      "key": "C",
+      "text": "H"
+     },
+     {
+      "key": "D",
+      "text": "K"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah I."
+   },
+   {
+    "no": 1558,
+    "kind": "huruf",
+    "text": "T, R, P, N, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "M"
+     },
+     {
+      "key": "B",
+      "text": "J"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "I"
+     }
+    ],
+    "answer": "B",
+    "explain": "Setiap huruf mundur 2 langkah (lewati 1 huruf). Jadi huruf berikutnya adalah J."
+   },
+   {
+    "no": 1559,
+    "kind": "huruf",
+    "text": "C, K, E, L, G, M, I, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "P"
+     },
+     {
+      "key": "B",
+      "text": "N"
+     },
+     {
+      "key": "C",
+      "text": "O"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … maju 1. Jadi huruf berikutnya adalah N."
+   },
+   {
+    "no": 1560,
+    "kind": "huruf",
+    "text": "K, L, N, Q, U, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Z"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "Y"
+     }
+    ],
+    "answer": "A",
+    "explain": "Langkahnya bertambah satu: +1, +2, +3, +4, +5. Jadi huruf berikutnya adalah Z."
+   },
+   {
+    "no": 1561,
+    "kind": "huruf",
+    "text": "D, G, E, H, F, I, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "K"
+     },
+     {
+      "key": "B",
+      "text": "J"
+     },
+     {
+      "key": "C",
+      "text": "I"
+     },
+     {
+      "key": "D",
+      "text": "L"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bergantian maju 3 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah J."
+   },
+   {
+    "no": 1562,
+    "kind": "huruf",
+    "text": "A, D, B, E, C, F, D, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "E"
+     },
+     {
+      "key": "B",
+      "text": "F"
+     },
+     {
+      "key": "C",
+      "text": "G"
+     },
+     {
+      "key": "D",
+      "text": "H"
+     }
+    ],
+    "answer": "C",
+    "explain": "Bergantian maju 3 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah G."
+   },
+   {
+    "no": 1563,
+    "kind": "huruf",
+    "text": "F, J, H, L, J, N, L, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "Q"
+     },
+     {
+      "key": "B",
+      "text": "P"
+     },
+     {
+      "key": "C",
+      "text": "N"
+     },
+     {
+      "key": "D",
+      "text": "O"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bergantian maju 4 langkah lalu mundur 2 langkah. Jadi huruf berikutnya adalah P."
+   },
+   {
+    "no": 1564,
+    "kind": "huruf",
+    "text": "F, J, I, M, L, P, O, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "R"
+     },
+     {
+      "key": "B",
+      "text": "S"
+     },
+     {
+      "key": "C",
+      "text": "V"
+     },
+     {
+      "key": "D",
+      "text": "U"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bergantian maju 4 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah S."
+   },
+   {
+    "no": 1565,
+    "kind": "huruf",
+    "text": "A, Z, C, X, E, V, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "V"
+     },
+     {
+      "key": "C",
+      "text": "T"
+     },
+     {
+      "key": "D",
+      "text": "R"
+     }
+    ],
+    "answer": "C",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah T."
+   },
+   {
+    "no": 1566,
+    "kind": "huruf",
+    "text": "C, U, D, S, E, Q, F, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "R"
+     },
+     {
+      "key": "B",
+      "text": "Q"
+     },
+     {
+      "key": "C",
+      "text": "M"
+     },
+     {
+      "key": "D",
+      "text": "O"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah O."
+   },
+   {
+    "no": 1567,
+    "kind": "huruf",
+    "text": "A, X, C, V, E, T, G, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "S"
+     },
+     {
+      "key": "B",
+      "text": "R"
+     },
+     {
+      "key": "C",
+      "text": "Q"
+     },
+     {
+      "key": "D",
+      "text": "T"
+     }
+    ],
+    "answer": "B",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah R."
+   },
+   {
+    "no": 1568,
+    "kind": "huruf",
+    "text": "H, T, I, R, J, P, K, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "Q"
+     },
+     {
+      "key": "C",
+      "text": "M"
+     },
+     {
+      "key": "D",
+      "text": "N"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 1; huruf ke-2, 4, 6, … mundur 2. Jadi huruf berikutnya adalah N."
+   },
+   {
+    "no": 1569,
+    "kind": "huruf",
+    "text": "D, F, G, H, J, J, M, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "N"
+     },
+     {
+      "key": "C",
+      "text": "K"
+     },
+     {
+      "key": "D",
+      "text": "O"
+     }
+    ],
+    "answer": "A",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 3; huruf ke-2, 4, 6, … maju 2. Jadi huruf berikutnya adalah L."
+   },
+   {
+    "no": 1570,
+    "kind": "huruf",
+    "text": "H, P, J, O, L, N, N, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "L"
+     },
+     {
+      "key": "B",
+      "text": "O"
+     },
+     {
+      "key": "C",
+      "text": "P"
+     },
+     {
+      "key": "D",
+      "text": "M"
+     }
+    ],
+    "answer": "D",
+    "explain": "Dua deret berselang-seling: huruf ke-1, 3, 5, … maju 2; huruf ke-2, 4, 6, … mundur 1. Jadi huruf berikutnya adalah M."
+   },
+   {
+    "no": 1571,
+    "kind": "huruf",
+    "text": "F, K, J, O, N, S, R, …",
+    "big": true,
+    "options": [
+     {
+      "key": "A",
+      "text": "W"
+     },
+     {
+      "key": "B",
+      "text": "X"
+     },
+     {
+      "key": "C",
+      "text": "U"
+     },
+     {
+      "key": "D",
+      "text": "Z"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bergantian maju 5 langkah lalu mundur 1 langkah. Jadi huruf berikutnya adalah W."
    }
   ]
  },
  {
   "no": 7,
   "title": "Bangun Ruang",
-  "subtitle": "Tes Kemampuan Spasial 3D",
+  "subtitle": "Konstruksi Spasial & Jaring-Jaring Kubus",
   "minutes": 10,
   "draw": 20,
   "mix": {
-   "hitung": 8,
-   "lengkapi": 6,
-   "jaring": 6
+   "kubus": 6,
+   "hitung": 4,
+   "lengkapi": 2,
+   "jaring": 2,
+   "dadu": 2,
+   "cat": 2,
+   "luas": 2
   },
-  "instruction": "Soal terdiri atas tiga jenis: menghitung jumlah kubus pada susunan, menghitung kubus yang kurang agar susunan menjadi balok utuh, dan memilih jaring-jaring kubus. Pada gambar susunan, setiap kubus selalu ditopang kubus di bawahnya (tidak ada kubus melayang), jadi kubus yang tidak terlihat di bawah tumpukan tetap dihitung.",
+  "instruction": "Soal terdiri atas: memilih kubus yang dapat dibentuk dari jaring-jaring, memilih jaring-jaring kubus, menghitung kubus pada susunan, melengkapi balok, dadu, kubus yang dicat lalu dipotong, serta luas dan volume. Dua sisi kubus yang berhadapan tidak pernah terlihat bersamaan. Pada gambar susunan, setiap kubus selalu ditopang kubus di bawahnya (tidak ada kubus melayang), jadi kubus yang tidak terlihat di bawah tumpukan tetap dihitung.",
   "questions": [
    {
-    "no": 1400,
+    "no": 1572,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b001.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "B",
@@ -39508,20 +44124,20 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "14 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "D",
-      "text": "12 kubus"
+      "text": "6 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 2 + 2 = 12 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1401,
+    "no": 1573,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b002.svg",
     "options": [
@@ -39531,7 +44147,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "6 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "C",
@@ -39539,7 +44155,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "12 kubus"
+      "text": "6 kubus"
      }
     ],
     "answer": "C",
@@ -39548,13 +44164,13 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1402,
+    "no": 1574,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b003.svg",
     "options": [
      {
       "key": "A",
-      "text": "16 kubus"
+      "text": "13 kubus"
      },
      {
       "key": "B",
@@ -39566,16 +44182,16 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "13 kubus"
+      "text": "16 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 2 + 1 + 1 + 1 + 1 = 13 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1403,
+    "no": 1575,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b004.svg",
     "options": [
@@ -39585,7 +44201,7 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "12 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "C",
@@ -39593,7 +44209,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "11 kubus"
+      "text": "12 kubus"
      }
     ],
     "answer": "A",
@@ -39602,17 +44218,17 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1404,
+    "no": 1576,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b005.svg",
     "options": [
      {
       "key": "A",
-      "text": "15 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "B",
-      "text": "6 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "C",
@@ -39620,7 +44236,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "12 kubus"
+      "text": "15 kubus"
      }
     ],
     "answer": "C",
@@ -39629,7 +44245,7 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1405,
+    "no": 1577,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b006.svg",
     "options": [
@@ -39639,11 +44255,11 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "16 kubus"
+      "text": "17 kubus"
      },
      {
       "key": "C",
-      "text": "17 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "D",
@@ -39656,17 +44272,17 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1406,
+    "no": 1578,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b007.svg",
     "options": [
      {
       "key": "A",
-      "text": "17 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "B",
-      "text": "6 kubus"
+      "text": "20 kubus"
      },
      {
       "key": "C",
@@ -39674,53 +44290,53 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "20 kubus"
+      "text": "17 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 2 + 3 + 3 + 2 = 17 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1407,
+    "no": 1579,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b008.svg",
     "options": [
      {
       "key": "A",
-      "text": "26 kubus"
-     },
-     {
-      "key": "B",
-      "text": "25 kubus"
-     },
-     {
-      "key": "C",
       "text": "24 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "26 kubus"
+     },
+     {
+      "key": "D",
+      "text": "25 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 3 + 2 + 2 + 1 + 1 + 2 + 1 + 1 + 1 = 24 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1408,
+    "no": 1580,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b009.svg",
     "options": [
      {
       "key": "A",
-      "text": "12 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "B",
-      "text": "7 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "C",
@@ -39728,7 +44344,7 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "16 kubus"
+      "text": "12 kubus"
      }
     ],
     "answer": "C",
@@ -39737,115 +44353,115 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1409,
+    "no": 1581,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b010.svg",
     "options": [
      {
       "key": "A",
-      "text": "11 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "B",
-      "text": "9 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "C",
-      "text": "5 kubus"
+      "text": "9 kubus"
      },
      {
       "key": "D",
       "text": "14 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 + 3 = 11 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1410,
+    "no": 1582,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b011.svg",
     "options": [
      {
       "key": "A",
-      "text": "4 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
       "text": "11 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1411,
+    "no": 1583,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b012.svg",
     "options": [
      {
       "key": "A",
-      "text": "10 kubus"
+      "text": "9 kubus"
      },
      {
       "key": "B",
-      "text": "8 kubus"
+      "text": "10 kubus"
      },
      {
       "key": "C",
-      "text": "9 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "D",
       "text": "4 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1412,
+    "no": 1584,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b013.svg",
     "options": [
      {
       "key": "A",
-      "text": "8 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "B",
-      "text": "7 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "C",
-      "text": "6 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "D",
-      "text": "4 kubus"
+      "text": "6 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 = 7 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1413,
+    "no": 1585,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b014.svg",
     "options": [
@@ -39872,7 +44488,7 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1414,
+    "no": 1586,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b015.svg",
     "options": [
@@ -39899,34 +44515,34 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1415,
+    "no": 1587,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b016.svg",
     "options": [
      {
       "key": "A",
-      "text": "11 kubus"
+      "text": "15 kubus"
      },
      {
       "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
       "text": "7 kubus"
      },
      {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
       "key": "D",
-      "text": "15 kubus"
+      "text": "11 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 2 + 1 + 1 = 12 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1416,
+    "no": 1588,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b017.svg",
     "options": [
@@ -39953,21 +44569,21 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1417,
+    "no": 1589,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b018.svg",
     "options": [
      {
       "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
       "text": "4 kubus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
      },
      {
       "key": "D",
@@ -39980,34 +44596,34 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1418,
+    "no": 1590,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b019.svg",
     "options": [
      {
       "key": "A",
-      "text": "4 kubus"
-     },
-     {
-      "key": "B",
       "text": "11 kubus"
      },
      {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
       "key": "C",
-      "text": "9 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "D",
-      "text": "6 kubus"
+      "text": "9 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 3 + 1 = 9 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1419,
+    "no": 1591,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b020.svg",
     "options": [
@@ -40017,30 +44633,30 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "7 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "C",
-      "text": "6 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "D",
-      "text": "5 kubus"
+      "text": "6 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1420,
+    "no": 1592,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b021.svg",
     "options": [
      {
       "key": "A",
-      "text": "3 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "B",
@@ -40052,16 +44668,16 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "5 kubus"
+      "text": "3 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 2 = 5 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1421,
+    "no": 1593,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b022.svg",
     "options": [
@@ -40075,138 +44691,138 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "15 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "D",
-      "text": "16 kubus"
+      "text": "15 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 1 + 4 + 3 = 16 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1422,
+    "no": 1594,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b023.svg",
     "options": [
      {
       "key": "A",
-      "text": "8 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "B",
-      "text": "13 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "C",
-      "text": "16 kubus"
+      "text": "13 kubus"
      },
      {
       "key": "D",
       "text": "18 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 1 + 3 + 2 + 1 + 1 = 16 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1423,
+    "no": 1595,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b024.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "B",
-      "text": "15 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "C",
-      "text": "10 kubus"
+      "text": "15 kubus"
      },
      {
       "key": "D",
-      "text": "12 kubus"
+      "text": "10 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 4 + 1 + 1 = 12 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1424,
+    "no": 1596,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b025.svg",
     "options": [
      {
       "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
       "text": "8 kubus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "5 kubus"
      },
      {
       "key": "D",
       "text": "3 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 = 6 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1425,
+    "no": 1597,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b026.svg",
     "options": [
      {
       "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
       "text": "8 kubus"
      },
      {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
       "key": "C",
-      "text": "9 kubus"
+      "text": "10 kubus"
      },
      {
       "key": "D",
-      "text": "4 kubus"
+      "text": "9 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 3 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1426,
+    "no": 1598,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b027.svg",
     "options": [
      {
       "key": "A",
-      "text": "14 kubus"
+      "text": "15 kubus"
      },
      {
       "key": "B",
-      "text": "15 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "C",
@@ -40217,13 +44833,13 @@ window.BANK3 = [
       "text": "5 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 4 + 2 = 14 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1427,
+    "no": 1599,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b028.svg",
     "options": [
@@ -40250,61 +44866,61 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1428,
+    "no": 1600,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b029.svg",
     "options": [
      {
       "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "8 kubus"
-     },
-     {
-      "key": "C",
       "text": "6 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 2 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1429,
+    "no": 1601,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b030.svg",
     "options": [
      {
       "key": "A",
-      "text": "11 kubus"
-     },
-     {
-      "key": "B",
       "text": "7 kubus"
      },
      {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
       "key": "C",
-      "text": "4 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "D",
-      "text": "8 kubus"
+      "text": "4 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1430,
+    "no": 1602,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b031.svg",
     "options": [
@@ -40314,34 +44930,34 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "5 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "C",
-      "text": "7 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "D",
-      "text": "8 kubus"
+      "text": "7 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1431,
+    "no": 1603,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b032.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "B",
-      "text": "13 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "C",
@@ -40349,292 +44965,292 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "14 kubus"
+      "text": "13 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 3 + 2 + 3 + 1 = 14 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1432,
+    "no": 1604,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b033.svg",
     "options": [
      {
       "key": "A",
-      "text": "10 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "B",
-      "text": "8 kubus"
-     },
-     {
-      "key": "C",
       "text": "9 kubus"
      },
      {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
       "key": "D",
-      "text": "5 kubus"
+      "text": "10 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 1 = 9 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1433,
+    "no": 1605,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b034.svg",
     "options": [
      {
       "key": "A",
-      "text": "4 kubus"
-     },
-     {
-      "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
       "text": "8 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 3 + 3 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1434,
+    "no": 1606,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b035.svg",
     "options": [
      {
       "key": "A",
-      "text": "4 kubus"
-     },
-     {
-      "key": "B",
       "text": "8 kubus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "6 kubus"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "4 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1435,
+    "no": 1607,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b036.svg",
     "options": [
      {
       "key": "A",
-      "text": "2 kubus"
-     },
-     {
-      "key": "B",
       "text": "6 kubus"
      },
      {
+      "key": "B",
+      "text": "2 kubus"
+     },
+     {
       "key": "C",
-      "text": "5 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "D",
-      "text": "4 kubus"
+      "text": "5 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1436,
+    "no": 1608,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b037.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
       "text": "9 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 1 + 1 = 7 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1437,
+    "no": 1609,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b038.svg",
     "options": [
      {
       "key": "A",
-      "text": "15 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "B",
-      "text": "12 kubus"
+      "text": "15 kubus"
      },
      {
       "key": "C",
-      "text": "13 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "D",
-      "text": "6 kubus"
+      "text": "13 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 2 + 1 + 1 = 12 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1438,
+    "no": 1610,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b039.svg",
     "options": [
      {
       "key": "A",
-      "text": "11 kubus"
-     },
-     {
-      "key": "B",
       "text": "12 kubus"
      },
      {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
       "key": "C",
-      "text": "8 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "D",
-      "text": "10 kubus"
+      "text": "8 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1439,
+    "no": 1611,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b040.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
       "text": "8 kubus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "9 kubus"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1440,
+    "no": 1612,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b041.svg",
     "options": [
      {
       "key": "A",
-      "text": "7 kubus"
-     },
-     {
-      "key": "B",
       "text": "6 kubus"
      },
      {
-      "key": "C",
+      "key": "B",
       "text": "11 kubus"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 + 1 + 1 = 9 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1441,
+    "no": 1613,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b042.svg",
     "options": [
      {
       "key": "A",
-      "text": "17 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "B",
-      "text": "14 kubus"
+      "text": "17 kubus"
      },
      {
       "key": "C",
-      "text": "7 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "D",
-      "text": "16 kubus"
+      "text": "7 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 4 + 1 + 1 + 3 + 1 + 3 = 17 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1442,
+    "no": 1614,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b043.svg",
     "options": [
      {
       "key": "A",
-      "text": "13 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "B",
@@ -40642,53 +45258,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "4 kubus"
+      "text": "13 kubus"
      },
      {
       "key": "D",
-      "text": "11 kubus"
+      "text": "4 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 2 = 11 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1443,
+    "no": 1615,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b044.svg",
     "options": [
      {
       "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
       "text": "9 kubus"
      },
      {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
       "key": "C",
-      "text": "15 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "D",
-      "text": "16 kubus"
+      "text": "15 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 3 + 2 + 1 + 2 + 1 + 1 = 17 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1444,
+    "no": 1616,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b045.svg",
     "options": [
      {
       "key": "A",
-      "text": "10 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "B",
@@ -40696,101 +45312,101 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "12 kubus"
+      "text": "10 kubus"
      },
      {
       "key": "D",
       "text": "6 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 2 + 1 + 1 + 1 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1445,
+    "no": 1617,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b046.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
       "text": "8 kubus"
      },
      {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
       "key": "C",
-      "text": "14 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "D",
-      "text": "11 kubus"
+      "text": "14 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 1 + 1 + 1 + 1 = 11 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1446,
+    "no": 1618,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b047.svg",
     "options": [
      {
       "key": "A",
-      "text": "10 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "B",
-      "text": "8 kubus"
+      "text": "10 kubus"
      },
      {
       "key": "C",
-      "text": "7 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "D",
       "text": "6 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 + 1 = 8 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1447,
+    "no": 1619,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b048.svg",
     "options": [
      {
       "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "4 kubus"
-     },
-     {
-      "key": "C",
       "text": "12 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
       "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 4 + 2 + 2 = 12 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1448,
+    "no": 1620,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b049.svg",
     "options": [
@@ -40800,92 +45416,65 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
       "text": "3 kubus"
      },
      {
-      "key": "D",
+      "key": "C",
       "text": "10 kubus"
+     },
+     {
+      "key": "D",
+      "text": "9 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1449,
+    "no": 1621,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b050.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
+      "text": "3 kubus"
      },
      {
       "key": "B",
-      "text": "4 kubus"
-     },
-     {
-      "key": "C",
       "text": "9 kubus"
      },
      {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
       "key": "D",
-      "text": "3 kubus"
+      "text": "4 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 = 6 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1450,
+    "no": 1622,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b051.svg",
     "options": [
      {
       "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
       "text": "6 kubus"
      },
      {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "9 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 1 = 6 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1451,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b052.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
       "key": "B",
-      "text": "7 kubus"
+      "text": "9 kubus"
      },
      {
       "key": "C",
-      "text": "12 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "D",
@@ -40893,12 +45482,39 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
+    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 1 = 6 kubus.",
+    "kind": "hitung",
+    "labels": true
+   },
+   {
+    "no": 1623,
+    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "image": "img/p3/b052.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "4 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 1 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1452,
+    "no": 1624,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b053.svg",
     "options": [
@@ -40912,30 +45528,30 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "10 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "D",
-      "text": "4 kubus"
+      "text": "10 kubus"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 3 + 2 = 10 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1453,
+    "no": 1625,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b054.svg",
     "options": [
      {
       "key": "A",
-      "text": "6 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "B",
-      "text": "14 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "C",
@@ -40946,46 +45562,46 @@ window.BANK3 = [
       "text": "12 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 3 + 1 + 1 = 14 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1454,
+    "no": 1626,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b055.svg",
     "options": [
      {
       "key": "A",
-      "text": "20 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "B",
-      "text": "17 kubus"
+      "text": "20 kubus"
      },
      {
       "key": "C",
-      "text": "6 kubus"
+      "text": "17 kubus"
      },
      {
       "key": "D",
       "text": "18 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 3 + 3 + 1 = 17 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1455,
+    "no": 1627,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b056.svg",
     "options": [
      {
       "key": "A",
-      "text": "12 kubus"
+      "text": "14 kubus"
      },
      {
       "key": "B",
@@ -40993,11 +45609,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "9 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "D",
-      "text": "14 kubus"
+      "text": "9 kubus"
      }
     ],
     "answer": "B",
@@ -41006,34 +45622,34 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1456,
+    "no": 1628,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b057.svg",
     "options": [
      {
       "key": "A",
-      "text": "11 kubus"
-     },
-     {
-      "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
       "text": "13 kubus"
      },
      {
-      "key": "D",
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
       "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 1 + 2 + 1 + 2 = 11 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1457,
+    "no": 1629,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b058.svg",
     "options": [
@@ -41043,51 +45659,51 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "4 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "C",
-      "text": "13 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "D",
-      "text": "11 kubus"
+      "text": "13 kubus"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 3 = 11 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1458,
+    "no": 1630,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b059.svg",
     "options": [
      {
       "key": "A",
-      "text": "7 kubus"
+      "text": "9 kubus"
      },
      {
       "key": "B",
-      "text": "4 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "C",
-      "text": "5 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "D",
-      "text": "9 kubus"
+      "text": "5 kubus"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
     "kind": "hitung",
     "labels": true
    },
    {
-    "no": 1459,
+    "no": 1631,
     "text": "Berapa jumlah kubus pada susunan berikut?",
     "image": "img/p3/b060.svg",
     "options": [
@@ -41101,11 +45717,11 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "9 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "D",
-      "text": "6 kubus"
+      "text": "9 kubus"
      }
     ],
     "answer": "A",
@@ -41114,1116 +45730,63 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1460,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
+    "no": 1632,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
     "image": "img/p3/b061.svg",
     "options": [
      {
       "key": "A",
+      "text": "24 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
       "text": "11 kubus"
      },
      {
-      "key": "B",
-      "text": "6 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
       "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 2 + 1 + 2 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1461,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b062.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "7 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "6 kubus"
-     },
-     {
-      "key": "D",
-      "text": "9 kubus"
+      "text": "25 kubus"
      }
     ],
     "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 2 + 1 + 1 = 9 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1462,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b063.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "16 kubus"
-     },
-     {
-      "key": "B",
-      "text": "8 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "14 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 2 + 2 + 2 + 1 + 1 = 16 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1463,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b064.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "7 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 2 + 2 + 2 + 1 + 1 = 15 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1464,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b065.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "12 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "4 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 2 = 10 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1465,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b066.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "11 kubus"
-     },
-     {
-      "key": "C",
-      "text": "9 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 2 + 1 = 10 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1466,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b067.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "7 kubus"
-     },
-     {
-      "key": "D",
-      "text": "11 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 1 = 10 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1467,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b068.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "5 kubus"
-     },
-     {
-      "key": "C",
-      "text": "11 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 1 + 2 = 9 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1468,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b069.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "15 kubus"
-     },
-     {
-      "key": "C",
-      "text": "13 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 1 + 2 + 2 = 13 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1469,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b070.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "4 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 = 6 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1470,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b071.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
-      "text": "11 kubus"
-     },
-     {
-      "key": "D",
-      "text": "8 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 1 + 1 + 1 + 1 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1471,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b072.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "12 kubus"
-     },
-     {
-      "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
-      "text": "6 kubus"
-     },
-     {
-      "key": "D",
-      "text": "4 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 2 + 2 = 9 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1472,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b073.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
-      "text": "12 kubus"
-     },
-     {
-      "key": "D",
-      "text": "11 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 1 + 1 + 1 = 9 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1473,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b074.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
-      "text": "11 kubus"
-     },
-     {
-      "key": "D",
-      "text": "13 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 1 + 2 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1474,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b075.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "8 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
-      "text": "9 kubus"
-     },
-     {
-      "key": "D",
-      "text": "4 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 2 + 2 = 7 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1475,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b076.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "7 kubus"
-     },
-     {
-      "key": "B",
-      "text": "8 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "4 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 = 7 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1476,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b077.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "6 kubus"
-     },
-     {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "3 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 = 6 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1477,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b078.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "8 kubus"
-     },
-     {
-      "key": "B",
-      "text": "11 kubus"
-     },
-     {
-      "key": "C",
-      "text": "7 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 + 2 + 1 = 8 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1478,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b079.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "21 kubus"
-     },
-     {
-      "key": "B",
-      "text": "17 kubus"
-     },
-     {
-      "key": "C",
-      "text": "20 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 2 + 4 + 4 = 20 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1479,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b080.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "7 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 1 + 1 = 7 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1480,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b081.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "5 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 1 = 9 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1481,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b082.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "15 kubus"
-     },
-     {
-      "key": "C",
-      "text": "14 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 3 + 1 + 1 = 14 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1482,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b083.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "13 kubus"
-     },
-     {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 1 + 3 = 10 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1483,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b084.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "13 kubus"
-     },
-     {
-      "key": "C",
-      "text": "12 kubus"
-     },
-     {
-      "key": "D",
-      "text": "8 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 1 + 2 + 1 + 1 + 1 = 12 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1484,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b085.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "18 kubus"
-     },
-     {
-      "key": "C",
-      "text": "16 kubus"
-     },
-     {
-      "key": "D",
-      "text": "15 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 1 + 1 + 3 + 1 + 1 + 3 + 1 + 1 + 1 = 16 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1485,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b086.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "3 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "4 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1486,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b087.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "4 kubus"
-     },
-     {
-      "key": "B",
-      "text": "6 kubus"
-     },
-     {
-      "key": "C",
-      "text": "3 kubus"
-     },
-     {
-      "key": "D",
-      "text": "5 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 1 + 1 + 1 = 5 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1487,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b088.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "11 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 3 + 2 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1488,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b089.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "6 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 1 + 1 + 3 + 3 + 3 = 15 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1489,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b090.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "11 kubus"
-     },
-     {
-      "key": "D",
-      "text": "17 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 3 + 3 + 1 + 3 = 14 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1490,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b091.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "11 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
-      "text": "14 kubus"
-     },
-     {
-      "key": "D",
-      "text": "17 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 2 + 2 + 1 + 1 + 2 = 14 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1491,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b092.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "8 kubus"
-     },
-     {
-      "key": "B",
-      "text": "19 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "16 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 3 + 1 + 1 + 2 + 2 = 16 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1492,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b093.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "7 kubus"
-     },
-     {
-      "key": "B",
-      "text": "5 kubus"
-     },
-     {
-      "key": "C",
-      "text": "4 kubus"
-     },
-     {
-      "key": "D",
-      "text": "8 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 = 8 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1493,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b094.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "11 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "5 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 3 + 2 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1494,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b095.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "12 kubus"
-     },
-     {
-      "key": "D",
-      "text": "10 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 2 + 1 + 2 + 1 = 12 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1495,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b096.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "7 kubus"
-     },
-     {
-      "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "11 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 1 + 2 + 1 + 1 + 2 = 11 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1496,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b097.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "16 kubus"
-     },
-     {
-      "key": "B",
-      "text": "15 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "14 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 3 + 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 16 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1497,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b098.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "14 kubus"
-     },
-     {
-      "key": "D",
-      "text": "13 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 2 + 2 + 2 + 2 + 1 + 1 + 1 + 1 + 1 + 1 = 14 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1498,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b099.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "13 kubus"
-     },
-     {
-      "key": "B",
-      "text": "9 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 3 + 2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 12 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1499,
-    "text": "Berapa jumlah kubus pada susunan berikut?",
-    "image": "img/p3/b100.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "19 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "9 kubus"
-     },
-     {
-      "key": "D",
-      "text": "16 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Hitung per tumpukan (dari belakang ke depan): 4 + 2 + 1 + 1 + 3 + 2 + 1 + 1 + 1 = 16 kubus.",
-    "kind": "hitung",
-    "labels": true
-   },
-   {
-    "no": 1500,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b101.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "27 kubus"
-     },
-     {
-      "key": "D",
-      "text": "17 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 27 − 10 = 17 kubus.",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 36 − 11 = 25 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1501,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 2?",
-    "image": "img/p3/b102.svg",
+    "no": 1633,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
+    "image": "img/p3/b062.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "36 kubus"
+     },
+     {
+      "key": "B",
+      "text": "25 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 36 − 9 = 27 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1634,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 3?",
+    "image": "img/p3/b063.svg",
     "options": [
      {
       "key": "A",
@@ -42235,161 +45798,53 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "14 kubus"
-     },
-     {
-      "key": "D",
       "text": "10 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 3 × 4 × 2 = 24 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 24 − 10 = 14 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1502,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b103.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "17 kubus"
-     },
-     {
-      "key": "C",
-      "text": "9 kubus"
-     },
-     {
-      "key": "D",
-      "text": "27 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 27 − 17 = 10 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1503,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
-    "image": "img/p3/b104.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "18 kubus"
-     },
-     {
-      "key": "C",
-      "text": "12 kubus"
      },
      {
       "key": "D",
       "text": "8 kubus"
      }
     ],
-    "answer": "A",
-    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "answer": "D",
+    "explain": "Balok utuh 4 × 2 × 3 = 24 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 24 − 16 = 8 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1504,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 4?",
-    "image": "img/p3/b105.svg",
+    "no": 1635,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b064.svg",
     "options": [
      {
       "key": "A",
+      "text": "15 kubus"
+     },
+     {
+      "key": "B",
       "text": "17 kubus"
      },
      {
-      "key": "B",
-      "text": "30 kubus"
-     },
-     {
       "key": "C",
-      "text": "31 kubus"
+      "text": "20 kubus"
      },
      {
       "key": "D",
-      "text": "48 kubus"
+      "text": "32 kubus"
      }
     ],
-    "answer": "C",
-    "explain": "Balok utuh 4 × 3 × 4 = 48 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 48 − 17 = 31 kubus.",
+    "answer": "B",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 15 kubus. Kekurangannya 32 − 15 = 17 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1505,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
-    "image": "img/p3/b106.svg",
+    "no": 1636,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 4?",
+    "image": "img/p3/b065.svg",
     "options": [
      {
       "key": "A",
-      "text": "25 kubus"
-     },
-     {
-      "key": "B",
-      "text": "36 kubus"
-     },
-     {
-      "key": "C",
-      "text": "13 kubus"
-     },
-     {
-      "key": "D",
-      "text": "23 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 36 − 13 = 23 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1506,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 3?",
-    "image": "img/p3/b107.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "5 kubus"
-     },
-     {
-      "key": "B",
-      "text": "7 kubus"
-     },
-     {
-      "key": "C",
-      "text": "6 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 2 × 2 × 3 = 12 kubus. Susunan sekarang berisi 7 kubus. Kekurangannya 12 − 7 = 5 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1507,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b108.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "22 kubus"
+      "text": "24 kubus"
      },
      {
       "key": "B",
@@ -42397,103 +45852,22 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "20 kubus"
-     },
-     {
-      "key": "D",
-      "text": "32 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 32 − 10 = 22 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1508,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b109.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
-      "text": "15 kubus"
-     },
-     {
-      "key": "C",
-      "text": "27 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1509,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b110.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "18 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "32 kubus"
-     },
-     {
-      "key": "D",
-      "text": "20 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 32 − 14 = 18 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1510,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b111.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
-      "text": "13 kubus"
-     },
-     {
-      "key": "C",
       "text": "14 kubus"
      },
      {
       "key": "D",
-      "text": "27 kubus"
+      "text": "11 kubus"
      }
     ],
     "answer": "C",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 27 − 13 = 14 kubus.",
+    "explain": "Balok utuh 3 × 2 × 4 = 24 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 24 − 10 = 14 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1511,
+    "no": 1637,
     "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 2?",
-    "image": "img/p3/b112.svg",
+    "image": "img/p3/b066.svg",
     "options": [
      {
       "key": "A",
@@ -42505,7 +45879,7 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "1 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "D",
@@ -42518,36 +45892,9 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1512,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b113.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "32 kubus"
-     },
-     {
-      "key": "B",
-      "text": "18 kubus"
-     },
-     {
-      "key": "C",
-      "text": "14 kubus"
-     },
-     {
-      "key": "D",
-      "text": "16 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 32 − 14 = 18 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1513,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b114.svg",
+    "no": 1638,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 2?",
+    "image": "img/p3/b067.svg",
     "options": [
      {
       "key": "A",
@@ -42555,227 +45902,65 @@ window.BANK3 = [
      },
      {
       "key": "B",
-      "text": "17 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "27 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 27 − 10 = 17 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1514,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
-    "image": "img/p3/b115.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "48 kubus"
-     },
-     {
-      "key": "C",
-      "text": "34 kubus"
-     },
-     {
-      "key": "D",
-      "text": "33 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 48 − 14 = 34 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1515,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
-    "image": "img/p3/b116.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "28 kubus"
-     },
-     {
-      "key": "B",
-      "text": "48 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "30 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 18 kubus. Kekurangannya 48 − 18 = 30 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1516,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
-    "image": "img/p3/b117.svg",
-    "options": [
-     {
-      "key": "A",
       "text": "8 kubus"
      },
      {
-      "key": "B",
-      "text": "12 kubus"
-     },
-     {
       "key": "C",
-      "text": "18 kubus"
+      "text": "6 kubus"
      },
      {
       "key": "D",
-      "text": "6 kubus"
+      "text": "18 kubus"
      }
     ],
-    "answer": "D",
-    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 2 = 18 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 18 − 10 = 8 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1517,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
-    "image": "img/p3/b118.svg",
+    "no": 1639,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 2?",
+    "image": "img/p3/b068.svg",
     "options": [
      {
       "key": "A",
-      "text": "21 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "B",
-      "text": "17 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "C",
-      "text": "36 kubus"
-     },
-     {
-      "key": "D",
-      "text": "19 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1518,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
-    "image": "img/p3/b119.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "6 kubus"
-     },
-     {
-      "key": "B",
-      "text": "18 kubus"
-     },
-     {
-      "key": "C",
-      "text": "12 kubus"
-     },
-     {
-      "key": "D",
       "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "7 kubus"
      }
     ],
-    "answer": "A",
-    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 18 − 12 = 6 kubus.",
+    "answer": "D",
+    "explain": "Balok utuh 4 × 2 × 2 = 16 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 16 − 9 = 7 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1519,
+    "no": 1640,
     "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 3?",
-    "image": "img/p3/b120.svg",
+    "image": "img/p3/b069.svg",
     "options": [
      {
       "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "24 kubus"
-     },
-     {
-      "key": "C",
-      "text": "15 kubus"
-     },
-     {
-      "key": "D",
-      "text": "17 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 4 × 2 × 3 = 24 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 24 − 9 = 15 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1520,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
-    "image": "img/p3/b121.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "36 kubus"
-     },
-     {
-      "key": "B",
-      "text": "25 kubus"
-     },
-     {
-      "key": "C",
-      "text": "24 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 36 − 12 = 24 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1521,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 4?",
-    "image": "img/p3/b122.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
       "text": "13 kubus"
      },
      {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
       "key": "C",
-      "text": "15 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "D",
@@ -42783,80 +45968,53 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Balok utuh 3 × 2 × 4 = 24 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 24 − 9 = 15 kubus.",
+    "explain": "Balok utuh 4 × 2 × 3 = 24 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 24 − 13 = 11 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1522,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
-    "image": "img/p3/b123.svg",
+    "no": 1641,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 2?",
+    "image": "img/p3/b070.svg",
     "options": [
      {
       "key": "A",
-      "text": "19 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "B",
-      "text": "22 kubus"
-     },
-     {
-      "key": "C",
-      "text": "36 kubus"
-     },
-     {
-      "key": "D",
-      "text": "14 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1523,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 2?",
-    "image": "img/p3/b124.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "8 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
       "text": "6 kubus"
      },
      {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
       "key": "D",
-      "text": "16 kubus"
+      "text": "4 kubus"
      }
     ],
     "answer": "B",
-    "explain": "Balok utuh 4 × 2 × 2 = 16 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 16 − 6 = 10 kubus.",
+    "explain": "Balok utuh 2 × 3 × 2 = 12 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 12 − 6 = 6 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1524,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b125.svg",
+    "no": 1642,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 2?",
+    "image": "img/p3/b071.svg",
     "options": [
      {
       "key": "A",
-      "text": "16 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "B",
-      "text": "15 kubus"
+      "text": "18 kubus"
      },
      {
       "key": "C",
-      "text": "27 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "D",
@@ -42864,22 +46022,76 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 27 − 11 = 16 kubus.",
+    "explain": "Balok utuh 3 × 3 × 2 = 18 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 18 − 11 = 7 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1525,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
-    "image": "img/p3/b126.svg",
+    "no": 1643,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
+    "image": "img/p3/b072.svg",
     "options": [
      {
       "key": "A",
-      "text": "22 kubus"
+      "text": "9 kubus"
      },
      {
       "key": "B",
-      "text": "36 kubus"
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 24 − 9 = 15 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1644,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "image": "img/p3/b073.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "26 kubus"
+     },
+     {
+      "key": "C",
+      "text": "9 kubus"
+     },
+     {
+      "key": "D",
+      "text": "23 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 32 − 9 = 23 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1645,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 3?",
+    "image": "img/p3/b074.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "13 kubus"
+     },
+     {
+      "key": "B",
+      "text": "24 kubus"
      },
      {
       "key": "C",
@@ -42887,76 +46099,22 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "25 kubus"
+      "text": "11 kubus"
      }
     ],
     "answer": "A",
-    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "explain": "Balok utuh 4 × 2 × 3 = 24 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 24 − 11 = 13 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1526,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b127.svg",
+    "no": 1646,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 2?",
+    "image": "img/p3/b075.svg",
     "options": [
      {
       "key": "A",
-      "text": "15 kubus"
-     },
-     {
-      "key": "B",
-      "text": "27 kubus"
-     },
-     {
-      "key": "C",
-      "text": "16 kubus"
-     },
-     {
-      "key": "D",
-      "text": "12 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1527,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b128.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "9 kubus"
-     },
-     {
-      "key": "B",
-      "text": "23 kubus"
-     },
-     {
-      "key": "C",
-      "text": "32 kubus"
-     },
-     {
-      "key": "D",
-      "text": "22 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 32 − 9 = 23 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1528,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 2?",
-    "image": "img/p3/b129.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "12 kubus"
+      "text": "7 kubus"
      },
      {
       "key": "B",
@@ -42964,26 +46122,26 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "8 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "D",
-      "text": "3 kubus"
+      "text": "5 kubus"
      }
     ],
-    "answer": "B",
-    "explain": "Balok utuh 3 × 2 × 2 = 12 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 12 − 6 = 6 kubus.",
+    "answer": "D",
+    "explain": "Balok utuh 2 × 3 × 2 = 12 kubus. Susunan sekarang berisi 7 kubus. Kekurangannya 12 − 7 = 5 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1529,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
-    "image": "img/p3/b130.svg",
+    "no": 1647,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 2?",
+    "image": "img/p3/b076.svg",
     "options": [
      {
       "key": "A",
-      "text": "9 kubus"
+      "text": "12 kubus"
      },
      {
       "key": "B",
@@ -42991,84 +46149,57 @@ window.BANK3 = [
      },
      {
       "key": "C",
+      "text": "5 kubus"
+     },
+     {
+      "key": "D",
       "text": "6 kubus"
-     },
-     {
-      "key": "D",
-      "text": "16 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 16 − 9 = 7 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1530,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
-    "image": "img/p3/b131.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "24 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "13 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 24 − 10 = 14 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1531,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
-    "image": "img/p3/b132.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
-      "text": "36 kubus"
-     },
-     {
-      "key": "C",
-      "text": "19 kubus"
-     },
-     {
-      "key": "D",
-      "text": "21 kubus"
      }
     ],
     "answer": "C",
-    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
+    "explain": "Balok utuh 3 × 2 × 2 = 12 kubus. Susunan sekarang berisi 7 kubus. Kekurangannya 12 − 7 = 5 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1532,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b133.svg",
+    "no": 1648,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "image": "img/p3/b077.svg",
     "options": [
      {
       "key": "A",
-      "text": "12 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "B",
-      "text": "15 kubus"
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "2 kubus"
+     },
+     {
+      "key": "D",
+      "text": "1 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 6 kubus. Kekurangannya 8 − 6 = 2 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1649,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
+    "image": "img/p3/b078.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
      },
      {
       "key": "C",
@@ -43076,18 +46207,18 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "27 kubus"
+      "text": "9 kubus"
      }
     ],
-    "answer": "B",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "answer": "D",
+    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 7 kubus. Kekurangannya 16 − 7 = 9 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1533,
+    "no": 1650,
     "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 4?",
-    "image": "img/p3/b134.svg",
+    "image": "img/p3/b079.svg",
     "options": [
      {
       "key": "A",
@@ -43099,142 +46230,115 @@ window.BANK3 = [
      },
      {
       "key": "C",
-      "text": "22 kubus"
+      "text": "13 kubus"
      },
      {
       "key": "D",
-      "text": "14 kubus"
+      "text": "26 kubus"
      }
     ],
-    "answer": "C",
-    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
+    "answer": "A",
+    "explain": "Balok utuh 3 × 3 × 4 = 36 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 36 − 13 = 23 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1534,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 3?",
-    "image": "img/p3/b135.svg",
+    "no": 1651,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "image": "img/p3/b080.svg",
     "options": [
      {
       "key": "A",
-      "text": "3 kubus"
+      "text": "19 kubus"
      },
      {
       "key": "B",
-      "text": "12 kubus"
-     },
-     {
-      "key": "C",
-      "text": "2 kubus"
-     },
-     {
-      "key": "D",
-      "text": "10 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 2 × 2 × 3 = 12 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 12 − 10 = 2 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1535,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 2?",
-    "image": "img/p3/b136.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "10 kubus"
-     },
-     {
-      "key": "B",
-      "text": "11 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "18 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 3 × 3 × 2 = 18 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 18 − 10 = 8 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1536,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b137.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
+      "text": "36 kubus"
      },
      {
       "key": "C",
       "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "17 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 19 kubus. Kekurangannya 36 − 19 = 17 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1652,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b081.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "31 kubus"
+     },
+     {
+      "key": "B",
+      "text": "17 kubus"
+     },
+     {
+      "key": "C",
+      "text": "48 kubus"
      },
      {
       "key": "D",
       "text": "32 kubus"
      }
     ],
-    "answer": "C",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 32 − 17 = 15 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1537,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
-    "image": "img/p3/b138.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
-      "text": "48 kubus"
-     },
-     {
-      "key": "C",
-      "text": "28 kubus"
-     },
-     {
-      "key": "D",
-      "text": "31 kubus"
-     }
-    ],
-    "answer": "D",
+    "answer": "A",
     "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 48 − 17 = 31 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1538,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b139.svg",
+    "no": 1653,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
+    "image": "img/p3/b082.svg",
     "options": [
      {
       "key": "A",
-      "text": "14 kubus"
+      "text": "36 kubus"
      },
      {
       "key": "B",
-      "text": "15 kubus"
+      "text": "16 kubus"
      },
      {
       "key": "C",
-      "text": "27 kubus"
+      "text": "19 kubus"
+     },
+     {
+      "key": "D",
+      "text": "20 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 36 − 16 = 20 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1654,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 2?",
+    "image": "img/p3/b083.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 kubus"
+     },
+     {
+      "key": "B",
+      "text": "7 kubus"
+     },
+     {
+      "key": "C",
+      "text": "10 kubus"
      },
      {
       "key": "D",
@@ -43242,49 +46346,49 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 27 − 12 = 15 kubus.",
+    "explain": "Balok utuh 2 × 3 × 2 = 12 kubus. Susunan sekarang berisi 5 kubus. Kekurangannya 12 − 5 = 7 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1539,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
-    "image": "img/p3/b140.svg",
+    "no": 1655,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "image": "img/p3/b084.svg",
     "options": [
      {
       "key": "A",
-      "text": "32 kubus"
+      "text": "5 kubus"
      },
      {
       "key": "B",
-      "text": "48 kubus"
+      "text": "4 kubus"
      },
      {
       "key": "C",
-      "text": "16 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "D",
-      "text": "35 kubus"
+      "text": "3 kubus"
      }
     ],
-    "answer": "A",
-    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 48 − 16 = 32 kubus.",
+    "answer": "D",
+    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 5 kubus. Kekurangannya 8 − 5 = 3 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1540,
+    "no": 1656,
     "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
-    "image": "img/p3/b141.svg",
+    "image": "img/p3/b085.svg",
     "options": [
      {
       "key": "A",
-      "text": "3 kubus"
+      "text": "11 kubus"
      },
      {
       "key": "B",
-      "text": "11 kubus"
+      "text": "8 kubus"
      },
      {
       "key": "C",
@@ -43301,287 +46405,17 @@ window.BANK3 = [
     "labels": true
    },
    {
-    "no": 1541,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 2?",
-    "image": "img/p3/b142.svg",
+    "no": 1657,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b086.svg",
     "options": [
      {
       "key": "A",
-      "text": "12 kubus"
-     },
-     {
-      "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "2 kubus"
-     },
-     {
-      "key": "D",
-      "text": "3 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 2 × 3 × 2 = 12 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 12 − 10 = 2 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1542,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
-    "image": "img/p3/b143.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "14 kubus"
-     },
-     {
-      "key": "B",
-      "text": "22 kubus"
-     },
-     {
-      "key": "C",
-      "text": "21 kubus"
-     },
-     {
-      "key": "D",
-      "text": "36 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 36 − 14 = 22 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1543,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
-    "image": "img/p3/b144.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "17 kubus"
-     },
-     {
-      "key": "B",
-      "text": "19 kubus"
-     },
-     {
-      "key": "C",
-      "text": "18 kubus"
-     },
-     {
-      "key": "D",
-      "text": "36 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 17 kubus. Kekurangannya 36 − 17 = 19 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1544,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
-    "image": "img/p3/b145.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "24 kubus"
-     },
-     {
-      "key": "B",
-      "text": "13 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "11 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 11 kubus. Kekurangannya 24 − 11 = 13 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1545,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
-    "image": "img/p3/b146.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "27 kubus"
-     },
-     {
-      "key": "B",
-      "text": "14 kubus"
-     },
-     {
-      "key": "C",
-      "text": "10 kubus"
-     },
-     {
-      "key": "D",
-      "text": "13 kubus"
-     }
-    ],
-    "answer": "D",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 27 − 14 = 13 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1546,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 4?",
-    "image": "img/p3/b147.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "12 kubus"
-     },
-     {
-      "key": "B",
-      "text": "4 kubus"
-     },
-     {
-      "key": "C",
-      "text": "16 kubus"
-     },
-     {
-      "key": "D",
-      "text": "2 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 2 × 2 × 4 = 16 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 16 − 12 = 4 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1547,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
-    "image": "img/p3/b148.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "8 kubus"
-     },
-     {
-      "key": "B",
-      "text": "24 kubus"
-     },
-     {
-      "key": "C",
       "text": "32 kubus"
      },
      {
-      "key": "D",
-      "text": "22 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 8 kubus. Kekurangannya 32 − 8 = 24 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1548,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
-    "image": "img/p3/b149.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "13 kubus"
-     },
-     {
       "key": "B",
-      "text": "10 kubus"
-     },
-     {
-      "key": "C",
-      "text": "8 kubus"
-     },
-     {
-      "key": "D",
-      "text": "18 kubus"
-     }
-    ],
-    "answer": "B",
-    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 8 kubus. Kekurangannya 18 − 8 = 10 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1549,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 3?",
-    "image": "img/p3/b150.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "23 kubus"
-     },
-     {
-      "key": "B",
-      "text": "13 kubus"
-     },
-     {
-      "key": "C",
-      "text": "36 kubus"
-     },
-     {
-      "key": "D",
-      "text": "21 kubus"
-     }
-    ],
-    "answer": "A",
-    "explain": "Balok utuh 3 × 4 × 3 = 36 kubus. Susunan sekarang berisi 13 kubus. Kekurangannya 36 − 13 = 23 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1550,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
-    "image": "img/p3/b151.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": "2 kubus"
-     },
-     {
-      "key": "B",
-      "text": "8 kubus"
-     },
-     {
-      "key": "C",
-      "text": "3 kubus"
-     },
-     {
-      "key": "D",
-      "text": "5 kubus"
-     }
-    ],
-    "answer": "C",
-    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 5 kubus. Kekurangannya 8 − 5 = 3 kubus.",
-    "kind": "lengkapi",
-    "labels": true
-   },
-   {
-    "no": 1551,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
-    "image": "img/p3/b152.svg",
-    "options": [
-     {
-      "key": "A",
       "text": "48 kubus"
-     },
-     {
-      "key": "B",
-      "text": "33 kubus"
      },
      {
       "key": "C",
@@ -43589,233 +46423,1945 @@ window.BANK3 = [
      },
      {
       "key": "D",
-      "text": "31 kubus"
+      "text": "33 kubus"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 15 kubus. Kekurangannya 48 − 15 = 33 kubus.",
     "kind": "lengkapi",
     "labels": true
    },
    {
-    "no": 1552,
+    "no": 1658,
     "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 4?",
+    "image": "img/p3/b087.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "24 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 24 − 14 = 10 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1659,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "image": "img/p3/b088.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "27 kubus"
+     },
+     {
+      "key": "B",
+      "text": "13 kubus"
+     },
+     {
+      "key": "C",
+      "text": "16 kubus"
+     },
+     {
+      "key": "D",
+      "text": "14 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 27 − 14 = 13 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1660,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 4 × 4?",
+    "image": "img/p3/b089.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "48 kubus"
+     },
+     {
+      "key": "B",
+      "text": "35 kubus"
+     },
+     {
+      "key": "C",
+      "text": "32 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Balok utuh 3 × 4 × 4 = 48 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 48 − 16 = 32 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1661,
+    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "image": "img/p3/b090.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": "0 kubus"
+     },
+     {
+      "key": "B",
+      "text": "1 kubus"
+     },
+     {
+      "key": "C",
+      "text": "2 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 8 kubus. Kekurangannya 8 − 8 = 0 kubus.",
+    "kind": "lengkapi",
+    "labels": true
+   },
+   {
+    "no": 1662,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b091.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1663,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b092.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1664,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b093.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1665,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b094.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1666,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b095.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1667,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b096.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1668,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b097.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1669,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b098.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1670,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b099.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1671,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b100.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1672,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b101.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1673,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b102.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1674,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b103.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1675,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b104.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1676,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b105.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1677,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b106.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1678,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b107.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1679,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b108.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1680,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b109.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1681,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b110.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1682,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b111.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1683,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b112.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1684,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b113.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1685,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b114.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1686,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b115.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1687,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b116.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1688,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b117.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1689,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b118.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1690,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b119.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1691,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b120.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1692,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b121.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1693,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b122.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1694,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b123.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1695,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b124.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1696,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b125.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1697,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b126.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1698,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b127.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1699,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b128.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1700,
+    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b129.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1701,
+    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "image": "img/p3/b130.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
+    "kind": "jaring"
+   },
+   {
+    "no": 1702,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b131.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – lingkaran bertitik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1703,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b132.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – lingkaran bertitik; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1704,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b133.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1705,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b134.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – lingkaran bertitik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1706,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b135.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – tanda tambah; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1707,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b136.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1708,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b137.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1709,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b138.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1710,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b139.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1711,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b140.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – tanda tambah; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1712,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b141.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1713,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b142.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – kotak hitam; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1714,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b143.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1715,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b144.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – empat titik; tanda tambah – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1716,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b145.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1717,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b146.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1718,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b147.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1719,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b148.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1720,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b149.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – kotak hitam; tanda tambah – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1721,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b150.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1722,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b151.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – empat titik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1723,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
+    "image": "img/p3/b152.svg",
+    "options": [
+     {
+      "key": "A",
+      "text": ""
+     },
+     {
+      "key": "B",
+      "text": ""
+     },
+     {
+      "key": "C",
+      "text": ""
+     },
+     {
+      "key": "D",
+      "text": ""
+     }
+    ],
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
+   },
+   {
+    "no": 1724,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b153.svg",
     "options": [
      {
       "key": "A",
-      "text": "16 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "24 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "11 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "8 kubus"
+      "text": ""
      }
     ],
-    "answer": "D",
-    "explain": "Balok utuh 2 × 3 × 4 = 24 kubus. Susunan sekarang berisi 16 kubus. Kekurangannya 24 − 16 = 8 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1553,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 3 × 3?",
+    "no": 1725,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b154.svg",
     "options": [
      {
       "key": "A",
-      "text": "21 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "27 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "9 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "18 kubus"
+      "text": ""
      }
     ],
     "answer": "D",
-    "explain": "Balok utuh 3 × 3 × 3 = 27 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 27 − 9 = 18 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1554,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 3 × 3?",
+    "no": 1726,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b155.svg",
     "options": [
      {
       "key": "A",
-      "text": "5 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "14 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "4 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "18 kubus"
+      "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Balok utuh 2 × 3 × 3 = 18 kubus. Susunan sekarang berisi 14 kubus. Kekurangannya 18 − 14 = 4 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – kotak hitam; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1555,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 3 × 3?",
+    "no": 1727,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b156.svg",
     "options": [
      {
       "key": "A",
-      "text": "36 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "24 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "21 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "12 kubus"
+      "text": ""
      }
     ],
     "answer": "B",
-    "explain": "Balok utuh 4 × 3 × 3 = 36 kubus. Susunan sekarang berisi 12 kubus. Kekurangannya 36 − 12 = 24 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – empat titik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1556,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 2?",
+    "no": 1728,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b157.svg",
     "options": [
      {
       "key": "A",
-      "text": "7 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "16 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "10 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "9 kubus"
+      "text": ""
      }
     ],
     "answer": "A",
-    "explain": "Balok utuh 4 × 2 × 2 = 16 kubus. Susunan sekarang berisi 9 kubus. Kekurangannya 16 − 9 = 7 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – empat titik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1557,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 4 × 2 × 4?",
+    "no": 1729,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b158.svg",
     "options": [
      {
       "key": "A",
-      "text": "32 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "18 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "13 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "14 kubus"
+      "text": ""
      }
     ],
-    "answer": "D",
-    "explain": "Balok utuh 4 × 2 × 4 = 32 kubus. Susunan sekarang berisi 18 kubus. Kekurangannya 32 − 18 = 14 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – lingkaran bertitik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1558,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 2 × 2 × 2?",
+    "no": 1730,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b159.svg",
     "options": [
      {
       "key": "A",
-      "text": "8 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "6 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "1 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "4 kubus"
+      "text": ""
      }
     ],
-    "answer": "D",
-    "explain": "Balok utuh 2 × 2 × 2 = 8 kubus. Susunan sekarang berisi 4 kubus. Kekurangannya 8 − 4 = 4 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – kotak hitam; tanda tambah – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1559,
-    "text": "Berapa kubus lagi yang diperlukan agar susunan ini menjadi balok utuh berukuran 3 × 2 × 3?",
+    "no": 1731,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b160.svg",
     "options": [
      {
       "key": "A",
-      "text": "7 kubus"
+      "text": ""
      },
      {
       "key": "B",
-      "text": "18 kubus"
+      "text": ""
      },
      {
       "key": "C",
-      "text": "8 kubus"
+      "text": ""
      },
      {
       "key": "D",
-      "text": "10 kubus"
+      "text": ""
      }
     ],
     "answer": "C",
-    "explain": "Balok utuh 3 × 2 × 3 = 18 kubus. Susunan sekarang berisi 10 kubus. Kekurangannya 18 − 10 = 8 kubus.",
-    "kind": "lengkapi",
-    "labels": true
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1560,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1732,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b161.svg",
     "options": [
      {
@@ -43836,12 +48382,12 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1561,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1733,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b162.svg",
     "options": [
      {
@@ -43861,13 +48407,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – tanda tambah; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1562,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1734,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b163.svg",
     "options": [
      {
@@ -43887,13 +48433,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1563,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1735,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b164.svg",
     "options": [
      {
@@ -43914,12 +48460,12 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1564,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1736,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b165.svg",
     "options": [
      {
@@ -43939,13 +48485,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – kotak hitam; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1565,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1737,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b166.svg",
     "options": [
      {
@@ -43966,12 +48512,12 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1566,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1738,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b167.svg",
     "options": [
      {
@@ -43991,13 +48537,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1567,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1739,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b168.svg",
     "options": [
      {
@@ -44017,13 +48563,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – kotak hitam; tanda tambah – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1568,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1740,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b169.svg",
     "options": [
      {
@@ -44043,13 +48589,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1569,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1741,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b170.svg",
     "options": [
      {
@@ -44069,13 +48615,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1570,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1742,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b171.svg",
     "options": [
      {
@@ -44095,13 +48641,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1571,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1743,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b172.svg",
     "options": [
      {
@@ -44121,13 +48667,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – lingkaran bertitik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1572,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1744,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b173.svg",
     "options": [
      {
@@ -44147,13 +48693,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – lingkaran bertitik; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1573,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1745,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b174.svg",
     "options": [
      {
@@ -44174,12 +48720,12 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1574,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1746,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b175.svg",
     "options": [
      {
@@ -44199,13 +48745,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1575,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1747,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b176.svg",
     "options": [
      {
@@ -44225,13 +48771,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – tanda tambah; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1576,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1748,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b177.svg",
     "options": [
      {
@@ -44251,13 +48797,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – tanda tambah; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1577,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1749,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b178.svg",
     "options": [
      {
@@ -44277,13 +48823,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – empat titik; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1578,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1750,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b179.svg",
     "options": [
      {
@@ -44303,13 +48849,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1579,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1751,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b180.svg",
     "options": [
      {
@@ -44329,13 +48875,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1580,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1752,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b181.svg",
     "options": [
      {
@@ -44355,13 +48901,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1581,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1753,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b182.svg",
     "options": [
      {
@@ -44382,12 +48928,12 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1582,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1754,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b183.svg",
     "options": [
      {
@@ -44407,13 +48953,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Pilihan B. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – kotak hitam; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1583,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1755,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b184.svg",
     "options": [
      {
@@ -44433,13 +48979,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1584,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1756,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b185.svg",
     "options": [
      {
@@ -44460,12 +49006,12 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – lingkaran bertitik; tanda tambah – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1585,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1757,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b186.svg",
     "options": [
      {
@@ -44485,13 +49031,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – empat titik; lingkaran kosong – tanda tambah; kotak hitam – lingkaran bertitik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1586,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1758,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b187.svg",
     "options": [
      {
@@ -44512,12 +49058,12 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – kotak hitam; lingkaran kosong – tanda tambah; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1587,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1759,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b188.svg",
     "options": [
      {
@@ -44537,13 +49083,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Pilihan D. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – tanda tambah; lingkaran kosong – lingkaran bertitik; kotak hitam – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1588,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
+    "no": 1760,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b189.svg",
     "options": [
      {
@@ -44563,13 +49109,13 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "A",
+    "explain": "Pilihan A. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran kosong; tanda tambah – kotak hitam; lingkaran bertitik – empat titik. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1589,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
+    "no": 1761,
+    "text": "Manakah kubus yang dapat dibentuk dari jaring-jaring berikut?",
     "image": "img/p3/b190.svg",
     "options": [
      {
@@ -44589,789 +49135,2509 @@ window.BANK3 = [
       "text": ""
      }
     ],
-    "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "C",
+    "explain": "Pilihan C. Sisi yang berhadapan pada jaring-jaring: lingkaran hitam – lingkaran bertitik; lingkaran kosong – empat titik; tanda tambah – kotak hitam. Dua sisi yang berhadapan tidak mungkin terlihat bersamaan. Pada pilihan yang benar, urutan ketiga sisi di sekitar sudut kubus sama dengan jaring-jaringnya; pilihan lain menampilkan sisi yang berhadapan atau urutannya terbalik seperti bayangan cermin.",
+    "kind": "kubus"
    },
    {
-    "no": 1590,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b191.svg",
+    "no": 1762,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 4, dan sisi kanan 2. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "5 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "4 titik"
      }
     ],
-    "answer": "D",
-    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 2 = 5.",
+    "kind": "dadu"
    },
    {
-    "no": 1591,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b192.svg",
+    "no": 1763,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 5, dan sisi kanan 4. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "14 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "10 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "11 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "9 titik"
      }
     ],
     "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Bawah = 7 − 1 = 6, belakang = 7 − 5 = 2, kiri = 7 − 4 = 3. Jumlahnya 11.",
+    "kind": "dadu"
    },
    {
-    "no": 1592,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b193.svg",
+    "no": 1764,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 6, dan sisi kanan 2. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "9 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "7 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "13 titik"
      },
      {
       "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "D",
-    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1593,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b194.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
+      "text": "12 titik"
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Bawah = 7 − 4 = 3, belakang = 7 − 6 = 1, kiri = 7 − 2 = 5. Jumlahnya 9.",
+    "kind": "dadu"
    },
    {
-    "no": 1594,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b195.svg",
+    "no": 1765,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 1, dan sisi kanan 4. Berapa jumlah titik pada sisi bawah dan sisi belakang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "5 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "8 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "10 titik"
      }
     ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Bawah = 7 − 5 = 2, belakang = 7 − 1 = 6. Jumlahnya 8.",
+    "kind": "dadu"
    },
    {
-    "no": 1595,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b196.svg",
+    "no": 1766,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 3, sisi depan 5, dan sisi kanan 1. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "12 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "15 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "10 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "9 titik"
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Bawah = 7 − 3 = 4, belakang = 7 − 5 = 2, kiri = 7 − 1 = 6. Jumlahnya 12.",
+    "kind": "dadu"
    },
    {
-    "no": 1596,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b197.svg",
+    "no": 1767,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 4, dan sisi kanan 1. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "4 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "1 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "6 titik"
      }
     ],
-    "answer": "B",
-    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "answer": "D",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 1 = 6.",
+    "kind": "dadu"
    },
    {
-    "no": 1597,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b198.svg",
+    "no": 1768,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 3, sisi depan 6, dan sisi kanan 5. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "1 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "5 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "4 titik"
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 6 = 1.",
+    "kind": "dadu"
    },
    {
-    "no": 1598,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b199.svg",
+    "no": 1769,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 6, dan sisi kanan 3. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "1 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1599,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b200.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1600,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b201.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
+      "text": "3 titik"
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 6 = 1.",
+    "kind": "dadu"
    },
    {
-    "no": 1601,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b202.svg",
+    "no": 1770,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 2, dan sisi kanan 6. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "3 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "1 titik"
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 6 = 1.",
+    "kind": "dadu"
    },
    {
-    "no": 1602,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b203.svg",
+    "no": 1771,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 6, dan sisi kanan 4. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "1 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "4 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "D",
-    "explain": "Pilihan D. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1603,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b204.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1604,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b205.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1605,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b206.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1606,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b207.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "B",
-    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1607,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b208.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1608,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b209.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1609,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b210.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "B",
-    "explain": "Pilihan B. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1610,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b211.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1611,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b212.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
-     }
-    ],
-    "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
-   },
-   {
-    "no": 1612,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b213.svg",
-    "options": [
-     {
-      "key": "A",
-      "text": ""
-     },
-     {
-      "key": "B",
-      "text": ""
-     },
-     {
-      "key": "C",
-      "text": ""
-     },
-     {
-      "key": "D",
-      "text": ""
+      "text": "6 titik"
      }
     ],
     "answer": "A",
-    "explain": "Pilihan A. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 6 = 1.",
+    "kind": "dadu"
    },
    {
-    "no": 1613,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b214.svg",
+    "no": 1772,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 3, dan sisi kanan 2. Berapa jumlah titik pada sisi bawah dan sisi belakang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "5 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "7 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "9 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 6 = 1, belakang = 7 − 3 = 4. Jumlahnya 5.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1773,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 4, dan sisi kanan 1. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
+    "options": [
+     {
+      "key": "A",
+      "text": "14 titik"
+     },
+     {
+      "key": "B",
+      "text": "10 titik"
+     },
+     {
+      "key": "C",
+      "text": "11 titik"
+     },
+     {
+      "key": "D",
+      "text": "9 titik"
      }
     ],
     "answer": "C",
-    "explain": "Pilihan C. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Bawah = 7 − 5 = 2, belakang = 7 − 4 = 3, kiri = 7 − 1 = 6. Jumlahnya 11.",
+    "kind": "dadu"
    },
    {
-    "no": 1614,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b215.svg",
+    "no": 1774,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 4, dan sisi kanan 6. Berapa jumlah titik pada sisi bawah dan sisi belakang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "5 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "6 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "9 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "3 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 5 = 2, belakang = 7 − 4 = 3. Jumlahnya 5.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1775,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 3, sisi depan 6, dan sisi kanan 5. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 titik"
+     },
+     {
+      "key": "B",
+      "text": "6 titik"
+     },
+     {
+      "key": "C",
+      "text": "4 titik"
+     },
+     {
+      "key": "D",
+      "text": "2 titik"
+     }
+    ],
+    "answer": "D",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 5 = 2.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1776,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 6, dan sisi kanan 2. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 titik"
+     },
+     {
+      "key": "B",
+      "text": "6 titik"
+     },
+     {
+      "key": "C",
+      "text": "5 titik"
+     },
+     {
+      "key": "D",
+      "text": "2 titik"
+     }
+    ],
+    "answer": "C",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 2 = 5.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1777,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 3, dan sisi kanan 2. Berapa jumlah titik pada sisi bawah dan sisi belakang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 titik"
+     },
+     {
+      "key": "B",
+      "text": "8 titik"
+     },
+     {
+      "key": "C",
+      "text": "4 titik"
+     },
+     {
+      "key": "D",
+      "text": "11 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 1 = 6, belakang = 7 − 3 = 4. Jumlahnya 10.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1778,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 4, dan sisi kanan 5. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 titik"
+     },
+     {
+      "key": "B",
+      "text": "11 titik"
+     },
+     {
+      "key": "C",
+      "text": "8 titik"
+     },
+     {
+      "key": "D",
+      "text": "10 titik"
      }
     ],
     "answer": "B",
-    "explain": "Pilihan B. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Bawah = 7 − 1 = 6, belakang = 7 − 4 = 3, kiri = 7 − 5 = 2. Jumlahnya 11.",
+    "kind": "dadu"
    },
    {
-    "no": 1615,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b216.svg",
+    "no": 1779,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 5, sisi depan 1, dan sisi kanan 3. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "15 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "12 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "10 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "9 titik"
      }
     ],
-    "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "answer": "B",
+    "explain": "Bawah = 7 − 5 = 2, belakang = 7 − 1 = 6, kiri = 7 − 3 = 4. Jumlahnya 12.",
+    "kind": "dadu"
    },
    {
-    "no": 1616,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b217.svg",
+    "no": 1780,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 3, dan sisi kanan 5. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "12 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "11 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "9 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "10 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 1 = 6, belakang = 7 − 3 = 4, kiri = 7 − 5 = 2. Jumlahnya 12.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1781,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 5, dan sisi kanan 1. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
+    "options": [
+     {
+      "key": "A",
+      "text": "11 titik"
+     },
+     {
+      "key": "B",
+      "text": "10 titik"
+     },
+     {
+      "key": "C",
+      "text": "13 titik"
+     },
+     {
+      "key": "D",
+      "text": "8 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 4 = 3, belakang = 7 − 5 = 2, kiri = 7 − 1 = 6. Jumlahnya 11.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1782,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 5, dan sisi kanan 4. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 titik"
+     },
+     {
+      "key": "B",
+      "text": "1 titik"
+     },
+     {
+      "key": "C",
+      "text": "4 titik"
+     },
+     {
+      "key": "D",
+      "text": "5 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 4 = 3.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1783,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 1, dan sisi kanan 2. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "3 titik"
+     },
+     {
+      "key": "B",
+      "text": "2 titik"
+     },
+     {
+      "key": "C",
+      "text": "5 titik"
+     },
+     {
+      "key": "D",
+      "text": "1 titik"
      }
     ],
     "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 2 = 5.",
+    "kind": "dadu"
    },
    {
-    "no": 1617,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b218.svg",
+    "no": 1784,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 4, dan sisi kanan 5. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "2 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "1 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "4 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "5 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 5 = 2.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1785,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 4, dan sisi kanan 5. Berapa jumlah titik pada sisi bawah dan sisi belakang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1 titik"
+     },
+     {
+      "key": "B",
+      "text": "4 titik"
+     },
+     {
+      "key": "C",
+      "text": "10 titik"
+     },
+     {
+      "key": "D",
+      "text": "3 titik"
+     }
+    ],
+    "answer": "B",
+    "explain": "Bawah = 7 − 6 = 1, belakang = 7 − 4 = 3. Jumlahnya 4.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1786,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 1, dan sisi kanan 5. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1 titik"
+     },
+     {
+      "key": "B",
+      "text": "6 titik"
+     },
+     {
+      "key": "C",
+      "text": "3 titik"
+     },
+     {
+      "key": "D",
+      "text": "5 titik"
+     }
+    ],
+    "answer": "B",
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 1 = 6.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1787,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 2, dan sisi kanan 4. Dadu digulingkan satu kali ke arah kanan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "4 titik"
+     },
+     {
+      "key": "B",
+      "text": "2 titik"
+     },
+     {
+      "key": "C",
+      "text": "1 titik"
+     },
+     {
+      "key": "D",
+      "text": "3 titik"
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Saat digulingkan ke kanan, sisi kiri naik ke atas. Sisi kiri = 7 − 4 = 3.",
+    "kind": "dadu"
    },
    {
-    "no": 1618,
-    "text": "Manakah jaring-jaring yang DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b219.svg",
+    "no": 1788,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 4, sisi depan 2, dan sisi kanan 1. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "7 titik"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "17 titik"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "8 titik"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "14 titik"
+     }
+    ],
+    "answer": "D",
+    "explain": "Bawah = 7 − 4 = 3, belakang = 7 − 2 = 5, kiri = 7 − 1 = 6. Jumlahnya 14.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1789,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 1, sisi depan 2, dan sisi kanan 3. Berapa jumlah titik pada sisi bawah, belakang, dan kiri?",
+    "options": [
+     {
+      "key": "A",
+      "text": "15 titik"
+     },
+     {
+      "key": "B",
+      "text": "13 titik"
+     },
+     {
+      "key": "C",
+      "text": "7 titik"
+     },
+     {
+      "key": "D",
+      "text": "6 titik"
+     }
+    ],
+    "answer": "A",
+    "explain": "Bawah = 7 − 1 = 6, belakang = 7 − 2 = 5, kiri = 7 − 3 = 4. Jumlahnya 15.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1790,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 2, sisi depan 3, dan sisi kanan 1. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "5 titik"
+     },
+     {
+      "key": "B",
+      "text": "4 titik"
+     },
+     {
+      "key": "C",
+      "text": "1 titik"
+     },
+     {
+      "key": "D",
+      "text": "3 titik"
+     }
+    ],
+    "answer": "B",
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 3 = 4.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1791,
+    "text": "Pada dadu standar, jumlah titik pada dua sisi yang berhadapan selalu 7. Sebuah dadu diletakkan dengan sisi atas 6, sisi depan 3, dan sisi kanan 5. Dadu digulingkan satu kali ke arah depan. Berapa titik pada sisi atas sekarang?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1 titik"
+     },
+     {
+      "key": "B",
+      "text": "5 titik"
+     },
+     {
+      "key": "C",
+      "text": "3 titik"
+     },
+     {
+      "key": "D",
+      "text": "4 titik"
+     }
+    ],
+    "answer": "D",
+    "explain": "Saat digulingkan ke depan, sisi belakang naik ke atas. Sisi belakang = 7 − 3 = 4.",
+    "kind": "dadu"
+   },
+   {
+    "no": 1792,
+    "text": "Sebuah kubus kayu berukuran 4 × 4 × 4 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "24 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "22 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (2 + 2 + 2) = 24. Di tengah permukaan terkena 1 sisi: 2 × (2×2 + 2×2 + 2×2) = 24. Di bagian dalam tidak terkena cat: 2 × 2 × 2 = 8. Jawabannya 24.",
+    "kind": "cat"
+   },
+   {
+    "no": 1793,
+    "text": "Sebuah balok kayu berukuran 6 × 5 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "38 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
      }
     ],
     "answer": "C",
-    "explain": "Pilihan C. Hanya satu pilihan yang dapat dilipat menjadi kubus tanpa ada sisi yang bertumpuk; pada pilihan lain ada dua sisi yang akan menempati posisi yang sama.",
-    "kind": "jaring"
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 3 + 1) = 32. Di tengah permukaan terkena 1 sisi: 2 × (4×3 + 3×1 + 4×1) = 38. Di bagian dalam tidak terkena cat: 4 × 3 × 1 = 12. Jawabannya 38.",
+    "kind": "cat"
    },
    {
-    "no": 1619,
-    "text": "Manakah jaring-jaring yang TIDAK DAPAT dilipat menjadi kubus?",
-    "image": "img/p3/b220.svg",
+    "no": 1794,
+    "text": "Sebuah balok kayu berukuran 6 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
     "options": [
      {
       "key": "A",
-      "text": ""
+      "text": "28 kubus"
      },
      {
       "key": "B",
-      "text": ""
+      "text": "8 kubus"
      },
      {
       "key": "C",
-      "text": ""
+      "text": "26 kubus"
      },
      {
       "key": "D",
-      "text": ""
+      "text": "25 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 2 + 1) = 28. Di tengah permukaan terkena 1 sisi: 2 × (4×2 + 2×1 + 4×1) = 28. Di bagian dalam tidak terkena cat: 4 × 2 × 1 = 8. Jawabannya 28.",
+    "kind": "cat"
+   },
+   {
+    "no": 1795,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "40 kubus"
+     },
+     {
+      "key": "B",
+      "text": "20 kubus"
+     },
+     {
+      "key": "C",
+      "text": "58 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 1) = 40. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×1 + 5×1) = 58. Di bagian dalam tidak terkena cat: 5 × 4 × 1 = 20. Jawabannya 40.",
+    "kind": "cat"
+   },
+   {
+    "no": 1796,
+    "text": "Sebuah balok kayu berukuran 7 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "32 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "34 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 2 + 1) = 32. Di tengah permukaan terkena 1 sisi: 2 × (5×2 + 2×1 + 5×1) = 34. Di bagian dalam tidak terkena cat: 5 × 2 × 1 = 10. Jawabannya 32.",
+    "kind": "cat"
+   },
+   {
+    "no": 1797,
+    "text": "Sebuah kubus kayu berukuran 6 × 6 × 6 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "64 kubus"
+     },
+     {
+      "key": "B",
+      "text": "48 kubus"
+     },
+     {
+      "key": "C",
+      "text": "96 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 4 + 4) = 48. Di tengah permukaan terkena 1 sisi: 2 × (4×4 + 4×4 + 4×4) = 96. Di bagian dalam tidak terkena cat: 4 × 4 × 4 = 64. Jawabannya 96.",
+    "kind": "cat"
+   },
+   {
+    "no": 1798,
+    "text": "Sebuah balok kayu berukuran 5 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "3 kubus"
+     },
+     {
+      "key": "D",
+      "text": "16 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 1 + 0) = 16. Di tengah permukaan terkena 1 sisi: 2 × (3×1 + 1×0 + 3×0) = 6. Di bagian dalam tidak terkena cat: 3 × 1 × 0 = 0. Jawabannya 6.",
+    "kind": "cat"
+   },
+   {
+    "no": 1799,
+    "text": "Sebuah kubus kayu berukuran 3 × 3 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1 kubus"
+     },
+     {
+      "key": "B",
+      "text": "12 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (1 + 1 + 1) = 12. Di tengah permukaan terkena 1 sisi: 2 × (1×1 + 1×1 + 1×1) = 6. Di bagian dalam tidak terkena cat: 1 × 1 × 1 = 1. Jawabannya 12.",
+    "kind": "cat"
+   },
+   {
+    "no": 1800,
+    "text": "Sebuah balok kayu berukuran 5 × 4 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "20 kubus"
+     },
+     {
+      "key": "B",
+      "text": "9 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
      }
     ],
     "answer": "D",
-    "explain": "Pilihan D. Pilihan ini tidak dapat dilipat menjadi kubus karena ada dua sisi yang akan bertumpuk (dan satu sisi kubus tetap terbuka). Tiga pilihan lain adalah jaring-jaring kubus yang sah.",
-    "kind": "jaring"
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 2 + 0) = 20. Di tengah permukaan terkena 1 sisi: 2 × (3×2 + 2×0 + 3×0) = 12. Di bagian dalam tidak terkena cat: 3 × 2 × 0 = 0. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1801,
+    "text": "Sebuah balok kayu berukuran 6 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "28 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "5 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 2 + 1) = 28. Di tengah permukaan terkena 1 sisi: 2 × (4×2 + 2×1 + 4×1) = 28. Di bagian dalam tidak terkena cat: 4 × 2 × 1 = 8. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1802,
+    "text": "Sebuah kubus kayu berukuran 6 × 6 × 6 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "48 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "96 kubus"
+     },
+     {
+      "key": "D",
+      "text": "64 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 4 + 4) = 48. Di tengah permukaan terkena 1 sisi: 2 × (4×4 + 4×4 + 4×4) = 96. Di bagian dalam tidak terkena cat: 4 × 4 × 4 = 64. Jawabannya 48.",
+    "kind": "cat"
+   },
+   {
+    "no": 1803,
+    "text": "Sebuah balok kayu berukuran 7 × 4 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "21 kubus"
+     },
+     {
+      "key": "B",
+      "text": "20 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "28 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 2 + 0) = 28. Di tengah permukaan terkena 1 sisi: 2 × (5×2 + 2×0 + 5×0) = 20. Di bagian dalam tidak terkena cat: 5 × 2 × 0 = 0. Jawabannya 20.",
+    "kind": "cat"
+   },
+   {
+    "no": 1804,
+    "text": "Sebuah kubus kayu berukuran 5 × 5 × 5 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "54 kubus"
+     },
+     {
+      "key": "C",
+      "text": "27 kubus"
+     },
+     {
+      "key": "D",
+      "text": "36 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 3 + 3) = 36. Di tengah permukaan terkena 1 sisi: 2 × (3×3 + 3×3 + 3×3) = 54. Di bagian dalam tidak terkena cat: 3 × 3 × 3 = 27. Jawabannya 36.",
+    "kind": "cat"
+   },
+   {
+    "no": 1805,
+    "text": "Sebuah balok kayu berukuran 6 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "20 kubus"
+     },
+     {
+      "key": "C",
+      "text": "7 kubus"
+     },
+     {
+      "key": "D",
+      "text": "10 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 1 + 0) = 20. Di tengah permukaan terkena 1 sisi: 2 × (4×1 + 1×0 + 4×0) = 8. Di bagian dalam tidak terkena cat: 4 × 1 × 0 = 0. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1806,
+    "text": "Sebuah kubus kayu berukuran 3 × 3 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "1 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (1 + 1 + 1) = 12. Di tengah permukaan terkena 1 sisi: 2 × (1×1 + 1×1 + 1×1) = 6. Di bagian dalam tidak terkena cat: 1 × 1 × 1 = 1. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1807,
+    "text": "Sebuah balok kayu berukuran 7 × 4 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "20 kubus"
+     },
+     {
+      "key": "B",
+      "text": "11 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "28 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 2 + 0) = 28. Di tengah permukaan terkena 1 sisi: 2 × (5×2 + 2×0 + 5×0) = 20. Di bagian dalam tidak terkena cat: 5 × 2 × 0 = 0. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1808,
+    "text": "Sebuah kubus kayu berukuran 6 × 6 × 6 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "64 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "96 kubus"
+     },
+     {
+      "key": "D",
+      "text": "48 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 4 + 4) = 48. Di tengah permukaan terkena 1 sisi: 2 × (4×4 + 4×4 + 4×4) = 96. Di bagian dalam tidak terkena cat: 4 × 4 × 4 = 64. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1809,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "58 kubus"
+     },
+     {
+      "key": "C",
+      "text": "40 kubus"
+     },
+     {
+      "key": "D",
+      "text": "20 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 1) = 40. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×1 + 5×1) = 58. Di bagian dalam tidak terkena cat: 5 × 4 × 1 = 20. Jawabannya 20.",
+    "kind": "cat"
+   },
+   {
+    "no": 1810,
+    "text": "Sebuah balok kayu berukuran 5 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "22 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 2 + 1) = 24. Di tengah permukaan terkena 1 sisi: 2 × (3×2 + 2×1 + 3×1) = 22. Di bagian dalam tidak terkena cat: 3 × 2 × 1 = 6. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1811,
+    "text": "Sebuah balok kayu berukuran 6 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "17 kubus"
+     },
+     {
+      "key": "B",
+      "text": "23 kubus"
+     },
+     {
+      "key": "C",
+      "text": "20 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 1 + 0) = 20. Di tengah permukaan terkena 1 sisi: 2 × (4×1 + 1×0 + 4×0) = 8. Di bagian dalam tidak terkena cat: 4 × 1 × 0 = 0. Jawabannya 20.",
+    "kind": "cat"
+   },
+   {
+    "no": 1812,
+    "text": "Sebuah kubus kayu berukuran 3 × 3 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "1 kubus"
+     },
+     {
+      "key": "C",
+      "text": "12 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (1 + 1 + 1) = 12. Di tengah permukaan terkena 1 sisi: 2 × (1×1 + 1×1 + 1×1) = 6. Di bagian dalam tidak terkena cat: 1 × 1 × 1 = 1. Jawabannya 1.",
+    "kind": "cat"
+   },
+   {
+    "no": 1813,
+    "text": "Sebuah balok kayu berukuran 7 × 5 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "46 kubus"
+     },
+     {
+      "key": "B",
+      "text": "15 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 3 + 1) = 36. Di tengah permukaan terkena 1 sisi: 2 × (5×3 + 3×1 + 5×1) = 46. Di bagian dalam tidak terkena cat: 5 × 3 × 1 = 15. Jawabannya 15.",
+    "kind": "cat"
+   },
+   {
+    "no": 1814,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "34 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "40 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 0) = 36. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×0 + 5×0) = 40. Di bagian dalam tidak terkena cat: 5 × 4 × 0 = 0. Jawabannya 36.",
+    "kind": "cat"
+   },
+   {
+    "no": 1815,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 5 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "48 kubus"
+     },
+     {
+      "key": "B",
+      "text": "94 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "60 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 3) = 48. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×3 + 5×3) = 94. Di bagian dalam tidak terkena cat: 5 × 4 × 3 = 60. Jawabannya 94.",
+    "kind": "cat"
+   },
+   {
+    "no": 1816,
+    "text": "Sebuah balok kayu berukuran 7 × 5 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "46 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 3 + 1) = 36. Di tengah permukaan terkena 1 sisi: 2 × (5×3 + 3×1 + 5×1) = 46. Di bagian dalam tidak terkena cat: 5 × 3 × 1 = 15. Jawabannya 36.",
+    "kind": "cat"
+   },
+   {
+    "no": 1817,
+    "text": "Sebuah balok kayu berukuran 6 × 5 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "21 kubus"
+     },
+     {
+      "key": "B",
+      "text": "8 kubus"
+     },
+     {
+      "key": "C",
+      "text": "28 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 3 + 0) = 28. Di tengah permukaan terkena 1 sisi: 2 × (4×3 + 3×0 + 4×0) = 24. Di bagian dalam tidak terkena cat: 4 × 3 × 0 = 0. Jawabannya 24.",
+    "kind": "cat"
+   },
+   {
+    "no": 1818,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "36 kubus"
+     },
+     {
+      "key": "C",
+      "text": "39 kubus"
+     },
+     {
+      "key": "D",
+      "text": "40 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 0) = 36. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×0 + 5×0) = 40. Di bagian dalam tidak terkena cat: 5 × 4 × 0 = 0. Jawabannya 40.",
+    "kind": "cat"
+   },
+   {
+    "no": 1819,
+    "text": "Sebuah balok kayu berukuran 6 × 5 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "32 kubus"
+     },
+     {
+      "key": "C",
+      "text": "38 kubus"
+     },
+     {
+      "key": "D",
+      "text": "12 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 3 + 1) = 32. Di tengah permukaan terkena 1 sisi: 2 × (4×3 + 3×1 + 4×1) = 38. Di bagian dalam tidak terkena cat: 4 × 3 × 1 = 12. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1820,
+    "text": "Sebuah balok kayu berukuran 5 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "24 kubus"
+     },
+     {
+      "key": "D",
+      "text": "22 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 2 + 1) = 24. Di tengah permukaan terkena 1 sisi: 2 × (3×2 + 2×1 + 3×1) = 22. Di bagian dalam tidak terkena cat: 3 × 2 × 1 = 6. Jawabannya 6.",
+    "kind": "cat"
+   },
+   {
+    "no": 1821,
+    "text": "Sebuah balok kayu berukuran 7 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "10 kubus"
+     },
+     {
+      "key": "C",
+      "text": "24 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 1 + 0) = 24. Di tengah permukaan terkena 1 sisi: 2 × (5×1 + 1×0 + 5×0) = 10. Di bagian dalam tidak terkena cat: 5 × 1 × 0 = 0. Jawabannya 24.",
+    "kind": "cat"
+   },
+   {
+    "no": 1822,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 5 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "94 kubus"
+     },
+     {
+      "key": "B",
+      "text": "60 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "48 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 3) = 48. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×3 + 5×3) = 94. Di bagian dalam tidak terkena cat: 5 × 4 × 3 = 60. Jawabannya 48.",
+    "kind": "cat"
+   },
+   {
+    "no": 1823,
+    "text": "Sebuah balok kayu berukuran 4 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "12 kubus"
+     },
+     {
+      "key": "B",
+      "text": "4 kubus"
+     },
+     {
+      "key": "C",
+      "text": "6 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (2 + 1 + 0) = 12. Di tengah permukaan terkena 1 sisi: 2 × (2×1 + 1×0 + 2×0) = 4. Di bagian dalam tidak terkena cat: 2 × 1 × 0 = 0. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1824,
+    "text": "Sebuah balok kayu berukuran 6 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "28 kubus"
+     },
+     {
+      "key": "B",
+      "text": "25 kubus"
+     },
+     {
+      "key": "C",
+      "text": "31 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "A",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 2 + 1) = 28. Di tengah permukaan terkena 1 sisi: 2 × (4×2 + 2×1 + 4×1) = 28. Di bagian dalam tidak terkena cat: 4 × 2 × 1 = 8. Jawabannya 28.",
+    "kind": "cat"
+   },
+   {
+    "no": 1825,
+    "text": "Sebuah kubus kayu berukuran 4 × 4 × 4 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "23 kubus"
+     },
+     {
+      "key": "B",
+      "text": "22 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (2 + 2 + 2) = 24. Di tengah permukaan terkena 1 sisi: 2 × (2×2 + 2×2 + 2×2) = 24. Di bagian dalam tidak terkena cat: 2 × 2 × 2 = 8. Jawabannya 24.",
+    "kind": "cat"
+   },
+   {
+    "no": 1826,
+    "text": "Sebuah kubus kayu berukuran 5 × 5 × 5 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat satu sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "54 kubus"
+     },
+     {
+      "key": "C",
+      "text": "36 kubus"
+     },
+     {
+      "key": "D",
+      "text": "27 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 3 + 3) = 36. Di tengah permukaan terkena 1 sisi: 2 × (3×3 + 3×3 + 3×3) = 54. Di bagian dalam tidak terkena cat: 3 × 3 × 3 = 27. Jawabannya 54.",
+    "kind": "cat"
+   },
+   {
+    "no": 1827,
+    "text": "Sebuah balok kayu berukuran 7 × 6 × 4 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "8 kubus"
+     },
+     {
+      "key": "B",
+      "text": "76 kubus"
+     },
+     {
+      "key": "C",
+      "text": "40 kubus"
+     },
+     {
+      "key": "D",
+      "text": "44 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (5 + 4 + 2) = 44. Di tengah permukaan terkena 1 sisi: 2 × (5×4 + 4×2 + 5×2) = 76. Di bagian dalam tidak terkena cat: 5 × 4 × 2 = 40. Jawabannya 44.",
+    "kind": "cat"
+   },
+   {
+    "no": 1828,
+    "text": "Sebuah balok kayu berukuran 5 × 3 × 2 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat dua sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "6 kubus"
+     },
+     {
+      "key": "B",
+      "text": "16 kubus"
+     },
+     {
+      "key": "C",
+      "text": "15 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "B",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (3 + 1 + 0) = 16. Di tengah permukaan terkena 1 sisi: 2 × (3×1 + 1×0 + 3×0) = 6. Di bagian dalam tidak terkena cat: 3 × 1 × 0 = 0. Jawabannya 16.",
+    "kind": "cat"
+   },
+   {
+    "no": 1829,
+    "text": "Sebuah balok kayu berukuran 6 × 4 × 3 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "28 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "6 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (4 + 2 + 1) = 28. Di tengah permukaan terkena 1 sisi: 2 × (4×2 + 2×1 + 4×1) = 28. Di bagian dalam tidak terkena cat: 4 × 2 × 1 = 8. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1830,
+    "text": "Sebuah kubus kayu berukuran 4 × 4 × 4 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang tidak terkena cat sama sekali?",
+    "options": [
+     {
+      "key": "A",
+      "text": "7 kubus"
+     },
+     {
+      "key": "B",
+      "text": "6 kubus"
+     },
+     {
+      "key": "C",
+      "text": "8 kubus"
+     },
+     {
+      "key": "D",
+      "text": "24 kubus"
+     }
+    ],
+    "answer": "C",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (2 + 2 + 2) = 24. Di tengah permukaan terkena 1 sisi: 2 × (2×2 + 2×2 + 2×2) = 24. Di bagian dalam tidak terkena cat: 2 × 2 × 2 = 8. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1831,
+    "text": "Sebuah kubus kayu berukuran 4 × 4 × 4 dicat seluruh permukaan luarnya, lalu dipotong menjadi kubus-kubus kecil berukuran 1 × 1 × 1. Berapa banyak kubus kecil yang terkena cat pada tepat tiga sisi?",
+    "options": [
+     {
+      "key": "A",
+      "text": "10 kubus"
+     },
+     {
+      "key": "B",
+      "text": "5 kubus"
+     },
+     {
+      "key": "C",
+      "text": "24 kubus"
+     },
+     {
+      "key": "D",
+      "text": "8 kubus"
+     }
+    ],
+    "answer": "D",
+    "explain": "Kubus di sudut terkena 3 sisi: 8. Di rusuk (tanpa sudut) terkena 2 sisi: 4 × (2 + 2 + 2) = 24. Di tengah permukaan terkena 1 sisi: 2 × (2×2 + 2×2 + 2×2) = 24. Di bagian dalam tidak terkena cat: 2 × 2 × 2 = 8. Jawabannya 8.",
+    "kind": "cat"
+   },
+   {
+    "no": 1832,
+    "text": "Sebuah kubus memiliki panjang rusuk 4 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "64 cm²"
+     },
+     {
+      "key": "B",
+      "text": "96 cm²"
+     },
+     {
+      "key": "C",
+      "text": "24 cm²"
+     },
+     {
+      "key": "D",
+      "text": "93 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 4² = 96 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1833,
+    "text": "Sebuah kubus memiliki panjang rusuk 5 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "30 cm²"
+     },
+     {
+      "key": "B",
+      "text": "125 cm²"
+     },
+     {
+      "key": "C",
+      "text": "100 cm²"
+     },
+     {
+      "key": "D",
+      "text": "150 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 5² = 150 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1834,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 6 cm × 9 cm, sisi depan 6 cm × 3 cm, dan sisi samping 9 cm × 3 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "99 cm²"
+     },
+     {
+      "key": "B",
+      "text": "162 cm²"
+     },
+     {
+      "key": "C",
+      "text": "198 cm²"
+     },
+     {
+      "key": "D",
+      "text": "306 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas = 2 × (6×9 + 6×3 + 9×3) = 2 × 99 = 198 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1835,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 4 cm × 10 cm, sisi depan 4 cm × 2 cm, dan sisi samping 10 cm × 2 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "216 cm²"
+     },
+     {
+      "key": "B",
+      "text": "80 cm²"
+     },
+     {
+      "key": "C",
+      "text": "68 cm²"
+     },
+     {
+      "key": "D",
+      "text": "136 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas = 2 × (4×10 + 4×2 + 10×2) = 2 × 68 = 136 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1836,
+    "text": "Sebuah kubus memiliki panjang rusuk 8 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "384 cm²"
+     },
+     {
+      "key": "B",
+      "text": "256 cm²"
+     },
+     {
+      "key": "C",
+      "text": "512 cm²"
+     },
+     {
+      "key": "D",
+      "text": "48 cm²"
+     }
+    ],
+    "answer": "A",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 8² = 384 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1837,
+    "text": "Sebuah kubus memiliki panjang rusuk 11 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1331 cm²"
+     },
+     {
+      "key": "B",
+      "text": "726 cm²"
+     },
+     {
+      "key": "C",
+      "text": "484 cm²"
+     },
+     {
+      "key": "D",
+      "text": "66 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 11² = 726 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1838,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 7 cm × 8 cm, sisi depan 7 cm × 4 cm, dan sisi samping 8 cm × 4 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "224 cm²"
+     },
+     {
+      "key": "B",
+      "text": "116 cm²"
+     },
+     {
+      "key": "C",
+      "text": "232 cm²"
+     },
+     {
+      "key": "D",
+      "text": "344 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas = 2 × (7×8 + 7×4 + 8×4) = 2 × 116 = 232 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1839,
+    "text": "Sebuah kubus memiliki panjang rusuk 12 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "1728 cm²"
+     },
+     {
+      "key": "B",
+      "text": "72 cm²"
+     },
+     {
+      "key": "C",
+      "text": "576 cm²"
+     },
+     {
+      "key": "D",
+      "text": "864 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 12² = 864 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1840,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 8 cm × 5 cm, sisi depan 8 cm × 2 cm, dan sisi samping 5 cm × 2 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "80 cm²"
+     },
+     {
+      "key": "B",
+      "text": "212 cm²"
+     },
+     {
+      "key": "C",
+      "text": "66 cm²"
+     },
+     {
+      "key": "D",
+      "text": "132 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas = 2 × (8×5 + 8×2 + 5×2) = 2 × 66 = 132 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1841,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 12 cm × 3 cm, sisi depan 12 cm × 5 cm, dan sisi samping 3 cm × 5 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "294 cm²"
+     },
+     {
+      "key": "B",
+      "text": "222 cm²"
+     },
+     {
+      "key": "C",
+      "text": "180 cm²"
+     },
+     {
+      "key": "D",
+      "text": "111 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas = 2 × (12×3 + 12×5 + 3×5) = 2 × 111 = 222 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1842,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 10 cm × 5 cm, sisi depan 10 cm × 8 cm, dan sisi samping 5 cm × 8 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "400 cm²"
+     },
+     {
+      "key": "B",
+      "text": "340 cm²"
+     },
+     {
+      "key": "C",
+      "text": "440 cm²"
+     },
+     {
+      "key": "D",
+      "text": "170 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas = 2 × (10×5 + 10×8 + 5×8) = 2 × 170 = 340 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1843,
+    "text": "Berapa luas permukaan balok berukuran panjang 7 cm, lebar 10 cm, dan tinggi 5 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "350 cm²"
+     },
+     {
+      "key": "B",
+      "text": "210 cm²"
+     },
+     {
+      "key": "C",
+      "text": "310 cm²"
+     },
+     {
+      "key": "D",
+      "text": "155 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas permukaan = 2 × (p×l + p×t + l×t) = 2 × (70 + 35 + 50) = 310 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1844,
+    "text": "Berapa volume balok berukuran panjang 10 cm, lebar 5 cm, dan tinggi 3 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "150 cm³"
+     },
+     {
+      "key": "B",
+      "text": "95 cm³"
+     },
+     {
+      "key": "C",
+      "text": "190 cm³"
+     },
+     {
+      "key": "D",
+      "text": "200 cm³"
+     }
+    ],
+    "answer": "A",
+    "explain": "Volume = p × l × t = 10 × 5 × 3 = 150 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1845,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 6 cm × 4 cm, sisi depan 6 cm × 9 cm, dan sisi samping 4 cm × 9 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "216 cm²"
+     },
+     {
+      "key": "B",
+      "text": "276 cm²"
+     },
+     {
+      "key": "C",
+      "text": "114 cm²"
+     },
+     {
+      "key": "D",
+      "text": "228 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas = 2 × (6×4 + 6×9 + 4×9) = 2 × 114 = 228 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1846,
+    "text": "Berapa volume balok berukuran panjang 6 cm, lebar 2 cm, dan tinggi 5 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "104 cm³"
+     },
+     {
+      "key": "B",
+      "text": "60 cm³"
+     },
+     {
+      "key": "C",
+      "text": "52 cm³"
+     },
+     {
+      "key": "D",
+      "text": "72 cm³"
+     }
+    ],
+    "answer": "B",
+    "explain": "Volume = p × l × t = 6 × 2 × 5 = 60 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1847,
+    "text": "Berapa volume balok berukuran panjang 7 cm, lebar 9 cm, dan tinggi 5 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "378 cm³"
+     },
+     {
+      "key": "B",
+      "text": "315 cm³"
+     },
+     {
+      "key": "C",
+      "text": "143 cm³"
+     },
+     {
+      "key": "D",
+      "text": "286 cm³"
+     }
+    ],
+    "answer": "B",
+    "explain": "Volume = p × l × t = 7 × 9 × 5 = 315 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1848,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 11 cm × 8 cm, sisi depan 11 cm × 4 cm, dan sisi samping 8 cm × 4 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "504 cm²"
+     },
+     {
+      "key": "B",
+      "text": "352 cm²"
+     },
+     {
+      "key": "C",
+      "text": "328 cm²"
+     },
+     {
+      "key": "D",
+      "text": "164 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas = 2 × (11×8 + 11×4 + 8×4) = 2 × 164 = 328 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1849,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 5 cm × 7 cm, sisi depan 5 cm × 6 cm, dan sisi samping 7 cm × 6 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "214 cm²"
+     },
+     {
+      "key": "B",
+      "text": "284 cm²"
+     },
+     {
+      "key": "C",
+      "text": "210 cm²"
+     },
+     {
+      "key": "D",
+      "text": "107 cm²"
+     }
+    ],
+    "answer": "A",
+    "explain": "Luas = 2 × (5×7 + 5×6 + 7×6) = 2 × 107 = 214 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1850,
+    "text": "Berapa volume balok berukuran panjang 10 cm, lebar 5 cm, dan tinggi 4 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "220 cm³"
+     },
+     {
+      "key": "B",
+      "text": "250 cm³"
+     },
+     {
+      "key": "C",
+      "text": "200 cm³"
+     },
+     {
+      "key": "D",
+      "text": "110 cm³"
+     }
+    ],
+    "answer": "C",
+    "explain": "Volume = p × l × t = 10 × 5 × 4 = 200 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1851,
+    "text": "Berapa volume balok berukuran panjang 12 cm, lebar 10 cm, dan tinggi 8 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "592 cm³"
+     },
+     {
+      "key": "B",
+      "text": "296 cm³"
+     },
+     {
+      "key": "C",
+      "text": "960 cm³"
+     },
+     {
+      "key": "D",
+      "text": "1080 cm³"
+     }
+    ],
+    "answer": "C",
+    "explain": "Volume = p × l × t = 12 × 10 × 8 = 960 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1852,
+    "text": "Berapa volume balok berukuran panjang 12 cm, lebar 8 cm, dan tinggi 2 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "272 cm³"
+     },
+     {
+      "key": "B",
+      "text": "136 cm³"
+     },
+     {
+      "key": "C",
+      "text": "288 cm³"
+     },
+     {
+      "key": "D",
+      "text": "192 cm³"
+     }
+    ],
+    "answer": "D",
+    "explain": "Volume = p × l × t = 12 × 8 × 2 = 192 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1853,
+    "text": "Sebuah kubus memiliki panjang rusuk 9 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "729 cm²"
+     },
+     {
+      "key": "B",
+      "text": "486 cm²"
+     },
+     {
+      "key": "C",
+      "text": "54 cm²"
+     },
+     {
+      "key": "D",
+      "text": "324 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 9² = 486 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1854,
+    "text": "Berapa volume balok berukuran panjang 12 cm, lebar 2 cm, dan tinggi 5 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "188 cm³"
+     },
+     {
+      "key": "B",
+      "text": "120 cm³"
+     },
+     {
+      "key": "C",
+      "text": "144 cm³"
+     },
+     {
+      "key": "D",
+      "text": "94 cm³"
+     }
+    ],
+    "answer": "B",
+    "explain": "Volume = p × l × t = 12 × 2 × 5 = 120 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1855,
+    "text": "Berapa luas permukaan balok berukuran panjang 7 cm, lebar 2 cm, dan tinggi 4 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "84 cm²"
+     },
+     {
+      "key": "B",
+      "text": "50 cm²"
+     },
+     {
+      "key": "C",
+      "text": "100 cm²"
+     },
+     {
+      "key": "D",
+      "text": "56 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas permukaan = 2 × (p×l + p×t + l×t) = 2 × (14 + 28 + 8) = 100 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1856,
+    "text": "Berapa volume balok berukuran panjang 4 cm, lebar 6 cm, dan tinggi 3 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "108 cm³"
+     },
+     {
+      "key": "B",
+      "text": "96 cm³"
+     },
+     {
+      "key": "C",
+      "text": "72 cm³"
+     },
+     {
+      "key": "D",
+      "text": "54 cm³"
+     }
+    ],
+    "answer": "C",
+    "explain": "Volume = p × l × t = 4 × 6 × 3 = 72 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1857,
+    "text": "Berapa luas permukaan balok berukuran panjang 5 cm, lebar 2 cm, dan tinggi 6 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "52 cm²"
+     },
+     {
+      "key": "B",
+      "text": "80 cm²"
+     },
+     {
+      "key": "C",
+      "text": "60 cm²"
+     },
+     {
+      "key": "D",
+      "text": "104 cm²"
+     }
+    ],
+    "answer": "D",
+    "explain": "Luas permukaan = 2 × (p×l + p×t + l×t) = 2 × (10 + 30 + 12) = 104 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1858,
+    "text": "Berapa luas permukaan balok berukuran panjang 7 cm, lebar 9 cm, dan tinggi 4 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "252 cm²"
+     },
+     {
+      "key": "B",
+      "text": "127 cm²"
+     },
+     {
+      "key": "C",
+      "text": "254 cm²"
+     },
+     {
+      "key": "D",
+      "text": "182 cm²"
+     }
+    ],
+    "answer": "C",
+    "explain": "Luas permukaan = 2 × (p×l + p×t + l×t) = 2 × (63 + 28 + 36) = 254 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1859,
+    "text": "Sebuah jaring-jaring balok memiliki sisi alas berukuran 6 cm × 4 cm, sisi depan 6 cm × 3 cm, dan sisi samping 4 cm × 3 cm. Berapa luas seluruh jaring-jaring tersebut?",
+    "options": [
+     {
+      "key": "A",
+      "text": "54 cm²"
+     },
+     {
+      "key": "B",
+      "text": "108 cm²"
+     },
+     {
+      "key": "C",
+      "text": "72 cm²"
+     },
+     {
+      "key": "D",
+      "text": "156 cm²"
+     }
+    ],
+    "answer": "B",
+    "explain": "Luas = 2 × (6×4 + 6×3 + 4×3) = 2 × 54 = 108 cm².",
+    "kind": "luas"
+   },
+   {
+    "no": 1860,
+    "text": "Berapa volume balok berukuran panjang 3 cm, lebar 9 cm, dan tinggi 2 cm?",
+    "options": [
+     {
+      "key": "A",
+      "text": "102 cm³"
+     },
+     {
+      "key": "B",
+      "text": "54 cm³"
+     },
+     {
+      "key": "C",
+      "text": "81 cm³"
+     },
+     {
+      "key": "D",
+      "text": "51 cm³"
+     }
+    ],
+    "answer": "B",
+    "explain": "Volume = p × l × t = 3 × 9 × 2 = 54 cm³.",
+    "kind": "luas"
+   },
+   {
+    "no": 1861,
+    "text": "Sebuah kubus memiliki panjang rusuk 6 cm. Berapa luas permukaannya?",
+    "options": [
+     {
+      "key": "A",
+      "text": "216 cm²"
+     },
+     {
+      "key": "B",
+      "text": "144 cm²"
+     },
+     {
+      "key": "C",
+      "text": "213 cm²"
+     },
+     {
+      "key": "D",
+      "text": "36 cm²"
+     }
+    ],
+    "answer": "A",
+    "explain": "Luas permukaan kubus = 6 × s² = 6 × 6² = 216 cm².",
+    "kind": "luas"
    }
   ]
  }
