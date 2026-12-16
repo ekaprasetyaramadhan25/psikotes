@@ -18,7 +18,9 @@
   const MINUTES = { 1: 10, 2: 3, 3: 5, 4: 5, 5: 7, 6: 5, 7: 6, 8: 4, 9: 5, 10: 8, 11: 3 };
   const MEMORIZE_SEC = 120;
   const mins = s => s.minutes ?? MINUTES[s.no];
-  const PERSONALITY = 6; // subtes non-kognitif, dinilai terpisah
+  // Subtes non-kognitif (dinilai terpisah) hanya ada di Paket 1 dan 2, yaitu subtes 6 "Inventori Kepribadian".
+  // Dicek lewat judul, supaya subtes 6 paket lain (mis. Deret Angka di Paket 3) tetap dihitung sebagai kemampuan.
+  const isPers = s => s.personality ?? /kepribadian/i.test(s.title);
   const STORE = "psikotes_state_v1";
   const HIST = "psikotes_history_v1";
 
@@ -251,7 +253,7 @@
           </div>
           <h3>Petunjuk</h3>
           <p>${esc(s.instruction)}</p>
-          ${s.no === PERSONALITY ? `<p class="muted" style="font-size:14px">Subtes ini mengukur sikap kerja. Skornya ditampilkan terpisah sebagai kesesuaian profil, tidak dihitung ke skor kemampuan.</p>` : ""}
+          ${isPers(s) ? `<p class="muted" style="font-size:14px">Subtes ini mengukur sikap kerja. Skornya ditampilkan terpisah sebagai kesesuaian profil, tidak dihitung ke skor kemampuan.</p>` : ""}
           <div style="display:flex;gap:10px;margin-top:20px">
             <button class="btn primary" id="go">${s.memory ? "Mulai Menghafal" : "Mulai Mengerjakan"}</button>
           </div>
@@ -368,8 +370,8 @@
 
   function renderResult() {
     const subs = S.order.map(sub);
-    const cog = subs.filter(s => s.no !== PERSONALITY);
-    const pers = subs.find(s => s.no === PERSONALITY);
+    const cog = subs.filter(s => !isPers(s));
+    const pers = subs.find(isPers);
     const cogOk = cog.reduce((a, s) => a + scoreSub(s, S.answers).ok, 0);
     const cogTot = cog.reduce((a, s) => a + qs(s).length, 0);
     const pct = cogTot ? Math.round(cogOk / cogTot * 100) : 0;
@@ -410,7 +412,7 @@
             const r = scoreSub(s, S.answers);
             const p = r.ok / r.total * 100;
             return `<div class="bar-row">
-              <span>${s.no}. ${esc(s.title)}${s.no === PERSONALITY ? " <span class='muted'>(sikap)</span>" : ""}</span>
+              <span>${s.no}. ${esc(s.title)}${isPers(s) ? " <span class='muted'>(sikap)</span>" : ""}</span>
               <div class="bar"><i class="${p < 50 ? "low" : p < 70 ? "mid" : ""}" style="width:${p}%"></i></div>
               <span class="val">${r.ok}/${r.total}</span>
             </div>`;
@@ -474,8 +476,9 @@
   document.addEventListener("keydown", e => {
     if (!S || S.phase !== "test" || !document.getElementById("modal").hidden) return;
     if (e.target.tagName === "INPUT") return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;   // jangan ganggu Ctrl+C, Ctrl+R, dll.
     const k = e.key.toUpperCase();
-    if (["A", "B", "C", "D"].includes(k)) pick(k);
+    if (["A", "B", "C", "D"].includes(k)) pick(k);   // pick() mengabaikan huruf yang tidak ada di soal
     else if (e.key === "ArrowRight") go(S.qi + 1);
     else if (e.key === "ArrowLeft") go(S.qi - 1);
   });

@@ -139,7 +139,7 @@ def build_subtest(no, letter, rng, n=20):
             "labels": True,
             "options": [{"key": k, "text": str(v)} for k, v in zip("ABCD", range(4))],
             "answer": "ABCD"[c],
-            "explain": "; ".join(notes).capitalize() + f". Jadi ada {c} pasangan yang sama.",
+            "explain": (lambda t: t[0].upper() + t[1:])("; ".join(notes)) + f". Jadi ada {c} pasangan yang sama.",
         })
     return {
         "no": no,

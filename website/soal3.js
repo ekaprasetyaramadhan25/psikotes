@@ -32,7 +32,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 2,
@@ -58,7 +58,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 3,
@@ -84,7 +84,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 4,
@@ -110,7 +110,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 5,
@@ -136,7 +136,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 6,
@@ -162,7 +162,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 7,
@@ -188,7 +188,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 8,
@@ -214,7 +214,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 9,
@@ -240,7 +240,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 10,
@@ -266,7 +266,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 11,
@@ -292,7 +292,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 12,
@@ -318,7 +318,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 13,
@@ -344,7 +344,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 14,
@@ -370,7 +370,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 15,
@@ -396,7 +396,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 16,
@@ -422,7 +422,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 17,
@@ -448,7 +448,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 18,
@@ -474,7 +474,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 19,
@@ -500,7 +500,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 20,
@@ -526,7 +526,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 21,
@@ -552,7 +552,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 22,
@@ -578,7 +578,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 23,
@@ -604,7 +604,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 24,
@@ -630,7 +630,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 25,
@@ -656,7 +656,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 26,
@@ -682,7 +682,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 27,
@@ -708,7 +708,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 28,
@@ -734,7 +734,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 29,
@@ -760,7 +760,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 30,
@@ -786,7 +786,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 31,
@@ -812,7 +812,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 32,
@@ -838,7 +838,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 33,
@@ -864,7 +864,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 34,
@@ -890,7 +890,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 35,
@@ -916,7 +916,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 36,
@@ -942,7 +942,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 37,
@@ -968,7 +968,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 38,
@@ -994,7 +994,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 39,
@@ -1020,7 +1020,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 40,
@@ -1046,7 +1046,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 41,
@@ -1072,7 +1072,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 42,
@@ -1098,7 +1098,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 43,
@@ -1124,7 +1124,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 44,
@@ -1150,7 +1150,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 45,
@@ -1176,7 +1176,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 46,
@@ -1202,7 +1202,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 47,
@@ -1228,7 +1228,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 48,
@@ -1254,7 +1254,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 49,
@@ -1280,7 +1280,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 50,
@@ -1306,7 +1306,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 51,
@@ -1332,7 +1332,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 52,
@@ -1358,7 +1358,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 53,
@@ -1384,7 +1384,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 54,
@@ -1410,7 +1410,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 55,
@@ -1436,7 +1436,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 56,
@@ -1462,7 +1462,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 57,
@@ -1488,7 +1488,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 58,
@@ -1514,7 +1514,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 59,
@@ -1540,7 +1540,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 60,
@@ -1566,7 +1566,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 61,
@@ -1592,7 +1592,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 62,
@@ -1618,7 +1618,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 63,
@@ -1644,7 +1644,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 64,
@@ -1670,7 +1670,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 65,
@@ -1696,7 +1696,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 66,
@@ -1722,7 +1722,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 67,
@@ -1748,7 +1748,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 68,
@@ -1774,7 +1774,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 69,
@@ -1800,7 +1800,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 70,
@@ -1826,7 +1826,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 71,
@@ -1852,7 +1852,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 72,
@@ -1878,7 +1878,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 73,
@@ -1904,7 +1904,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 74,
@@ -1930,7 +1930,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 75,
@@ -1956,7 +1956,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 76,
@@ -1982,7 +1982,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 77,
@@ -2008,7 +2008,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 78,
@@ -2034,7 +2034,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 79,
@@ -2060,7 +2060,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 80,
@@ -2086,7 +2086,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 81,
@@ -2112,7 +2112,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 82,
@@ -2138,7 +2138,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 83,
@@ -2164,7 +2164,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 84,
@@ -2190,7 +2190,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 85,
@@ -2216,7 +2216,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 86,
@@ -2242,7 +2242,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 87,
@@ -2268,7 +2268,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 88,
@@ -2294,7 +2294,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 89,
@@ -2320,7 +2320,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 90,
@@ -2346,7 +2346,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 91,
@@ -2372,7 +2372,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 92,
@@ -2398,7 +2398,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 93,
@@ -2424,7 +2424,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 94,
@@ -2450,7 +2450,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 95,
@@ -2476,7 +2476,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 96,
@@ -2502,7 +2502,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 97,
@@ -2528,7 +2528,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 98,
@@ -2554,7 +2554,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 99,
@@ -2580,7 +2580,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 100,
@@ -2606,7 +2606,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 101,
@@ -2632,7 +2632,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 102,
@@ -2658,7 +2658,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 103,
@@ -2684,7 +2684,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 104,
@@ -2710,7 +2710,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 105,
@@ -2736,7 +2736,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 106,
@@ -2762,7 +2762,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 107,
@@ -2788,7 +2788,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 108,
@@ -2814,7 +2814,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 109,
@@ -2840,7 +2840,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 110,
@@ -2866,7 +2866,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 111,
@@ -2892,7 +2892,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 112,
@@ -2918,7 +2918,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 113,
@@ -2944,7 +2944,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 114,
@@ -2970,7 +2970,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 115,
@@ -2996,7 +2996,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 116,
@@ -3022,7 +3022,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 117,
@@ -3048,7 +3048,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 118,
@@ -3074,7 +3074,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 119,
@@ -3100,7 +3100,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 120,
@@ -3126,7 +3126,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 121,
@@ -3152,7 +3152,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 122,
@@ -3178,7 +3178,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 123,
@@ -3204,7 +3204,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 124,
@@ -3230,7 +3230,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 125,
@@ -3256,7 +3256,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 126,
@@ -3282,7 +3282,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 127,
@@ -3308,7 +3308,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 128,
@@ -3334,7 +3334,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 129,
@@ -3360,7 +3360,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 130,
@@ -3386,7 +3386,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 131,
@@ -3412,7 +3412,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 132,
@@ -3438,7 +3438,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 133,
@@ -3464,7 +3464,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 134,
@@ -3490,7 +3490,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 135,
@@ -3516,7 +3516,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 136,
@@ -3542,7 +3542,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 137,
@@ -3568,7 +3568,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 138,
@@ -3594,7 +3594,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 139,
@@ -3620,7 +3620,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 140,
@@ -3646,7 +3646,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 141,
@@ -3672,7 +3672,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 142,
@@ -3698,7 +3698,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 143,
@@ -3724,7 +3724,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 144,
@@ -3750,7 +3750,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 145,
@@ -3776,7 +3776,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 146,
@@ -3802,7 +3802,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 147,
@@ -3828,7 +3828,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 148,
@@ -3854,7 +3854,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 149,
@@ -3880,7 +3880,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 150,
@@ -3906,7 +3906,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 151,
@@ -3932,7 +3932,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 152,
@@ -3958,7 +3958,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 153,
@@ -3984,7 +3984,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 154,
@@ -4010,7 +4010,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 155,
@@ -4036,7 +4036,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 156,
@@ -4062,7 +4062,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 157,
@@ -4088,7 +4088,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 158,
@@ -4114,7 +4114,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 159,
@@ -4140,7 +4140,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 160,
@@ -4166,7 +4166,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 161,
@@ -4192,7 +4192,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 162,
@@ -4218,7 +4218,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 163,
@@ -4244,7 +4244,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 164,
@@ -4270,7 +4270,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 165,
@@ -4296,7 +4296,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 166,
@@ -4322,7 +4322,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 167,
@@ -4348,7 +4348,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 168,
@@ -4374,7 +4374,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 169,
@@ -4400,7 +4400,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 170,
@@ -4426,7 +4426,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 171,
@@ -4452,7 +4452,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 172,
@@ -4478,7 +4478,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 173,
@@ -4504,7 +4504,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 174,
@@ -4530,7 +4530,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 175,
@@ -4556,7 +4556,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 176,
@@ -4582,7 +4582,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 177,
@@ -4608,7 +4608,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 178,
@@ -4634,7 +4634,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 179,
@@ -4660,7 +4660,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 180,
@@ -4686,7 +4686,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 181,
@@ -4712,7 +4712,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 182,
@@ -4738,7 +4738,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 183,
@@ -4764,7 +4764,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 184,
@@ -4790,7 +4790,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 185,
@@ -4816,7 +4816,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 186,
@@ -4842,7 +4842,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 187,
@@ -4868,7 +4868,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 188,
@@ -4894,7 +4894,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 189,
@@ -4920,7 +4920,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 190,
@@ -4946,7 +4946,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 191,
@@ -4972,7 +4972,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 192,
@@ -4998,7 +4998,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 193,
@@ -5024,7 +5024,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 194,
@@ -5050,7 +5050,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 195,
@@ -5076,7 +5076,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 196,
@@ -5102,7 +5102,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 197,
@@ -5128,7 +5128,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 198,
@@ -5154,7 +5154,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 199,
@@ -5180,7 +5180,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 200,
@@ -5206,7 +5206,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 201,
@@ -5232,7 +5232,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 202,
@@ -5258,7 +5258,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 203,
@@ -5284,7 +5284,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 204,
@@ -5310,7 +5310,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 205,
@@ -5336,7 +5336,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 206,
@@ -5362,7 +5362,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 207,
@@ -5388,7 +5388,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 208,
@@ -5414,7 +5414,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 209,
@@ -5440,7 +5440,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 210,
@@ -5466,7 +5466,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 211,
@@ -5492,7 +5492,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 212,
@@ -5518,7 +5518,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 213,
@@ -5544,7 +5544,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 214,
@@ -5570,7 +5570,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 215,
@@ -5596,7 +5596,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 216,
@@ -5622,7 +5622,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 217,
@@ -5648,7 +5648,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 218,
@@ -5674,7 +5674,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 219,
@@ -5700,7 +5700,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 220,
@@ -5726,7 +5726,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 221,
@@ -5752,7 +5752,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 222,
@@ -5778,7 +5778,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 223,
@@ -5804,7 +5804,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 224,
@@ -5830,7 +5830,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 225,
@@ -5856,7 +5856,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 226,
@@ -5882,7 +5882,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 227,
@@ -5908,7 +5908,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 228,
@@ -5934,7 +5934,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 229,
@@ -5960,7 +5960,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 230,
@@ -5986,7 +5986,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 231,
@@ -6012,7 +6012,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 232,
@@ -6038,7 +6038,7 @@ window.BANK3 = [
      }
     ],
     "answer": "C",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 270° searah jarum jam); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 2 pasangan yang sama."
    },
    {
     "no": 233,
@@ -6064,7 +6064,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 90° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 234,
@@ -6090,7 +6090,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 235,
@@ -6116,7 +6116,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    },
    {
     "no": 236,
@@ -6142,7 +6142,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 berbeda (huruf bawah dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 BERBEDA (huruf bawah dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 237,
@@ -6168,7 +6168,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 90° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 180° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 238,
@@ -6194,7 +6194,7 @@ window.BANK3 = [
      }
     ],
     "answer": "D",
-    "explain": "Pasangan 1 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 sama (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
+    "explain": "Pasangan 1 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 SAMA (bawah = atas yang diputar 270° searah jarum jam). Jadi ada 3 pasangan yang sama."
    },
    {
     "no": 239,
@@ -6220,7 +6220,7 @@ window.BANK3 = [
      }
     ],
     "answer": "B",
-    "explain": "Pasangan 1 berbeda (huruf atas dicerminkan); pasangan 2 sama (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 berbeda (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf atas dicerminkan); pasangan 2 SAMA (bawah = atas yang diputar 180° searah jarum jam); pasangan 3 BERBEDA (huruf atas dicerminkan). Jadi ada 1 pasangan yang sama."
    },
    {
     "no": 240,
@@ -6246,7 +6246,7 @@ window.BANK3 = [
      }
     ],
     "answer": "A",
-    "explain": "Pasangan 1 berbeda (huruf bawah dicerminkan); pasangan 2 berbeda (huruf atas dicerminkan); pasangan 3 berbeda (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
+    "explain": "Pasangan 1 BERBEDA (huruf bawah dicerminkan); pasangan 2 BERBEDA (huruf atas dicerminkan); pasangan 3 BERBEDA (huruf bawah dicerminkan). Jadi ada 0 pasangan yang sama."
    }
   ]
  },

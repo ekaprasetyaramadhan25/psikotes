@@ -50,6 +50,13 @@ python tools/buat_paket3.py
 Ukuran bank dan jumlah soal per tes diatur lewat argumen `n` dan `draw` di `main()` pada `tools/buat_paket3.py`.
 Skrip ini memastikan tidak ada soal kembar dan setiap kunci jawaban benar.
 
+Untuk memeriksa ulang seluruh bank soal (kunci pecahan dan selisih dihitung ulang, pembahasan dicocokkan
+dengan kunci, gambar dicek keberadaannya):
+
+```
+node tools/cek_paket3.js
+```
+
 ## Deploy
 
 Repository ini siap di-deploy ke Vercel tanpa pengaturan tambahan, karena `vercel.json` sudah menentukan
