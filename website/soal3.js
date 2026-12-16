@@ -25782,11 +25782,11 @@ window.BANK3 = [
    "analogi": 7,
    "logika": 7
   },
-  "instruction": "Soal terdiri atas sinonim (persamaan kata), antonim (lawan kata), analogi (hubungan kata), dan penarikan kesimpulan. Untuk soal kesimpulan, anggap semua pernyataan benar dan jawab hanya berdasarkan pernyataan tersebut, bukan berdasarkan pengetahuan umum.",
+  "instruction": "Soal terdiri atas sinonim, antonim, analogi, dan penarikan kesimpulan. Tanda == berarti cari SINONIM (persamaan kata), contoh: AKURAT == tepat. Tanda >< berarti cari ANTONIM (lawan kata), contoh: ABADI >< fana. Analogi ditulis A : B = C : …, cari kata yang hubungannya sama. Untuk soal kesimpulan, anggap semua pernyataan benar dan jawab hanya berdasarkan pernyataan tersebut, bukan berdasarkan pengetahuan umum.",
   "questions": [
    {
     "no": 861,
-    "text": "Sinonim (persamaan kata) dari ABSOLUT adalah …",
+    "text": "ABSOLUT == …",
     "options": [
      {
       "key": "A",
@@ -25807,11 +25807,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Absolut berarti mutlak.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 862,
-    "text": "Sinonim (persamaan kata) dari ADAPTASI adalah …",
+    "text": "ADAPTASI == …",
     "options": [
      {
       "key": "A",
@@ -25832,11 +25833,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Adaptasi berarti penyesuaian.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 863,
-    "text": "Sinonim (persamaan kata) dari AKURAT adalah …",
+    "text": "AKURAT == …",
     "options": [
      {
       "key": "A",
@@ -25857,11 +25859,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Akurat berarti tepat.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 864,
-    "text": "Sinonim (persamaan kata) dari AMBIGU adalah …",
+    "text": "AMBIGU == …",
     "options": [
      {
       "key": "A",
@@ -25882,11 +25885,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Ambigu berarti bermakna ganda.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 865,
-    "text": "Sinonim (persamaan kata) dari ANOMALI adalah …",
+    "text": "ANOMALI == …",
     "options": [
      {
       "key": "A",
@@ -25907,11 +25911,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Anomali berarti keganjilan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 866,
-    "text": "Sinonim (persamaan kata) dari BAHTERA adalah …",
+    "text": "BAHTERA == …",
     "options": [
      {
       "key": "A",
@@ -25932,11 +25937,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Bahtera berarti perahu.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 867,
-    "text": "Sinonim (persamaan kata) dari BIAS adalah …",
+    "text": "BIAS == …",
     "options": [
      {
       "key": "A",
@@ -25957,11 +25963,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Bias berarti berat sebelah.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 868,
-    "text": "Sinonim (persamaan kata) dari CAKRAWALA adalah …",
+    "text": "CAKRAWALA == …",
     "options": [
      {
       "key": "A",
@@ -25982,11 +25989,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Cakrawala berarti kaki langit.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 869,
-    "text": "Sinonim (persamaan kata) dari DEDIKASI adalah …",
+    "text": "DEDIKASI == …",
     "options": [
      {
       "key": "A",
@@ -26007,11 +26015,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Dedikasi berarti pengabdian.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 870,
-    "text": "Sinonim (persamaan kata) dari DEFISIT adalah …",
+    "text": "DEFISIT == …",
     "options": [
      {
       "key": "A",
@@ -26032,11 +26041,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Defisit berarti kekurangan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 871,
-    "text": "Sinonim (persamaan kata) dari DEVIASI adalah …",
+    "text": "DEVIASI == …",
     "options": [
      {
       "key": "A",
@@ -26057,11 +26067,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Deviasi berarti penyimpangan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 872,
-    "text": "Sinonim (persamaan kata) dari DOMAIN adalah …",
+    "text": "DOMAIN == …",
     "options": [
      {
       "key": "A",
@@ -26082,11 +26093,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Domain berarti ranah.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 873,
-    "text": "Sinonim (persamaan kata) dari EFEKTIF adalah …",
+    "text": "EFEKTIF == …",
     "options": [
      {
       "key": "A",
@@ -26107,11 +26119,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Efektif berarti berhasil guna.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 874,
-    "text": "Sinonim (persamaan kata) dari EFISIEN adalah …",
+    "text": "EFISIEN == …",
     "options": [
      {
       "key": "A",
@@ -26132,11 +26145,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Efisien berarti berdaya guna.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 875,
-    "text": "Sinonim (persamaan kata) dari EKSPLISIT adalah …",
+    "text": "EKSPLISIT == …",
     "options": [
      {
       "key": "A",
@@ -26157,11 +26171,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Eksplisit berarti tersurat.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 876,
-    "text": "Sinonim (persamaan kata) dari IMPLISIT adalah …",
+    "text": "IMPLISIT == …",
     "options": [
      {
       "key": "A",
@@ -26182,11 +26197,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Implisit berarti tersirat.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 877,
-    "text": "Sinonim (persamaan kata) dari EKSPANSI adalah …",
+    "text": "EKSPANSI == …",
     "options": [
      {
       "key": "A",
@@ -26207,11 +26223,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Ekspansi berarti perluasan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 878,
-    "text": "Sinonim (persamaan kata) dari ESKALASI adalah …",
+    "text": "ESKALASI == …",
     "options": [
      {
       "key": "A",
@@ -26232,11 +26249,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Eskalasi berarti peningkatan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 879,
-    "text": "Sinonim (persamaan kata) dari ESTIMASI adalah …",
+    "text": "ESTIMASI == …",
     "options": [
      {
       "key": "A",
@@ -26257,11 +26275,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Estimasi berarti perkiraan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 880,
-    "text": "Sinonim (persamaan kata) dari EVAKUASI adalah …",
+    "text": "EVAKUASI == …",
     "options": [
      {
       "key": "A",
@@ -26282,11 +26301,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Evakuasi berarti pengungsian.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 881,
-    "text": "Sinonim (persamaan kata) dari FIKTIF adalah …",
+    "text": "FIKTIF == …",
     "options": [
      {
       "key": "A",
@@ -26307,11 +26327,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Fiktif berarti rekaan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 882,
-    "text": "Sinonim (persamaan kata) dari FLUKTUASI adalah …",
+    "text": "FLUKTUASI == …",
     "options": [
      {
       "key": "A",
@@ -26332,11 +26353,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Fluktuasi berarti naik turun.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 883,
-    "text": "Sinonim (persamaan kata) dari GRADUAL adalah …",
+    "text": "GRADUAL == …",
     "options": [
      {
       "key": "A",
@@ -26357,11 +26379,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Gradual berarti bertahap.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 884,
-    "text": "Sinonim (persamaan kata) dari IMITASI adalah …",
+    "text": "IMITASI == …",
     "options": [
      {
       "key": "A",
@@ -26382,11 +26405,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Imitasi berarti tiruan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 885,
-    "text": "Sinonim (persamaan kata) dari INSINUASI adalah …",
+    "text": "INSINUASI == …",
     "options": [
      {
       "key": "A",
@@ -26407,11 +26431,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Insinuasi berarti sindiran.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 886,
-    "text": "Sinonim (persamaan kata) dari INTERPRETASI adalah …",
+    "text": "INTERPRETASI == …",
     "options": [
      {
       "key": "A",
@@ -26432,11 +26457,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Interpretasi berarti tafsiran.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 887,
-    "text": "Sinonim (persamaan kata) dari JEMU adalah …",
+    "text": "JEMU == …",
     "options": [
      {
       "key": "A",
@@ -26457,11 +26483,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Jemu berarti bosan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 888,
-    "text": "Sinonim (persamaan kata) dari KENDALA adalah …",
+    "text": "KENDALA == …",
     "options": [
      {
       "key": "A",
@@ -26482,11 +26509,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Kendala berarti hambatan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 889,
-    "text": "Sinonim (persamaan kata) dari KOLABORASI adalah …",
+    "text": "KOLABORASI == …",
     "options": [
      {
       "key": "A",
@@ -26507,11 +26535,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Kolaborasi berarti kerja sama.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 890,
-    "text": "Sinonim (persamaan kata) dari KOMPETEN adalah …",
+    "text": "KOMPETEN == …",
     "options": [
      {
       "key": "A",
@@ -26532,11 +26561,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Kompeten berarti cakap.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 891,
-    "text": "Sinonim (persamaan kata) dari KONKLUSI adalah …",
+    "text": "KONKLUSI == …",
     "options": [
      {
       "key": "A",
@@ -26557,11 +26587,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Konklusi berarti kesimpulan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 892,
-    "text": "Sinonim (persamaan kata) dari KONKRET adalah …",
+    "text": "KONKRET == …",
     "options": [
      {
       "key": "A",
@@ -26582,11 +26613,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Konkret berarti nyata.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 893,
-    "text": "Sinonim (persamaan kata) dari KONTRADIKSI adalah …",
+    "text": "KONTRADIKSI == …",
     "options": [
      {
       "key": "A",
@@ -26607,11 +26639,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Kontradiksi berarti pertentangan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 894,
-    "text": "Sinonim (persamaan kata) dari KREDIBEL adalah …",
+    "text": "KREDIBEL == …",
     "options": [
      {
       "key": "A",
@@ -26632,11 +26665,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Kredibel berarti dapat dipercaya.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 895,
-    "text": "Sinonim (persamaan kata) dari LAIK adalah …",
+    "text": "LAIK == …",
     "options": [
      {
       "key": "A",
@@ -26657,11 +26691,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Laik berarti pantas.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 896,
-    "text": "Sinonim (persamaan kata) dari LUGAS adalah …",
+    "text": "LUGAS == …",
     "options": [
      {
       "key": "A",
@@ -26682,11 +26717,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lugas berarti terus terang.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 897,
-    "text": "Sinonim (persamaan kata) dari MAFHUM adalah …",
+    "text": "MAFHUM == …",
     "options": [
      {
       "key": "A",
@@ -26707,11 +26743,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Mafhum berarti paham.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 898,
-    "text": "Sinonim (persamaan kata) dari MITIGASI adalah …",
+    "text": "MITIGASI == …",
     "options": [
      {
       "key": "A",
@@ -26732,11 +26769,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Mitigasi berarti pengurangan risiko.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 899,
-    "text": "Sinonim (persamaan kata) dari NISBI adalah …",
+    "text": "NISBI == …",
     "options": [
      {
       "key": "A",
@@ -26757,11 +26795,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Nisbi berarti relatif.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 900,
-    "text": "Sinonim (persamaan kata) dari OTENTIK adalah …",
+    "text": "OTENTIK == …",
     "options": [
      {
       "key": "A",
@@ -26782,11 +26821,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Otentik berarti asli.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 901,
-    "text": "Sinonim (persamaan kata) dari PARADIGMA adalah …",
+    "text": "PARADIGMA == …",
     "options": [
      {
       "key": "A",
@@ -26807,11 +26847,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Paradigma berarti kerangka berpikir.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 902,
-    "text": "Sinonim (persamaan kata) dari PIONIR adalah …",
+    "text": "PIONIR == …",
     "options": [
      {
       "key": "A",
@@ -26832,11 +26873,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Pionir berarti pelopor.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 903,
-    "text": "Sinonim (persamaan kata) dari PREMATUR adalah …",
+    "text": "PREMATUR == …",
     "options": [
      {
       "key": "A",
@@ -26857,11 +26899,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Prematur berarti belum waktunya.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 904,
-    "text": "Sinonim (persamaan kata) dari PRESTISE adalah …",
+    "text": "PRESTISE == …",
     "options": [
      {
       "key": "A",
@@ -26882,11 +26925,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Prestise berarti gengsi.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 905,
-    "text": "Sinonim (persamaan kata) dari PRIORITAS adalah …",
+    "text": "PRIORITAS == …",
     "options": [
      {
       "key": "A",
@@ -26907,11 +26951,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Prioritas berarti yang didahulukan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 906,
-    "text": "Sinonim (persamaan kata) dari PROSPEK adalah …",
+    "text": "PROSPEK == …",
     "options": [
      {
       "key": "A",
@@ -26932,11 +26977,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Prospek berarti peluang.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 907,
-    "text": "Sinonim (persamaan kata) dari RASIONAL adalah …",
+    "text": "RASIONAL == …",
     "options": [
      {
       "key": "A",
@@ -26957,11 +27003,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Rasional berarti masuk akal.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 908,
-    "text": "Sinonim (persamaan kata) dari RELEVAN adalah …",
+    "text": "RELEVAN == …",
     "options": [
      {
       "key": "A",
@@ -26982,11 +27029,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Relevan berarti berkaitan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 909,
-    "text": "Sinonim (persamaan kata) dari RENOVASI adalah …",
+    "text": "RENOVASI == …",
     "options": [
      {
       "key": "A",
@@ -27007,11 +27055,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Renovasi berarti pemugaran.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 910,
-    "text": "Sinonim (persamaan kata) dari SANKSI adalah …",
+    "text": "SANKSI == …",
     "options": [
      {
       "key": "A",
@@ -27032,11 +27081,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Sanksi berarti hukuman.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 911,
-    "text": "Sinonim (persamaan kata) dari SENJANG adalah …",
+    "text": "SENJANG == …",
     "options": [
      {
       "key": "A",
@@ -27057,11 +27107,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Senjang berarti timpang.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 912,
-    "text": "Sinonim (persamaan kata) dari SINTESIS adalah …",
+    "text": "SINTESIS == …",
     "options": [
      {
       "key": "A",
@@ -27082,11 +27133,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Sintesis berarti paduan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 913,
-    "text": "Sinonim (persamaan kata) dari SKEPTIS adalah …",
+    "text": "SKEPTIS == …",
     "options": [
      {
       "key": "A",
@@ -27107,11 +27159,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Skeptis berarti ragu-ragu.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 914,
-    "text": "Sinonim (persamaan kata) dari SPONTAN adalah …",
+    "text": "SPONTAN == …",
     "options": [
      {
       "key": "A",
@@ -27132,11 +27185,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Spontan berarti serta-merta.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 915,
-    "text": "Sinonim (persamaan kata) dari STAGNAN adalah …",
+    "text": "STAGNAN == …",
     "options": [
      {
       "key": "A",
@@ -27157,11 +27211,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Stagnan berarti mandek.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 916,
-    "text": "Sinonim (persamaan kata) dari SUBSTANSI adalah …",
+    "text": "SUBSTANSI == …",
     "options": [
      {
       "key": "A",
@@ -27182,11 +27237,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Substansi berarti inti.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 917,
-    "text": "Sinonim (persamaan kata) dari TENGGAT adalah …",
+    "text": "TENGGAT == …",
     "options": [
      {
       "key": "A",
@@ -27207,11 +27263,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Tenggat berarti batas waktu.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 918,
-    "text": "Sinonim (persamaan kata) dari TRANSPARAN adalah …",
+    "text": "TRANSPARAN == …",
     "options": [
      {
       "key": "A",
@@ -27232,11 +27289,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Transparan berarti tembus pandang.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 919,
-    "text": "Sinonim (persamaan kata) dari URGEN adalah …",
+    "text": "URGEN == …",
     "options": [
      {
       "key": "A",
@@ -27257,11 +27315,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Urgen berarti mendesak.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 920,
-    "text": "Sinonim (persamaan kata) dari VAKUM adalah …",
+    "text": "VAKUM == …",
     "options": [
      {
       "key": "A",
@@ -27282,11 +27341,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Vakum berarti kosong.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 921,
-    "text": "Sinonim (persamaan kata) dari VERBAL adalah …",
+    "text": "VERBAL == …",
     "options": [
      {
       "key": "A",
@@ -27307,11 +27367,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Verbal berarti lisan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 922,
-    "text": "Sinonim (persamaan kata) dari WAHANA adalah …",
+    "text": "WAHANA == …",
     "options": [
      {
       "key": "A",
@@ -27332,11 +27393,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Wahana berarti sarana.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 923,
-    "text": "Sinonim (persamaan kata) dari ZENIT adalah …",
+    "text": "ZENIT == …",
     "options": [
      {
       "key": "A",
@@ -27357,11 +27419,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Zenit berarti titik puncak.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 924,
-    "text": "Sinonim (persamaan kata) dari NIRLABA adalah …",
+    "text": "NIRLABA == …",
     "options": [
      {
       "key": "A",
@@ -27382,11 +27445,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Nirlaba berarti tidak mencari untung.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 925,
-    "text": "Sinonim (persamaan kata) dari INTEGRITAS adalah …",
+    "text": "INTEGRITAS == …",
     "options": [
      {
       "key": "A",
@@ -27407,11 +27471,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Integritas berarti keutuhan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 926,
-    "text": "Sinonim (persamaan kata) dari AMANDEMEN adalah …",
+    "text": "AMANDEMEN == …",
     "options": [
      {
       "key": "A",
@@ -27432,11 +27497,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Amandemen berarti perubahan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 927,
-    "text": "Sinonim (persamaan kata) dari DISPENSASI adalah …",
+    "text": "DISPENSASI == …",
     "options": [
      {
       "key": "A",
@@ -27457,11 +27523,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Dispensasi berarti pengecualian.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 928,
-    "text": "Sinonim (persamaan kata) dari EMISI adalah …",
+    "text": "EMISI == …",
     "options": [
      {
       "key": "A",
@@ -27482,11 +27549,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Emisi berarti pancaran.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 929,
-    "text": "Sinonim (persamaan kata) dari EVALUASI adalah …",
+    "text": "EVALUASI == …",
     "options": [
      {
       "key": "A",
@@ -27507,11 +27575,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Evaluasi berarti penilaian.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 930,
-    "text": "Sinonim (persamaan kata) dari FRASA adalah …",
+    "text": "FRASA == …",
     "options": [
      {
       "key": "A",
@@ -27532,11 +27601,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Frasa berarti gabungan kata.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 931,
-    "text": "Sinonim (persamaan kata) dari HETEROGEN adalah …",
+    "text": "HETEROGEN == …",
     "options": [
      {
       "key": "A",
@@ -27557,11 +27627,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Heterogen berarti beragam.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 932,
-    "text": "Sinonim (persamaan kata) dari HOMOGEN adalah …",
+    "text": "HOMOGEN == …",
     "options": [
      {
       "key": "A",
@@ -27582,11 +27653,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Homogen berarti sejenis.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 933,
-    "text": "Sinonim (persamaan kata) dari INOVASI adalah …",
+    "text": "INOVASI == …",
     "options": [
      {
       "key": "A",
@@ -27607,11 +27679,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Inovasi berarti pembaruan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 934,
-    "text": "Sinonim (persamaan kata) dari KOMPATIBEL adalah …",
+    "text": "KOMPATIBEL == …",
     "options": [
      {
       "key": "A",
@@ -27632,11 +27705,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Kompatibel berarti cocok.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 935,
-    "text": "Sinonim (persamaan kata) dari LEGAL adalah …",
+    "text": "LEGAL == …",
     "options": [
      {
       "key": "A",
@@ -27657,11 +27731,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Legal berarti sah.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 936,
-    "text": "Sinonim (persamaan kata) dari MUTAKHIR adalah …",
+    "text": "MUTAKHIR == …",
     "options": [
      {
       "key": "A",
@@ -27682,11 +27757,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Mutakhir berarti terbaru.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 937,
-    "text": "Sinonim (persamaan kata) dari OPOSISI adalah …",
+    "text": "OPOSISI == …",
     "options": [
      {
       "key": "A",
@@ -27707,11 +27783,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Oposisi berarti pihak lawan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 938,
-    "text": "Sinonim (persamaan kata) dari POLEMIK adalah …",
+    "text": "POLEMIK == …",
     "options": [
      {
       "key": "A",
@@ -27732,11 +27809,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Polemik berarti perdebatan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 939,
-    "text": "Sinonim (persamaan kata) dari REHABILITASI adalah …",
+    "text": "REHABILITASI == …",
     "options": [
      {
       "key": "A",
@@ -27757,11 +27835,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Rehabilitasi berarti pemulihan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 940,
-    "text": "Sinonim (persamaan kata) dari SPORADIS adalah …",
+    "text": "SPORADIS == …",
     "options": [
      {
       "key": "A",
@@ -27782,11 +27861,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Sporadis berarti sesekali.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 941,
-    "text": "Sinonim (persamaan kata) dari TENDENSI adalah …",
+    "text": "TENDENSI == …",
     "options": [
      {
       "key": "A",
@@ -27807,11 +27887,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Tendensi berarti kecenderungan.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 942,
-    "text": "Sinonim (persamaan kata) dari VITAL adalah …",
+    "text": "VITAL == …",
     "options": [
      {
       "key": "A",
@@ -27832,11 +27913,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Vital berarti sangat penting.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 943,
-    "text": "Sinonim (persamaan kata) dari YURISDIKSI adalah …",
+    "text": "YURISDIKSI == …",
     "options": [
      {
       "key": "A",
@@ -27857,11 +27939,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Yurisdiksi berarti wilayah hukum.",
-    "kind": "sinonim"
+    "kind": "sinonim",
+    "big": true
    },
    {
     "no": 944,
-    "text": "Antonim (lawan kata) dari ABADI adalah …",
+    "text": "ABADI >< …",
     "options": [
      {
       "key": "A",
@@ -27882,11 +27965,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata abadi adalah fana. Hati-hati: kekal justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 945,
-    "text": "Antonim (lawan kata) dari ABSURD adalah …",
+    "text": "ABSURD >< …",
     "options": [
      {
       "key": "A",
@@ -27907,11 +27991,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata absurd adalah masuk akal.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 946,
-    "text": "Antonim (lawan kata) dari AGRESIF adalah …",
+    "text": "AGRESIF >< …",
     "options": [
      {
       "key": "A",
@@ -27932,11 +28017,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata agresif adalah pasif. Hati-hati: menyerang justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 947,
-    "text": "Antonim (lawan kata) dari AKRAB adalah …",
+    "text": "AKRAB >< …",
     "options": [
      {
       "key": "A",
@@ -27957,11 +28043,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata akrab adalah renggang. Hati-hati: karib justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 948,
-    "text": "Antonim (lawan kata) dari AMATIR adalah …",
+    "text": "AMATIR >< …",
     "options": [
      {
       "key": "A",
@@ -27982,11 +28069,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata amatir adalah profesional.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 949,
-    "text": "Antonim (lawan kata) dari APATIS adalah …",
+    "text": "APATIS >< …",
     "options": [
      {
       "key": "A",
@@ -28007,11 +28095,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata apatis adalah peduli. Hati-hati: acuh tak acuh justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 950,
-    "text": "Antonim (lawan kata) dari AROGAN adalah …",
+    "text": "AROGAN >< …",
     "options": [
      {
       "key": "A",
@@ -28032,11 +28121,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata arogan adalah rendah hati. Hati-hati: sombong justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 951,
-    "text": "Antonim (lawan kata) dari ARTIFISIAL adalah …",
+    "text": "ARTIFISIAL >< …",
     "options": [
      {
       "key": "A",
@@ -28057,11 +28147,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata artifisial adalah alami.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 952,
-    "text": "Antonim (lawan kata) dari DEFENSIF adalah …",
+    "text": "DEFENSIF >< …",
     "options": [
      {
       "key": "A",
@@ -28082,11 +28173,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata defensif adalah ofensif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 953,
-    "text": "Antonim (lawan kata) dari DESTRUKTIF adalah …",
+    "text": "DESTRUKTIF >< …",
     "options": [
      {
       "key": "A",
@@ -28107,11 +28199,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata destruktif adalah konstruktif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 954,
-    "text": "Antonim (lawan kata) dari DINAMIS adalah …",
+    "text": "DINAMIS >< …",
     "options": [
      {
       "key": "A",
@@ -28132,11 +28225,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata dinamis adalah statis. Hati-hati: bergerak justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 955,
-    "text": "Antonim (lawan kata) dari EKSKLUSIF adalah …",
+    "text": "EKSKLUSIF >< …",
     "options": [
      {
       "key": "A",
@@ -28157,11 +28251,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata eksklusif adalah inklusif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 956,
-    "text": "Antonim (lawan kata) dari EKSPOR adalah …",
+    "text": "EKSPOR >< …",
     "options": [
      {
       "key": "A",
@@ -28182,11 +28277,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata ekspor adalah impor.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 957,
-    "text": "Antonim (lawan kata) dari EKSTERNAL adalah …",
+    "text": "EKSTERNAL >< …",
     "options": [
      {
       "key": "A",
@@ -28207,11 +28303,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata eksternal adalah internal.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 958,
-    "text": "Antonim (lawan kata) dari EKSTROVERT adalah …",
+    "text": "EKSTROVERT >< …",
     "options": [
      {
       "key": "A",
@@ -28232,11 +28329,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata ekstrovert adalah introvert.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 959,
-    "text": "Antonim (lawan kata) dari ELASTIS adalah …",
+    "text": "ELASTIS >< …",
     "options": [
      {
       "key": "A",
@@ -28257,11 +28355,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata elastis adalah kaku. Hati-hati: lentur justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 960,
-    "text": "Antonim (lawan kata) dari FORMAL adalah …",
+    "text": "FORMAL >< …",
     "options": [
      {
       "key": "A",
@@ -28282,11 +28381,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata formal adalah informal.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 961,
-    "text": "Antonim (lawan kata) dari FIKSI adalah …",
+    "text": "FIKSI >< …",
     "options": [
      {
       "key": "A",
@@ -28307,11 +28407,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata fiksi adalah fakta. Hati-hati: rekaan justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 962,
-    "text": "Antonim (lawan kata) dari HETEROGEN adalah …",
+    "text": "HETEROGEN >< …",
     "options": [
      {
       "key": "A",
@@ -28332,11 +28433,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata heterogen adalah homogen. Hati-hati: beragam justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 963,
-    "text": "Antonim (lawan kata) dari HULU adalah …",
+    "text": "HULU >< …",
     "options": [
      {
       "key": "A",
@@ -28357,11 +28459,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata hulu adalah hilir.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 964,
-    "text": "Antonim (lawan kata) dari IMIGRASI adalah …",
+    "text": "IMIGRASI >< …",
     "options": [
      {
       "key": "A",
@@ -28382,11 +28485,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata imigrasi adalah emigrasi.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 965,
-    "text": "Antonim (lawan kata) dari INDUKTIF adalah …",
+    "text": "INDUKTIF >< …",
     "options": [
      {
       "key": "A",
@@ -28407,11 +28511,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata induktif adalah deduktif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 966,
-    "text": "Antonim (lawan kata) dari INFERIOR adalah …",
+    "text": "INFERIOR >< …",
     "options": [
      {
       "key": "A",
@@ -28432,11 +28537,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata inferior adalah superior.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 967,
-    "text": "Antonim (lawan kata) dari KLIMAKS adalah …",
+    "text": "KLIMAKS >< …",
     "options": [
      {
       "key": "A",
@@ -28457,11 +28563,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata klimaks adalah antiklimaks.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 968,
-    "text": "Antonim (lawan kata) dari KONTRA adalah …",
+    "text": "KONTRA >< …",
     "options": [
      {
       "key": "A",
@@ -28482,11 +28589,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata kontra adalah pro.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 969,
-    "text": "Antonim (lawan kata) dari KONVERGEN adalah …",
+    "text": "KONVERGEN >< …",
     "options": [
      {
       "key": "A",
@@ -28507,11 +28615,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata konvergen adalah divergen.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 970,
-    "text": "Antonim (lawan kata) dari KREDITUR adalah …",
+    "text": "KREDITUR >< …",
     "options": [
      {
       "key": "A",
@@ -28532,11 +28641,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata kreditur adalah debitur.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 971,
-    "text": "Antonim (lawan kata) dari LEGAL adalah …",
+    "text": "LEGAL >< …",
     "options": [
      {
       "key": "A",
@@ -28557,11 +28667,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata legal adalah ilegal. Hati-hati: sah justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 972,
-    "text": "Antonim (lawan kata) dari LAZIM adalah …",
+    "text": "LAZIM >< …",
     "options": [
      {
       "key": "A",
@@ -28582,11 +28693,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata lazim adalah janggal. Hati-hati: biasa justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 973,
-    "text": "Antonim (lawan kata) dari MAKRO adalah …",
+    "text": "MAKRO >< …",
     "options": [
      {
       "key": "A",
@@ -28607,11 +28719,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata makro adalah mikro.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 974,
-    "text": "Antonim (lawan kata) dari MAYOR adalah …",
+    "text": "MAYOR >< …",
     "options": [
      {
       "key": "A",
@@ -28632,11 +28745,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata mayor adalah minor.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 975,
-    "text": "Antonim (lawan kata) dari MODERN adalah …",
+    "text": "MODERN >< …",
     "options": [
      {
       "key": "A",
@@ -28657,11 +28771,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata modern adalah kuno. Hati-hati: mutakhir justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 976,
-    "text": "Antonim (lawan kata) dari MONOTON adalah …",
+    "text": "MONOTON >< …",
     "options": [
      {
       "key": "A",
@@ -28682,11 +28797,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata monoton adalah variatif. Hati-hati: membosankan justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 977,
-    "text": "Antonim (lawan kata) dari NIHIL adalah …",
+    "text": "NIHIL >< …",
     "options": [
      {
       "key": "A",
@@ -28707,11 +28823,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata nihil adalah ada. Hati-hati: kosong justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 978,
-    "text": "Antonim (lawan kata) dari OBJEKTIF adalah …",
+    "text": "OBJEKTIF >< …",
     "options": [
      {
       "key": "A",
@@ -28732,11 +28849,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata objektif adalah subjektif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 979,
-    "text": "Antonim (lawan kata) dari OPTIMIS adalah …",
+    "text": "OPTIMIS >< …",
     "options": [
      {
       "key": "A",
@@ -28757,11 +28875,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata optimis adalah pesimis. Hati-hati: yakin berhasil justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 980,
-    "text": "Antonim (lawan kata) dari ORISINAL adalah …",
+    "text": "ORISINAL >< …",
     "options": [
      {
       "key": "A",
@@ -28782,11 +28901,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata orisinal adalah tiruan. Hati-hati: asli justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 981,
-    "text": "Antonim (lawan kata) dari PASANG adalah …",
+    "text": "PASANG >< …",
     "options": [
      {
       "key": "A",
@@ -28807,11 +28927,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata pasang adalah surut.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 982,
-    "text": "Antonim (lawan kata) dari PERMANEN adalah …",
+    "text": "PERMANEN >< …",
     "options": [
      {
       "key": "A",
@@ -28832,11 +28953,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata permanen adalah sementara. Hati-hati: tetap justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 983,
-    "text": "Antonim (lawan kata) dari POSITIF adalah …",
+    "text": "POSITIF >< …",
     "options": [
      {
       "key": "A",
@@ -28857,11 +28979,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata positif adalah negatif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 984,
-    "text": "Antonim (lawan kata) dari PRAGMATIS adalah …",
+    "text": "PRAGMATIS >< …",
     "options": [
      {
       "key": "A",
@@ -28882,11 +29005,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata pragmatis adalah idealis.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 985,
-    "text": "Antonim (lawan kata) dari PROGRESIF adalah …",
+    "text": "PROGRESIF >< …",
     "options": [
      {
       "key": "A",
@@ -28907,11 +29031,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata progresif adalah konservatif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 986,
-    "text": "Antonim (lawan kata) dari PROAKTIF adalah …",
+    "text": "PROAKTIF >< …",
     "options": [
      {
       "key": "A",
@@ -28932,11 +29057,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata proaktif adalah reaktif.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 987,
-    "text": "Antonim (lawan kata) dari RIGID adalah …",
+    "text": "RIGID >< …",
     "options": [
      {
       "key": "A",
@@ -28957,11 +29083,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata rigid adalah fleksibel. Hati-hati: kaku justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 988,
-    "text": "Antonim (lawan kata) dari RIIL adalah …",
+    "text": "RIIL >< …",
     "options": [
      {
       "key": "A",
@@ -28982,11 +29109,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata riil adalah semu. Hati-hati: nyata justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 989,
-    "text": "Antonim (lawan kata) dari RUMIT adalah …",
+    "text": "RUMIT >< …",
     "options": [
      {
       "key": "A",
@@ -29007,11 +29135,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata rumit adalah sederhana. Hati-hati: pelik justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 990,
-    "text": "Antonim (lawan kata) dari SENIOR adalah …",
+    "text": "SENIOR >< …",
     "options": [
      {
       "key": "A",
@@ -29032,11 +29161,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata senior adalah junior.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 991,
-    "text": "Antonim (lawan kata) dari SIMPATI adalah …",
+    "text": "SIMPATI >< …",
     "options": [
      {
       "key": "A",
@@ -29057,11 +29187,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata simpati adalah antipati.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 992,
-    "text": "Antonim (lawan kata) dari SINONIM adalah …",
+    "text": "SINONIM >< …",
     "options": [
      {
       "key": "A",
@@ -29082,11 +29213,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata sinonim adalah antonim.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 993,
-    "text": "Antonim (lawan kata) dari SKEPTIS adalah …",
+    "text": "SKEPTIS >< …",
     "options": [
      {
       "key": "A",
@@ -29107,11 +29239,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata skeptis adalah yakin. Hati-hati: ragu-ragu justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 994,
-    "text": "Antonim (lawan kata) dari SPORADIS adalah …",
+    "text": "SPORADIS >< …",
     "options": [
      {
       "key": "A",
@@ -29132,11 +29265,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata sporadis adalah terus-menerus. Hati-hati: sesekali justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 995,
-    "text": "Antonim (lawan kata) dari SURPLUS adalah …",
+    "text": "SURPLUS >< …",
     "options": [
      {
       "key": "A",
@@ -29157,11 +29291,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata surplus adalah defisit. Hati-hati: kelebihan justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 996,
-    "text": "Antonim (lawan kata) dari TRANSPARAN adalah …",
+    "text": "TRANSPARAN >< …",
     "options": [
      {
       "key": "A",
@@ -29182,11 +29317,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata transparan adalah tertutup. Hati-hati: tembus pandang justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 997,
-    "text": "Antonim (lawan kata) dari UNIVERSAL adalah …",
+    "text": "UNIVERSAL >< …",
     "options": [
      {
       "key": "A",
@@ -29207,11 +29343,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata universal adalah parsial.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 998,
-    "text": "Antonim (lawan kata) dari VERTIKAL adalah …",
+    "text": "VERTIKAL >< …",
     "options": [
      {
       "key": "A",
@@ -29232,11 +29369,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata vertikal adalah horizontal.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 999,
-    "text": "Antonim (lawan kata) dari VIRTUAL adalah …",
+    "text": "VIRTUAL >< …",
     "options": [
      {
       "key": "A",
@@ -29257,11 +29395,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata virtual adalah nyata. Hati-hati: maya justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1000,
-    "text": "Antonim (lawan kata) dari MUTLAK adalah …",
+    "text": "MUTLAK >< …",
     "options": [
      {
       "key": "A",
@@ -29282,11 +29421,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata mutlak adalah relatif. Hati-hati: absolut justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1001,
-    "text": "Antonim (lawan kata) dari MANDIRI adalah …",
+    "text": "MANDIRI >< …",
     "options": [
      {
       "key": "A",
@@ -29307,11 +29447,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata mandiri adalah bergantung. Hati-hati: swadaya justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1002,
-    "text": "Antonim (lawan kata) dari LAMBAN adalah …",
+    "text": "LAMBAN >< …",
     "options": [
      {
       "key": "A",
@@ -29332,11 +29473,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata lamban adalah gesit. Hati-hati: lambat justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1003,
-    "text": "Antonim (lawan kata) dari BOROS adalah …",
+    "text": "BOROS >< …",
     "options": [
      {
       "key": "A",
@@ -29357,11 +29499,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata boros adalah hemat. Hati-hati: royal justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1004,
-    "text": "Antonim (lawan kata) dari CEROBOH adalah …",
+    "text": "CEROBOH >< …",
     "options": [
      {
       "key": "A",
@@ -29382,11 +29525,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata ceroboh adalah teliti. Hati-hati: lalai justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1005,
-    "text": "Antonim (lawan kata) dari CANGGUNG adalah …",
+    "text": "CANGGUNG >< …",
     "options": [
      {
       "key": "A",
@@ -29407,11 +29551,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata canggung adalah luwes. Hati-hati: kikuk justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1006,
-    "text": "Antonim (lawan kata) dari PROLOG adalah …",
+    "text": "PROLOG >< …",
     "options": [
      {
       "key": "A",
@@ -29432,11 +29577,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata prolog adalah epilog.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1007,
-    "text": "Antonim (lawan kata) dari MAKSIMUM adalah …",
+    "text": "MAKSIMUM >< …",
     "options": [
      {
       "key": "A",
@@ -29457,11 +29603,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata maksimum adalah minimum.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1008,
-    "text": "Antonim (lawan kata) dari PROMOSI adalah …",
+    "text": "PROMOSI >< …",
     "options": [
      {
       "key": "A",
@@ -29482,11 +29629,12 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Lawan kata promosi adalah demosi.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1009,
-    "text": "Antonim (lawan kata) dari EKSPANSI adalah …",
+    "text": "EKSPANSI >< …",
     "options": [
      {
       "key": "A",
@@ -29507,11 +29655,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata ekspansi adalah penyusutan. Hati-hati: perluasan justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1010,
-    "text": "Antonim (lawan kata) dari SENTRALISASI adalah …",
+    "text": "SENTRALISASI >< …",
     "options": [
      {
       "key": "A",
@@ -29532,11 +29681,12 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata sentralisasi adalah desentralisasi.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1011,
-    "text": "Antonim (lawan kata) dari AKSELERASI adalah …",
+    "text": "AKSELERASI >< …",
     "options": [
      {
       "key": "A",
@@ -29557,11 +29707,12 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Lawan kata akselerasi adalah perlambatan. Hati-hati: percepatan justru persamaan katanya.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1012,
-    "text": "Antonim (lawan kata) dari KONKAF adalah …",
+    "text": "KONKAF >< …",
     "options": [
      {
       "key": "A",
@@ -29582,11 +29733,12 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Lawan kata konkaf adalah cembung.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1013,
-    "text": "Antonim (lawan kata) dari ZENIT adalah …",
+    "text": "ZENIT >< …",
     "options": [
      {
       "key": "A",
@@ -29607,7 +29759,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Lawan kata zenit adalah nadir.",
-    "kind": "antonim"
+    "kind": "antonim",
+    "big": true
    },
    {
     "no": 1014,
@@ -29632,7 +29785,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka dokter → stetoskop.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1015,
@@ -29657,7 +29811,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka fotografer → kamera.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1016,
@@ -29682,7 +29837,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: pekerja dan alat utamanya. Dokter → stetoskop, maka nelayan → jala.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1017,
@@ -29707,7 +29863,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: pekerja dan alat utamanya. Penjahit → jarum, maka penulis → pena.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1018,
@@ -29732,7 +29889,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: pekerja dan alat utamanya. Petani → cangkul, maka pelukis → kuas.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1019,
@@ -29757,7 +29915,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: pekerja dan alat utamanya. Penulis → pena, maka dokter → stetoskop.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1020,
@@ -29782,7 +29941,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: pekerja dan alat utamanya. Tukang kayu → gergaji, maka nelayan → jala.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1021,
@@ -29807,7 +29967,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kedelai → tempe.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1022,
@@ -29832,7 +29993,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: bahan dan hasil olahannya. Kapas → benang, maka susu → keju.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1023,
@@ -29857,7 +30019,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: bahan dan hasil olahannya. Susu → keju, maka kapas → benang.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1024,
@@ -29882,7 +30045,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka susu → keju.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1025,
@@ -29907,7 +30071,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kayu → mebel.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1026,
@@ -29932,7 +30097,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: bahan dan hasil olahannya. Pasir → kaca, maka kedelai → tempe.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1027,
@@ -29957,7 +30123,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: bahan dan hasil olahannya. Tanah liat → gerabah, maka gandum → roti.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1028,
@@ -29982,7 +30149,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: bagian dan keseluruhannya. Halaman → buku, maka gerbong → kereta.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1029,
@@ -30007,7 +30175,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka jari → tangan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1030,
@@ -30032,7 +30201,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka kata → kalimat.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1031,
@@ -30057,7 +30227,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: bagian dan keseluruhannya. Kata → kalimat, maka halaman → buku.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1032,
@@ -30082,7 +30253,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: bagian dan keseluruhannya. Kelopak → bunga, maka roda → mobil.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1033,
@@ -30107,7 +30279,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: bagian dan keseluruhannya. Atap → rumah, maka gerbong → kereta.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1034,
@@ -30132,7 +30305,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: bagian dan keseluruhannya. Daun → pohon, maka gerbong → kereta.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1035,
@@ -30157,7 +30331,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Pustakawan → perpustakaan, maka guru → sekolah.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1036,
@@ -30182,7 +30357,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Apoteker → apotek, maka montir → bengkel.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1037,
@@ -30207,7 +30383,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka teller → bank.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1038,
@@ -30232,7 +30409,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Guru → sekolah, maka teller → bank.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1039,
@@ -30257,7 +30435,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Montir → bengkel, maka apoteker → apotek.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1040,
@@ -30282,7 +30461,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Pilot → kokpit, maka montir → bengkel.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1041,
@@ -30307,7 +30487,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: profesi dan tempat kerjanya. Hakim → pengadilan, maka pustakawan → perpustakaan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1042,
@@ -30332,7 +30513,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: sebab dan akibatnya. Polusi udara → sesak napas, maka gesekan → panas.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1043,
@@ -30357,7 +30539,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka begadang → mengantuk.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1044,
@@ -30382,7 +30565,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: sebab dan akibatnya. Kemarau panjang → kekeringan, maka hujan deras → banjir.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1045,
@@ -30407,7 +30591,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: sebab dan akibatnya. Virus → penyakit, maka kemarau panjang → kekeringan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1046,
@@ -30432,7 +30617,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: sebab dan akibatnya. Begadang → mengantuk, maka polusi udara → sesak napas.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1047,
@@ -30457,7 +30643,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: sebab dan akibatnya. Hujan deras → banjir, maka begadang → mengantuk.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1048,
@@ -30482,7 +30669,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: sebab dan akibatnya. Gesekan → panas, maka penggundulan hutan → longsor.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1049,
@@ -30507,7 +30695,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Speedometer → kecepatan kendaraan, maka penggaris → panjang.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1050,
@@ -30532,7 +30721,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka penggaris → panjang.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1051,
@@ -30557,7 +30747,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka barometer → tekanan udara.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1052,
@@ -30582,7 +30773,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Seismograf → getaran gempa, maka termometer → suhu.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1053,
@@ -30607,7 +30799,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Barometer → tekanan udara, maka timbangan → berat.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1054,
@@ -30632,7 +30825,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Penggaris → panjang, maka speedometer → kecepatan kendaraan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1055,
@@ -30657,7 +30851,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: alat ukur dan besaran yang diukur. Higrometer → kelembapan, maka speedometer → kecepatan kendaraan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1056,
@@ -30682,7 +30877,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka hiu → ikan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1057,
@@ -30707,7 +30903,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka biola → alat musik.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1058,
@@ -30732,7 +30929,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: anggota dan golongannya. Biola → alat musik, maka hiu → ikan.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1059,
@@ -30757,7 +30955,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka merkurius → planet.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1060,
@@ -30782,7 +30981,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: anggota dan golongannya. Hiu → ikan, maka merpati → burung.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1061,
@@ -30807,7 +31007,8 @@ window.BANK3 = [
     ],
     "answer": "D",
     "explain": "Hubungannya: anggota dan golongannya. Merpati → burung, maka kobra → ular.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1062,
@@ -30832,7 +31033,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: anggota dan golongannya. Bayam → sayuran, maka merkurius → planet.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1063,
@@ -30857,7 +31059,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: kata dan lawan katanya. Siang → malam, maka lebar → sempit.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1064,
@@ -30882,7 +31085,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka maju → mundur.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1065,
@@ -30907,7 +31111,8 @@ window.BANK3 = [
     ],
     "answer": "C",
     "explain": "Hubungannya: kata dan lawan katanya. Terang → gelap, maka lebar → sempit.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1066,
@@ -30932,7 +31137,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka lebar → sempit.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1067,
@@ -30957,7 +31163,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: kata dan lawan katanya. Kaya → miskin, maka panas → dingin.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1068,
@@ -30982,7 +31189,8 @@ window.BANK3 = [
     ],
     "answer": "A",
     "explain": "Hubungannya: kata dan lawan katanya. Tinggi → rendah, maka maju → mundur.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1069,
@@ -31007,7 +31215,8 @@ window.BANK3 = [
     ],
     "answer": "B",
     "explain": "Hubungannya: kata dan lawan katanya. Maju → mundur, maka siang → malam.",
-    "kind": "analogi"
+    "kind": "analogi",
+    "big": true
    },
    {
     "no": 1070,

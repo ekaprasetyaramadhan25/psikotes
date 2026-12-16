@@ -250,11 +250,11 @@ def susun(rng, key, answer, wrong):
 def build_verbal(no, rng, draw=30):
     items = []
     for w, ans in SINONIM:
-        items.append(("sinonim", f"Sinonim (persamaan kata) dari {w.upper()} adalah …", ans,
+        items.append(("sinonim", f"{w.upper()} == …", ans,
                       pilih_pengecoh(rng, w, ans, SINONIM, GRUP_SINONIM),
                       f"{cap(w)} berarti {ans}."))
     for w, ans in ANTONIM:
-        items.append(("antonim", f"Antonim (lawan kata) dari {w.upper()} adalah …", ans,
+        items.append(("antonim", f"{w.upper()} >< …", ans,
                       pilih_pengecoh(rng, w, ans, ANTONIM, GRUP_ANTONIM, trap=JEBAKAN_ANTONIM.get(w)),
                       f"Lawan kata {w} adalah {ans}."
                       + (f" Hati-hati: {JEBAKAN_ANTONIM[w]} justru persamaan katanya." if w in JEBAKAN_ANTONIM else "")))
@@ -278,8 +278,11 @@ def build_verbal(no, rng, draw=30):
     qs = []
     for i, ((jenis, text, ans, wrong, expl), key) in enumerate(zip(items, keys), 1):
         assert len(wrong) >= 3 and ans not in wrong[:3], (text, wrong)
-        qs.append({"no": i, "text": text, "options": susun(rng, key, ans, wrong), "answer": key,
-                   "explain": expl, "kind": jenis})
+        q = {"no": i, "text": text, "options": susun(rng, key, ans, wrong), "answer": key,
+             "explain": expl, "kind": jenis}
+        if jenis in ("sinonim", "antonim", "analogi"):
+            q["big"] = True          # soal singkat ditampilkan besar di tengah
+        qs.append(q)
     assert draw == 30, "sesuaikan mix bila draw diubah"
     return {
         "no": no,
@@ -289,8 +292,8 @@ def build_verbal(no, rng, draw=30):
         "draw": draw,
         # komposisi per tes; jumlahnya harus sama dengan draw
         "mix": {"sinonim": 8, "antonim": 8, "analogi": 7, "logika": 7},
-        "instruction": ("Soal terdiri atas sinonim (persamaan kata), antonim (lawan kata), analogi (hubungan kata), "
-                        "dan penarikan kesimpulan. Untuk soal kesimpulan, anggap semua pernyataan benar dan jawab hanya "
+        "instruction": ("Soal terdiri atas sinonim, antonim, analogi, dan penarikan kesimpulan. Tanda == berarti cari SINONIM (persamaan kata), contoh: AKURAT == tepat. Tanda >< berarti cari ANTONIM (lawan kata), contoh: ABADI >< fana. Analogi ditulis A : B = C : …, cari kata yang hubungannya sama. "
+                        "Untuk soal kesimpulan, anggap semua pernyataan benar dan jawab hanya "
                         "berdasarkan pernyataan tersebut, bukan berdasarkan pengetahuan umum."),
         "questions": qs,
     }

@@ -294,7 +294,7 @@
             <span class="q-no">Soal ${S.qi + 1} dari ${n} ${s.draw ? "" : `<span class="muted" style="font-weight:400">· No. ${q.no}</span>`}</span>
             <span class="pill">${esc(s.title)}</span>
           </div>
-          <div class="q-text ${q.math ? "math" : ""}">${tx(q, q.text)}</div>
+          <div class="q-text ${q.math || q.big ? "math" : ""}">${tx(q, q.text)}</div>
           ${showHtml(q)}
           ${q.grid ? `
             <table class="letters">
@@ -450,7 +450,7 @@
             <b>No. ${s.draw ? i + 1 : q.no}</b>
             <span class="tag ${st}">${st === "ok" ? "Benar" : st === "bad" ? "Salah" : "Tidak dijawab"}</span>
           </div>
-          <div style="margin:6px 0" class="${q.math ? "math" : ""}">${tx(q, q.text)}</div>
+          <div style="margin:6px 0" class="${q.math || q.big ? "math" : ""}">${tx(q, q.text)}</div>
           ${showHtml(q)}
           ${q.grid ? `<table class="letters">
               <tr><th>Atas</th>${q.grid.top.map(c => `<td>${esc(c)}</td>`).join("")}</tr>
